@@ -29,7 +29,7 @@ See `headline-results.csv`.
 - `run_*.py`: provider runners, requiring API keys in environment variables.
 
 ## Caveats
-Expected-domain retrieval is not answer accuracy. Source targets are opinionated, especially niche discovery. All providers were measured from one cloud environment on 2026-12-14. Pricing is a snapshot. Brave and Jina are not measured: Brave required a card, Jina returned insufficient balance. Perplexity had no confirmed free quota.
+Expected-domain retrieval is not answer accuracy. Source targets are opinionated, especially niche discovery. All providers were measured from one cloud environment on 2026-12-14. Pricing is a snapshot.
 
 Published by Vicaro: https://vicaro.com
 
