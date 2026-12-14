@@ -1,0 +1,2432 @@
+[
+ {
+  "id": 1,
+  "category": "docs",
+  "q": "how to stream server-sent events in FastAPI responses",
+  "targets": [
+   "fastapi.tiangolo.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.0417031269998915,
+  "bytes": 14670,
+  "urls": [
+   "https://fastapi.tiangolo.com/ko/reference/sse",
+   "https://www.mintlify.com/fastapi/fastapi/advanced/server-sent-events",
+   "https://fastapi.tiangolo.com/zh-hant/tutorial/server-sent-events",
+   "https://fastapi.tiangolo.com/ja/tutorial/server-sent-events",
+   "https://dev.to/sirmax/streaming-responses-with-server-sent-events-a-practical-guide-with-python-code-135p",
+   "https://www.server-sent-events.com/backend-stream-generation-connection-management/python-fastapi-sse-implementation-guide",
+   "https://www.compilenrun.com/docs/framework/fastapi/fastapi-advanced-features/fastapi-response-streaming",
+   "https://fastapi.tiangolo.com/es/tutorial/server-sent-events",
+   "https://theneuralbase.com/fastapi/qna/server-sent-events-fastapi-llm-streaming",
+   "https://factory.ai/open-source-wikis/fastapi?page=features%2Fserver-sent-events.md"
+  ],
+  "request_id": "0d52ecd4-ac9f-4395-bc2e-19892843527f"
+ },
+ {
+  "id": 2,
+  "category": "docs",
+  "q": "postgres row-level security policy syntax",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.7538522079998984,
+  "bytes": 14429,
+  "urls": [
+   "https://www.skillsdirectory.com/skills/curiositech-postgres-row-level-security",
+   "https://help.aliyun.com/en/hologres/security-and-compliance/row-level-security",
+   "https://www.postgresql.org/docs/current/sql-createpolicy.html",
+   "https://www.enterprisedb.com/postgres-tutorials/how-implement-column-and-row-level-security-postgresql",
+   "https://neon.com/postgresql/postgresql-administration/postgresql-row-level-security",
+   "https://docs.opengauss.org/en/docs/2.0.1/docs/Developerguide/create-row-level-security-policy.html",
+   "https://www.postgresscripts.com/post/audit-row-level-security-policies-pg-policies",
+   "https://dev.to/brianmmdev/an-introduction-to-postgres-row-level-security-rls-306k",
+   "https://www.alibabacloud.com/help/en/hologres/security-and-compliance/row-level-security",
+   "https://tessl.io/registry/testland/row-level-security-postgres-reference/1.3.3"
+  ],
+  "request_id": "dfb28a1e-9637-45ab-8dcc-360b55fed7d4"
+ },
+ {
+  "id": 3,
+  "category": "docs",
+  "q": "github actions matrix strategy fail-fast",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 2.4240019310000207,
+  "bytes": 13085,
+  "urls": [
+   "https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions",
+   "https://www.stephane-robert.info/en/docs/github-actions/workflows/matrix-strategy",
+   "https://medium.com/credera-engineering/matrix-strategies-in-github-actions-56dd6defeb04",
+   "https://octopus.com/devops/github-actions/github-actions-matrix",
+   "https://oneuptime.com/blog/post/2025-12-20-github-actions-matrix-builds/view",
+   "https://adamtheautomator.com/github-actions-matrix",
+   "https://runs-on.com/github-actions/the-matrix-strategy",
+   "https://www.testmuai.com/blog/github-actions-matrix",
+   "https://www.edwardthomson.com/blog/github_actions_6_fail_fast_matrix_workflows.html",
+   "https://oneuptime.com/blog/post/2026-02-02-github-actions-matrix-builds/view"
+  ],
+  "request_id": "04617fdf-36f4-4e6e-b6df-018994c2c715"
+ },
+ {
+  "id": 4,
+  "category": "docs",
+  "q": "react useEffect cleanup function",
+  "targets": [
+   "react.dev"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.648758368000017,
+  "bytes": 14820,
+  "urls": [
+   "https://medium.com/@vishalkalia.er/what-is-the-useeffect-cleanup-function-and-how-it-works-83d8c67a1a10",
+   "https://dev.to/thenamerahulkr/what-is-the-react-useeffect-cleanup-function-and-how-it-works-m1d",
+   "https://www.linkedin.com/pulse/understanding-react-useeffect-cleanup-function-sai-kumar-munagala-uwmpc",
+   "https://medium.com/zipyai/understanding-reacts-useeffect-cleanup-function-cc595b0cf200",
+   "https://www.haikel-fazzani.eu.org/reactjs/react-useeffect-hook",
+   "https://security@strapi.io/blog/what-is-react-useeffect-hook-complete-guide",
+   "https://19.react.dev/reference/react/useEffect",
+   "https://refine.dev/blog/useeffect-cleanup",
+   "https://opyjo2.hashnode.dev/cleanup-in-reacts-useeffect",
+   "https://daily-dev-tips.com/posts/react-useeffect-cleanup"
+  ],
+  "request_id": "0213f11b-48a9-40f0-ac2d-aaf6f0232cf1"
+ },
+ {
+  "id": 5,
+  "category": "docs",
+  "q": "kubernetes liveness readiness startup probes",
+  "targets": [
+   "kubernetes.io"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.9786846389999937,
+  "bytes": 14188,
+  "urls": [
+   "https://kodekloud.com/blog/liveness-vs-readiness-vs-startup-probes",
+   "https://kubernetes.recipes/recipes/deployments/kubernetes-readiness-liveness-startup",
+   "https://hostman.com/tutorials/liveness-readiness-and-startup-probes-in-kubernetes",
+   "https://timeweb.cloud/tutorials/kubernetes/liveness-readiness-startup-probes-v-kubernetes",
+   "https://kubernetes.io/ja/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "https://www.civo.com/academy/kubernetes-objects/container-probes",
+   "https://k8s.io/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "https://www.plural.sh/blog/kubernetes-probes-types/amp",
+   "https://www.kubernetes.ltd/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "https://www.cloudoptimo.com/blog/liveness-readiness-startup-probes-kubernetes"
+  ],
+  "request_id": "8f1275da-6902-4e76-bc7b-cb7105029990"
+ },
+ {
+  "id": 6,
+  "category": "pricing",
+  "q": "openai api pricing per million tokens",
+  "targets": [
+   "openai.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.1968794389999857,
+  "bytes": 12330,
+  "urls": [
+   "https://www.g2.com/articles/openai-api-pricing",
+   "https://devshot.co/blog/openai-api-pricing",
+   "https://justinmckelvey.com/blog/openai-api-pricing?ref=cms.llms.blog",
+   "https://comparedge.com/tools/openai-api/pricing",
+   "https://aitoolsrank.io/how/openai-api-pricing",
+   "https://leanopstech.com/blog/openai-api-pricing",
+   "https://www.cloudzero.com/blog/openai-api-cost-per-token",
+   "https://www.bearly.ai/guides/openai-api-pricing",
+   "https://aibusinessweekly.net/p/openai-api-pricing",
+   "https://costbench.com/software/llm-api-providers/openai-api"
+  ],
+  "request_id": "bceae614-28fb-4e02-9d5e-8a08dcfae551"
+ },
+ {
+  "id": 7,
+  "category": "pricing",
+  "q": "aws s3 standard storage pricing",
+  "targets": [
+   "aws.amazon.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.4303680349999013,
+  "bytes": 14827,
+  "urls": [
+   "https://www.cloudzero.com/blog/s3-pricing",
+   "https://www.devzero.io/blog/aws-s3-pricing",
+   "https://upstash.com/blog/aws-s3-pricing-explained-2026",
+   "https://metin@upstash.com/blog/aws-s3-pricing-explained-2026",
+   "https://www.economize.cloud/blog/aws-s3-storage-classes-pricing-features",
+   "https://filebase.com/blog/aws-s3-pricing-in-2026-what-youll-actually-pay",
+   "https://www.cloudforecast.io/blog/amazon-s3-pricing-and-optimization-guide",
+   "https://amnic.com/blogs/amazon-s3-storage-costs",
+   "https://www.usage.ai/blogs/aws/s3-pricing",
+   "https://www.cloudoptimo.com/blog/a-look-into-aws-s3-pricing-models"
+  ],
+  "request_id": "ec268aca-c6c8-4486-bfe9-12730b60d0cf"
+ },
+ {
+  "id": 8,
+  "category": "pricing",
+  "q": "stripe fees for online payments",
+  "targets": [
+   "stripe.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.9707754169999134,
+  "bytes": 12591,
+  "urls": [
+   "https://www.replo.app/tools/stripe-fee-calculator",
+   "https://checkoutpage.com/blog/stripe-processing-fees",
+   "https://www.thebalance.com/what-business-owners-need-to-know-about-stripe-fees-5194251",
+   "https://www.paymentninja.com/processors/stripe",
+   "https://merchantinsiders.com/blogs/stripe-fees",
+   "https://superdupr.com/blog/stripe-fees",
+   "https://www.weaudit.com/ratings/stripe/stripe-fees",
+   "https://www.mannypay.io/beyond-the-swipe/rates-and-fees/stripe-fees-explained-what-you-really-pay-beyond-the-headline-rate",
+   "https://www.novo.co/resources/stripe-fee-calculator",
+   "https://www.expertmarket.com/uk/merchant-accounts/stripe-payments-review"
+  ],
+  "request_id": "08aece55-0de9-4b4f-8393-69f1074a87cc"
+ },
+ {
+  "id": 9,
+  "category": "pricing",
+  "q": "supabase pricing pro plan",
+  "targets": [
+   "supabase.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 3.582849344999886,
+  "bytes": 13869,
+  "urls": [
+   "https://www.jetadmin.io/blog/supabase-pricing-2026-guide-to-plans-limits-and-real-world-costs",
+   "https://makerkit.dev/blog/saas/supabase-pricing",
+   "https://www.metacto.com/blogs/the-true-cost-of-supabase-a-comprehensive-guide-to-pricing-integration-and-maintenance",
+   "https://www.morningstacks.com/developer-tools/supabase-pricing",
+   "https://catdoes.com/blog/supabase-pricing",
+   "https://schematichq.com/blog/supabase-pricing",
+   "https://rafftechnologies.com/learn/compare/supabase-alternative",
+   "https://www.bytebase.com/blog/supabase-vs-aws-pricing",
+   "https://justinmckelvey.com/blog/supabase-pricing",
+   "https://www.nocode.mba/articles/supabase-pricing"
+  ],
+  "request_id": "d2a8751c-6134-44a7-a016-22d07c037a14"
+ },
+ {
+  "id": 10,
+  "category": "pricing",
+  "q": "vercel pro plan pricing",
+  "targets": [
+   "vercel.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.975174412000115,
+  "bytes": 14937,
+  "urls": [
+   "https://schematichq.com/blog/vercel-pricing",
+   "https://temps.sh/blog/vercel-pricing-2026-pro-plan-explained",
+   "https://vercel.com/docs/plans/pro-plan",
+   "https://vercel.com/docs/plans/pro-plan?from=graph&source_path=%2Fdocs%2Fpricing%2Fregional-pricing%2Fbom1&source_site=vercel-docs&relationship=outbound&surface=html",
+   "https://www.stork.ai/blog/vercel-pricing-2026",
+   "https://focusreactive.com/vercel-cost-optimization",
+   "https://creditforstartups.com/pricing/vercel-pricing",
+   "https://makerkit.dev/blog/saas/vercel-cost",
+   "https://benchlm.ai/vercel/pricing",
+   "https://www.withorb.com/pricing-atlas/vercel"
+  ],
+  "request_id": "bd43fba4-3d84-4752-83c3-90dd2060a8f0"
+ },
+ {
+  "id": 11,
+  "category": "facts",
+  "q": "company behind the terraform infrastructure tool",
+  "targets": [
+   "hashicorp.com",
+   "terraform.io"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.5513125469999522,
+  "bytes": 10953,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Terraform_(software)",
+   "https://www.ibm.com/think/topics/terraform",
+   "https://en.wikipedia.org/wiki/Terraform_(software)#:~:text=Terraform%20is%20an%20infrastructure%2Das,HCL)%2C%20or%20optionally%20JSON.",
+   "https://www.xavor.com/blog/terraform-the-ultimate-infrastructure-as-code-tool",
+   "https://www.liatrio.ai/resources/blog/6-ways-to-use-terraform",
+   "https://venturebeat.com/business/terraform-hashicorp",
+   "https://www.scalecomputing.com/resources/what-is-terraform",
+   "https://www.xtivia.com/blog/unlocking-infrastructure-potential-with-terraform",
+   "https://www.varonis.com/blog/what-is-terraform",
+   "https://alvinrajan.medium.com/automated-infrastructure-through-terraform-1a2b3159ce96"
+  ],
+  "request_id": "f2324c42-cf0b-4b11-b2c1-2dbe6290fa11"
+ },
+ {
+  "id": 12,
+  "category": "facts",
+  "q": "who maintains the curl tool",
+  "targets": [
+   "curl.se"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.4545793649999723,
+  "bytes": 11991,
+  "urls": [
+   "https://curl.se/docs/thename.html",
+   "https://en.wikipedia.org/wiki/CURL",
+   "https://factory.com/open-source-wikis/curl?page=apps%2Fcurl.md",
+   "https://curl.se",
+   "https://en.wikipedia.org/wiki/CURL#cite_note-Ryan,_Ryandel,_2018-21",
+   "https://dev.to/thegatewayguy/ai-security-tools-are-drowning-open-source-maintainers-curl-is-the-canary-3mp7",
+   "https://www.youtube.com/watch?v=V5vZWHP-RqU",
+   "https://hackerstations.com/setups/daniel_stenberg",
+   "https://www.centerconsulting.com/code-library/tools/curl",
+   "https://www.youtube.com/watch?v=zGebknxFX-M"
+  ],
+  "request_id": "570bba72-b356-4fb5-8392-cd657d38aa5b"
+ },
+ {
+  "id": 13,
+  "category": "facts",
+  "q": "gitlab company headquarters",
+  "targets": [
+   "about.gitlab.com",
+   "gitlab.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.807209051999962,
+  "bytes": 10798,
+  "urls": [
+   "https://tavily.com/knowledge/company/Es68hwB6ZAb8",
+   "https://www.clay.com/fr/dossier/gitlab-headquarters-office-locations",
+   "https://www.zoominfo.com/hq/gitlab-office-address/372685017",
+   "https://www.leadnear.com/company/us/gitlab-inc",
+   "https://graphiq.ai/dossier/gitlab",
+   "https://deployrocketship.com/companies/gitlab",
+   "https://www.thecodew.com/p/gitlab-company-profile-2026-ai-powered.html",
+   "https://stockanalysis.com/quote/bmv/GTLB/company",
+   "https://stockinvest.us/info/GTLB",
+   "https://www.softwarelore.com/companies/gitlab"
+  ],
+  "request_id": "f903109f-7873-4914-853c-b24392f628d6"
+ },
+ {
+  "id": 14,
+  "category": "facts",
+  "q": "official website of the duckdb database",
+  "targets": [
+   "duckdb.org"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.9194532569999865,
+  "bytes": 11343,
+  "urls": [
+   "https://officialpedia.com/directory/duckdb",
+   "https://en.wikipedia.org/wiki/DuckDB",
+   "https://www.duckdb.org/faq",
+   "https://github.com/duckdb/duckdb-web/blob/main/faq.md",
+   "https://tavily.com/knowledge/company/BTo9xyvwtrz0",
+   "https://duckdb.org",
+   "https://duckdb.org/docs/2.0",
+   "https://dbdb.io/db/duckdb/revisions/3",
+   "https://dbdb.io/db/duckdb",
+   "https://en.wikipedia.org/wiki/DuckDB#DuckDB_Foundation"
+  ],
+  "request_id": "bb0efa9a-37ba-46eb-954d-002dddfa8c21"
+ },
+ {
+  "id": 15,
+  "category": "facts",
+  "q": "company that develops playwright",
+  "targets": [
+   "playwright.dev",
+   "microsoft.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.9303449630001523,
+  "bytes": 12768,
+  "urls": [
+   "https://finescrape.com/webscraping-questions/playwright/who-owns-playwright",
+   "https://www.newyorklatinculture.com?p=75175",
+   "https://akta.pro/company-profiles/000m3ha/playwrights-foundation",
+   "https://beatable.co/company/playwright.dev",
+   "https://wiki.ax-h.com/content/wikipedia_en_all_maxi_2026-08/Playwrights'_Company",
+   "https://tracxn.com/d/companies/playwright/__hV65SA9N_z68pT3kbanBmVtd175eqe3yclw5gedzBPA",
+   "https://www.playpenn.org/article/playpenn-2025-resident-playwright-selections-and-reimagined-citywide-conference",
+   "https://generalistprogrammer.com/tutorials/playwright-python-package-guide",
+   "https://www.cbinsights.com/company/playwright",
+   "https://www.pacificplaycompany.com/playwright.html"
+  ],
+  "request_id": "aa614f3c-b838-4075-b83a-117db50b499a"
+ },
+ {
+  "id": 16,
+  "category": "errors",
+  "q": "http 429 retry-after header meaning",
+  "targets": [
+   "developer.mozilla.org"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.9530227719999402,
+  "bytes": 12101,
+  "urls": [
+   "https://itwiki.kr/w/HTTP_429",
+   "https://cooldev.tools/reference/http-headers/retry-after",
+   "https://www.clickminded.com/status-code-429",
+   "https://dev.to/instawebhook/handling-429-too-many-requests-and-retry-after-headers-without-starving-other-endpoints-ocl",
+   "https://epctex.com/guides/errors/429-error-code",
+   "https://www.reqkey.com/blog/429-too-many-requests-retry-after",
+   "https://motitory.com/blog/http-retry-after",
+   "https://inferensys.com/glossary/tool-calling-and-api-execution/error-handling-and-retry-logic/retry-after-header",
+   "https://serpapi.com/blog/http-429-too-many-requests",
+   "https://wpnewsify.com/blog/mdn-429-too-many-requests-and-retry-after-http-rate-limiting-vs-api-retry-strategies"
+  ],
+  "request_id": "5e483d50-875b-4c54-937a-9ea2a409757f"
+ },
+ {
+  "id": 17,
+  "category": "errors",
+  "q": "github api secondary rate limit errors",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.0862188029998379,
+  "bytes": 14787,
+  "urls": [
+   "https://errormedic.com/api/github-api/troubleshooting-github-api-rate-limits-fixing-401-403-429-and-timeout-errors",
+   "https://github.com/orgs/community/discussions/182610",
+   "https://www.errormedic.com/api/github-api/troubleshooting-github-api-rate-limit-403-429-and-authentication-401-errors",
+   "https://community.latenode.com/t/why-do-i-encounter-a-rate-limit-error-when-i-have-remaining-api-calls-on-github/25029",
+   "https://www.sazabi.com/dependencies/github/rate-limits",
+   "https://github.com/hub4j/github-api/issues/1805",
+   "https://www.heatware.net/devops-cloud/api-rate-limit-exceeded-error-429",
+   "https://devopsinterviewkb.com/questions/github/repository-governance/github-api-rate-limiting-secondary-limits",
+   "https://www.throttleproxy.com/articles/fix-github-secondary-rate-limit-errors",
+   "https://webpeak.org/blog/you-have-exceeded-a-secondary-rate-limit-github"
+  ],
+  "request_id": "09ef4dd0-37cf-467d-acd0-bf0d7f695809"
+ },
+ {
+  "id": 18,
+  "category": "errors",
+  "q": "postgres error code 42P01",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.7067692799998895,
+  "bytes": 13417,
+  "urls": [
+   "https://builder.ai2sql.io/blog/postgresql-error-42p01-relation-does-not-exist",
+   "https://www.bytebase.com/reference/postgres/error/42p01-undefined-table-postgres",
+   "https://philipmcclarence.com/how-to-diagnose-and-fix-the-42p01-undefined_table-error-code-in-postgres",
+   "https://www.getgalaxy.io/learn/common-errors/postgresql-undefined-table-42p01-error-explained-and-fixed-250db",
+   "https://drdroid.io/stack-diagnosis/supabase-database-error-code-42p01-is-encountered-when-trying-to-query-a-table-that-does-not-exist",
+   "https://stackexplained.com/errors/postgresql",
+   "https://www.postgresql.org/docs/current/errcodes-appendix.html",
+   "https://learn.microsoft.com/en-us/answers/questions/566888/type-npgsql-postgresexception-message-42p01-relati",
+   "https://comate.baidu.com/zh/page/6deiirbq5tm",
+   "https://dev.to/proofforge_live/postgres-42p01-relation-does-not-exist-in-supabase-6-causes-and-the-fix-that-does-not-leave-your-15g4"
+  ],
+  "request_id": "33ecf579-decd-4808-8394-f586c9e6aafe"
+ },
+ {
+  "id": 19,
+  "category": "errors",
+  "q": "stripe api error card_declined",
+  "targets": [
+   "docs.stripe.com",
+   "stripe.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.3904154770000332,
+  "bytes": 11746,
+  "urls": [
+   "https://fixerror.dev/stripe/card-declined",
+   "https://www.mintlify.com/peLuis123/Stripe_Back/guides/error-handling",
+   "https://www.rapidevelopers.com/stripe-guide/how-to-fix-card-declined-error-in-stripe-api",
+   "https://drdroid.io/integration-diagnosis-knowledge/stripe-billing-card-declined-error",
+   "https://www.mintlify.com/stripe/stripe-terminal-react-native/api/types/errors",
+   "https://y.uno/en/payment-error-codes/stripe",
+   "https://docs.stripe.com/error-codes",
+   "https://laracasts.com/discuss/channels/laravel/how-to-override-stripes-api-error-on-card-decline",
+   "https://github.com/stripe/stripe-terminal-react-native/issues/1045",
+   "https://medium.com/@tahakhan.dev/unit-testing-stripe-payment-decline-methods-in-node-js-using-chai-and-mocha-4a5d06b454dc"
+  ],
+  "request_id": "f142ffe2-b17a-42ef-a0f3-0c2e7d9cb5b9"
+ },
+ {
+  "id": 20,
+  "category": "errors",
+  "q": "slack api rate limiting tiers",
+  "targets": [
+   "api.slack.com",
+   "docs.slack.dev",
+   "slack.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.9912826669999504,
+  "bytes": 11639,
+  "urls": [
+   "https://rollout.com/api-hub/slack",
+   "https://www.lilachbullock.com/slack-api-rate-limits",
+   "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "https://docs.slack.dev/changelog/2018/03/01/great-rate-limits",
+   "https://api.slack.com/changelog/2018-03-great-rate-limits",
+   "https://errormedic.com/api/slack-api/resolving-slack-api-http-429-rate-limits-and-timeout-errors",
+   "https://www.conferbot.com/limits/slack",
+   "https://freeapihub.com/apis/slack-web-api",
+   "https://api-ceilings.github.io/theceiling/slack.html",
+   "https://www.activepieces.com/blog/slack-api-guide-access-rate-limits-errors-2026"
+  ],
+  "request_id": "5218b082-ad6a-432d-affd-20d3dbcad4d0"
+ },
+ {
+  "id": 21,
+  "category": "niche",
+  "q": "open source alternative to calendly",
+  "targets": [
+   "cal.com"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.463595567000084,
+  "bytes": 13789,
+  "urls": [
+   "https://mith.tech/blog/open-source-calendly-alternative",
+   "https://www.opsily.com/hosting/calcom/open-source-calendly-alternative",
+   "https://use-apify.com/blog/calendly-alternatives-2026",
+   "https://www.youtube.com/watch?v=SfdGwj4ZHLQ",
+   "https://wz-it.com/blog/calcom-open-source-alternative-calendly",
+   "https://www.linkedin.com/posts/dynamo14324_three-open-source-alternatives-to-calendly-activity-7162889360558825472-_8Bx",
+   "https://railway.com/deploy/calcom-open-source-calendly-alternative--calcom-calendly-alternative",
+   "https://medium.com/elestio/discover-cal-com-the-open-source-alternative-to-calendly-053ad78a3fff",
+   "https://opensourcedex.com/alternative-to/calendly",
+   "https://selfhostedworld.com/alternative/calendly"
+  ],
+  "request_id": "549485b8-9931-4c6b-a860-7a771c0bbf0b"
+ },
+ {
+  "id": 22,
+  "category": "niche",
+  "q": "open source notion alternative",
+  "targets": [
+   "appflowy.io",
+   "affine.pro"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.8883493719999933,
+  "bytes": 14886,
+  "urls": [
+   "https://www.notelyn.com/blog/open-source-notion-alternative",
+   "https://createwithnotion.com/best-notion-open-source-alternatives",
+   "https://www.anygen.io/showcase/open-source-notion-alternative/index.html",
+   "https://muapi.ai/open-source/alternatives/notion",
+   "https://docmost.com/blog/open-source-notion-alternatives",
+   "https://ones.com/blog/top-5-open-source-notion-alternatives",
+   "https://www.opensourcealternatives.to/alternative-to/notion",
+   "https://xwiki.com/en/blog/open-source-notion-alternatives",
+   "https://www.xda-developers.com/forget-notion-open-source-alternatives-are-better",
+   "https://baserow.io/blog/best-notion-alternatives"
+  ],
+  "request_id": "eeeacb23-1e28-4e48-825a-385d11d76e1d"
+ },
+ {
+  "id": 23,
+  "category": "niche",
+  "q": "open source postgres gui client for mac",
+  "targets": [
+   "beekeeperstudio.io"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.8865812050000841,
+  "bytes": 12015,
+  "urls": [
+   "https://postgresgui.com/download",
+   "https://postgresgui.com/ja",
+   "https://x.com/betterhn50/status/2130327052511236194",
+   "https://postgresgui.com/de",
+   "https://postgresgui.com/postgresql-gui-mac",
+   "https://postgresgui.com/open-source-postgres-gui",
+   "https://postgresgui.com/fr",
+   "https://postgresgui.com/blog/only-postgres-gui-mac-no-subscription",
+   "https://postgresgui.com",
+   "https://tabularis.dev/solutions/postgres-gui-mac"
+  ],
+  "request_id": "7fe92c2c-7d0e-4c7f-89cc-79af415cc740"
+ },
+ {
+  "id": 24,
+  "category": "niche",
+  "q": "open source api client alternative to postman",
+  "targets": [
+   "hoppscotch.io"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.9021144100001948,
+  "bytes": 12530,
+  "urls": [
+   "https://gostman.vercel.app",
+   "https://medium.com/@ananya330/top-20-open-source-cloud-free-postman-alternatives-2024-updated-c486cac48e6d",
+   "https://www.opensourcealternatives.fyi/alternatives/postman",
+   "https://goreplay.org/blog/alternative-to-postman",
+   "https://bugbug.io/blog/test-automation-tools/postman-alternatives",
+   "https://huggingface.co/furudo-erika/awesome-postman-alternatives",
+   "https://scalar.com/alternatives/postman",
+   "https://www.opensourcealternatives.fyi/projects/requestly",
+   "https://github.com/furudo-erika/awesome-postman-alternatives",
+   "https://site24x7.com/learn/postman-best-free-alternatives.html"
+  ],
+  "request_id": "dfe85226-0f9e-4370-95d0-c0236781123d"
+ },
+ {
+  "id": 25,
+  "category": "niche",
+  "q": "self-hosted password manager open source",
+  "targets": [
+   "bitwarden.com",
+   "vaultwarden"
+  ],
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.9309606080000776,
+  "bytes": 13926,
+  "urls": [
+   "https://www.pwdfortress.com/en/blog/open-source-password-manager-2026",
+   "https://reclaimthenet.org/recommended-tool/psono",
+   "https://github.com/SoulNaturalist/zero_password_manager",
+   "https://blog.octabyte.io/posts/applications/vaultwarden/vaultwarden-the-lightweight-secure-open-source-password-manager",
+   "https://openalternative.co/blog/best-self-hosted-password-managers",
+   "https://www.opensourcealternatives.to/blog/self-hosted-password-manager",
+   "https://thesoftwarescout.com/best-self-hosted-password-manager-2026-top-picks-and-how-to-run-one",
+   "https://unlocked.everykey.com/best-open-source-password-managers-of-2026-free-secure-self-hostable",
+   "https://password-managers.cybernews.com/best-open-source-password-managers",
+   "https://medevel.com/14-web-password-managers"
+  ],
+  "request_id": "c87f8882-396b-4bf2-8e3e-3cb033e09009"
+ },
+ {
+  "id": 26,
+  "category": "diversity",
+  "q": "rest api versioning best practices",
+  "targets": [
+   "martinfowler.com",
+   "restfulapi.net",
+   "swagger.io",
+   "learn.microsoft.com",
+   "aws.amazon.com"
+  ],
+  "min_targets": 4,
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.001310488999934,
+  "bytes": 12971,
+  "urls": [
+   "https://json-server.dev/rest-api-versioning",
+   "https://deepdocs.dev/rest-api-best-practices",
+   "https://www.javathinking.com/blog/versioning-a-rest-api",
+   "https://medium.com/@alrazak/understanding-rest-api-versioning-25b12b939c8d",
+   "https://dev.to/_d7eb1c1703182e3ce1782/rest-api-best-practices-endpoint-naming-versioning-and-error-handling-4321",
+   "https://moldstud.com/articles/p-best-practices-for-documenting-your-rest-api-versions-enhance-usability-and-maintainability",
+   "https://www.swiftorial.com/swiftlessons/microservices-api-development/api-design-restful/rest-api-versioning",
+   "https://codingeasypeasy.com/blog/rest-api-versioning-in-django-best-practices-and-techniques-v1-v2",
+   "https://sesamedisk.com/rest-api-design-best-practices",
+   "https://anasufyide.netlify.app/blog/rest-api-design-best-practices"
+  ],
+  "request_id": "b1f9f75f-8694-4f90-a640-ab5c25beed96"
+ },
+ {
+  "id": 27,
+  "category": "diversity",
+  "q": "kafka vs rabbitmq for event streaming",
+  "targets": [
+   "confluent.io",
+   "rabbitmq.com",
+   "cloudamqp.com",
+   "stackoverflow.com",
+   "reddit.com"
+  ],
+  "min_targets": 4,
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.4008053519999066,
+  "bytes": 14020,
+  "urls": [
+   "https://www.conduktor.io/glossary/kafka-vs-rabbitmq",
+   "https://www.linkedin.com/posts/arun-panjiyar-76b79b25a_kafka-vs-rabbitmq-whats-the-actual-difference-activity-7404928006361739265-xoNV",
+   "https://modal.com/blog/rabbitmq-vs-kafka-article",
+   "https://medium.com/@gangoladeepa/kafka-vs-rabbitmq-choosing-the-right-event-broker-for-microservices-93fd20ee2b73?source=rss------rabbitmq-5",
+   "https://www.datacamp.com/blog/kafka-vs-rabbitmq",
+   "https://www.youtube.com/watch?v=1HOVtQ-_fcE",
+   "https://www.mgsoftware.nl/en/vergelijking/kafka-vs-rabbitmq",
+   "https://www.cloudthat.com/resources/blog/decoding-kafka-vs-rabbitmq-for-modern-real-time-applications",
+   "https://www.rabbitmq.com/docs/compare/kafka",
+   "https://www.rabbitmq.com/docs/next/compare/kafka"
+  ],
+  "request_id": "8f7cae06-0925-4297-bd6c-b537138bb81a"
+ },
+ {
+  "id": 28,
+  "category": "diversity",
+  "q": "monorepo build tooling comparison",
+  "targets": [
+   "turbo.build",
+   "nx.dev",
+   "bazel.build",
+   "github.com"
+  ],
+  "min_targets": 3,
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.0251864670001396,
+  "bytes": 14341,
+  "urls": [
+   "https://hi%40sourcegraph.comsupport@sourcegraph.com/blog/monorepo-build-tools",
+   "https://hinterbuild.com/blog/monorepo-vs-multi-repo-engineering-tradeoffs",
+   "https://sourcegraph.com/blog/monorepo-build-tools",
+   "https://codelit.io/blog/monorepo-architecture-guide",
+   "https://www.devtoolsguide.com/monorepo-tools-comparison",
+   "https://www.pistack.xyz/posts/2026-09-08-javascript-monorepo-build-tools-nx-turborepo-rush-comparison",
+   "https://devopsboys.com/blog/nx-vs-turborepo-vs-bazel-monorepo-2026",
+   "https://dev.to/guang_diyuzhi_74b0fec2c09/turborepo-vs-nx-vs-lerna-monorepo-tooling-in-2026-1blb",
+   "https://blog.codercops.com/blog/monorepo-tooling-turborepo-nx-pnpm-2026",
+   "https://algoroq.io/compare-tech/turborepo-vs-nx"
+  ],
+  "request_id": "6f19d5a8-6992-4e18-911d-44a9a066ae24"
+ },
+ {
+  "id": 29,
+  "category": "diversity",
+  "q": "webassembly performance benchmarks",
+  "targets": [
+   "webassembly.org",
+   "github.com",
+   "wasmer.io",
+   "bytecodealliance.org"
+  ],
+  "min_targets": 3,
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 1.775397206000207,
+  "bytes": 13989,
+  "urls": [
+   "https://www.hostmycode.com/blog/webassembly-runtime-performance-analysis-v8-wasmtime-wamr-benchmarks-production-deployments-2026",
+   "https://github.com/BenchmarkingWasm/BenchmarkingWebAssembly",
+   "https://www.usenix.org/system/files/atc19-jangda.pdf",
+   "https://benchmarkingwasm.github.io/BenchmarkingWebAssembly",
+   "https://ar5iv.labs.arxiv.org/html/1901.09056",
+   "https://wasmruntime.com/en/benchmarks",
+   "https://www.usenix.org/conference/atc19/presentation/jangda",
+   "https://innovationregister.portdebarcelona.cat/webassembly-performance",
+   "https://www.alphaxiv.org/abs/1901.09056",
+   "https://www.youtube.com/watch?v=dK-8O-ajQQQ"
+  ],
+  "request_id": "19c4e7e0-877d-4539-bfac-224d253562a6"
+ },
+ {
+  "id": 30,
+  "category": "diversity",
+  "q": "pgvector vs pinecone comparison",
+  "targets": [
+   "github.com",
+   "pinecone.io",
+   "supabase.com",
+   "learn.microsoft.com"
+  ],
+  "min_targets": 3,
+  "rep": 1,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 2.3842492740000125,
+  "bytes": 12427,
+  "urls": [
+   "https://www.velodb.io/glossary/pinecone-vector-database",
+   "https://www.braincuber.com/blog/pinecone-vs-pgvector-which-vector-db-for-your-project",
+   "https://omiid.me/notebook/54/pgvector-vs-pinecone-for-rag",
+   "https://encore.dev/articles/pgvector-vs-pinecone",
+   "https://www.pinecone.io/blog/pg-pinecone-render",
+   "https://dev.to/mehmetakar/pinecone-vs-pgvector-vs-upstash-vector-db-benchmark-3l73",
+   "https://krunalkanojiya.com/blog/pgvector-vs-pinecone",
+   "https://www.booleanbeyond.com/en/insights/pgvector-vs-pinecone-when-postgresql-enough-vector-search",
+   "https://www.pinecone.io/blog/pinecone-vs-pgvector",
+   "https://medium.com/timescale/pgvector-vs-pinecone-vector-database-performance-and-cost-comparison-269f012f2ef4"
+  ],
+  "request_id": "f0a597bd-6a3a-418c-8711-fac868cfcab9"
+ },
+ {
+  "id": 1,
+  "category": "docs",
+  "q": "how to stream server-sent events in FastAPI responses",
+  "targets": [
+   "fastapi.tiangolo.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.36076391999995394,
+  "bytes": 14671,
+  "urls": [
+   "https://fastapi.tiangolo.com/ko/reference/sse",
+   "https://www.mintlify.com/fastapi/fastapi/advanced/server-sent-events",
+   "https://fastapi.tiangolo.com/zh-hant/tutorial/server-sent-events",
+   "https://fastapi.tiangolo.com/ja/tutorial/server-sent-events",
+   "https://dev.to/sirmax/streaming-responses-with-server-sent-events-a-practical-guide-with-python-code-135p",
+   "https://www.server-sent-events.com/backend-stream-generation-connection-management/python-fastapi-sse-implementation-guide",
+   "https://www.compilenrun.com/docs/framework/fastapi/fastapi-advanced-features/fastapi-response-streaming",
+   "https://fastapi.tiangolo.com/es/tutorial/server-sent-events",
+   "https://theneuralbase.com/fastapi/qna/server-sent-events-fastapi-llm-streaming",
+   "https://factory.ai/open-source-wikis/fastapi?page=features%2Fserver-sent-events.md"
+  ],
+  "request_id": "43f363c6-0743-4418-a1b8-d1c8ae118f02"
+ },
+ {
+  "id": 2,
+  "category": "docs",
+  "q": "postgres row-level security policy syntax",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.36967411299997366,
+  "bytes": 14429,
+  "urls": [
+   "https://www.skillsdirectory.com/skills/curiositech-postgres-row-level-security",
+   "https://help.aliyun.com/en/hologres/security-and-compliance/row-level-security",
+   "https://www.postgresql.org/docs/current/sql-createpolicy.html",
+   "https://www.enterprisedb.com/postgres-tutorials/how-implement-column-and-row-level-security-postgresql",
+   "https://neon.com/postgresql/postgresql-administration/postgresql-row-level-security",
+   "https://docs.opengauss.org/en/docs/2.0.1/docs/Developerguide/create-row-level-security-policy.html",
+   "https://www.postgresscripts.com/post/audit-row-level-security-policies-pg-policies",
+   "https://dev.to/brianmmdev/an-introduction-to-postgres-row-level-security-rls-306k",
+   "https://www.alibabacloud.com/help/en/hologres/security-and-compliance/row-level-security",
+   "https://tessl.io/registry/testland/row-level-security-postgres-reference/1.3.3"
+  ],
+  "request_id": "9983a772-a376-4dda-a61c-0a38f5dfccb5"
+ },
+ {
+  "id": 3,
+  "category": "docs",
+  "q": "github actions matrix strategy fail-fast",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.36347194400013905,
+  "bytes": 13085,
+  "urls": [
+   "https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions",
+   "https://www.stephane-robert.info/en/docs/github-actions/workflows/matrix-strategy",
+   "https://medium.com/credera-engineering/matrix-strategies-in-github-actions-56dd6defeb04",
+   "https://octopus.com/devops/github-actions/github-actions-matrix",
+   "https://oneuptime.com/blog/post/2025-12-20-github-actions-matrix-builds/view",
+   "https://adamtheautomator.com/github-actions-matrix",
+   "https://runs-on.com/github-actions/the-matrix-strategy",
+   "https://www.testmuai.com/blog/github-actions-matrix",
+   "https://www.edwardthomson.com/blog/github_actions_6_fail_fast_matrix_workflows.html",
+   "https://oneuptime.com/blog/post/2026-02-02-github-actions-matrix-builds/view"
+  ],
+  "request_id": "44fbee88-d76b-47b9-976c-4371ac4ad5a0"
+ },
+ {
+  "id": 4,
+  "category": "docs",
+  "q": "react useEffect cleanup function",
+  "targets": [
+   "react.dev"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.33102466300010747,
+  "bytes": 14820,
+  "urls": [
+   "https://medium.com/@vishalkalia.er/what-is-the-useeffect-cleanup-function-and-how-it-works-83d8c67a1a10",
+   "https://dev.to/thenamerahulkr/what-is-the-react-useeffect-cleanup-function-and-how-it-works-m1d",
+   "https://www.linkedin.com/pulse/understanding-react-useeffect-cleanup-function-sai-kumar-munagala-uwmpc",
+   "https://medium.com/zipyai/understanding-reacts-useeffect-cleanup-function-cc595b0cf200",
+   "https://www.haikel-fazzani.eu.org/reactjs/react-useeffect-hook",
+   "https://security@strapi.io/blog/what-is-react-useeffect-hook-complete-guide",
+   "https://19.react.dev/reference/react/useEffect",
+   "https://refine.dev/blog/useeffect-cleanup",
+   "https://opyjo2.hashnode.dev/cleanup-in-reacts-useeffect",
+   "https://daily-dev-tips.com/posts/react-useeffect-cleanup"
+  ],
+  "request_id": "eed0db26-0697-43ac-90e5-d9fe822ff72f"
+ },
+ {
+  "id": 5,
+  "category": "docs",
+  "q": "kubernetes liveness readiness startup probes",
+  "targets": [
+   "kubernetes.io"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.32833861099993555,
+  "bytes": 14188,
+  "urls": [
+   "https://kodekloud.com/blog/liveness-vs-readiness-vs-startup-probes",
+   "https://kubernetes.recipes/recipes/deployments/kubernetes-readiness-liveness-startup",
+   "https://hostman.com/tutorials/liveness-readiness-and-startup-probes-in-kubernetes",
+   "https://timeweb.cloud/tutorials/kubernetes/liveness-readiness-startup-probes-v-kubernetes",
+   "https://kubernetes.io/ja/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "https://www.civo.com/academy/kubernetes-objects/container-probes",
+   "https://k8s.io/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "https://www.plural.sh/blog/kubernetes-probes-types/amp",
+   "https://www.kubernetes.ltd/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "https://www.cloudoptimo.com/blog/liveness-readiness-startup-probes-kubernetes"
+  ],
+  "request_id": "c543270f-00bb-43e5-810a-1c58b895e8f3"
+ },
+ {
+  "id": 6,
+  "category": "pricing",
+  "q": "openai api pricing per million tokens",
+  "targets": [
+   "openai.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.32977228300001116,
+  "bytes": 12330,
+  "urls": [
+   "https://www.g2.com/articles/openai-api-pricing",
+   "https://devshot.co/blog/openai-api-pricing",
+   "https://justinmckelvey.com/blog/openai-api-pricing?ref=cms.llms.blog",
+   "https://comparedge.com/tools/openai-api/pricing",
+   "https://aitoolsrank.io/how/openai-api-pricing",
+   "https://leanopstech.com/blog/openai-api-pricing",
+   "https://www.cloudzero.com/blog/openai-api-cost-per-token",
+   "https://www.bearly.ai/guides/openai-api-pricing",
+   "https://aibusinessweekly.net/p/openai-api-pricing",
+   "https://costbench.com/software/llm-api-providers/openai-api"
+  ],
+  "request_id": "c3f8312f-7ac9-47bd-92f7-41ec8b331d12"
+ },
+ {
+  "id": 7,
+  "category": "pricing",
+  "q": "aws s3 standard storage pricing",
+  "targets": [
+   "aws.amazon.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.35165520800001104,
+  "bytes": 14827,
+  "urls": [
+   "https://www.cloudzero.com/blog/s3-pricing",
+   "https://www.devzero.io/blog/aws-s3-pricing",
+   "https://upstash.com/blog/aws-s3-pricing-explained-2026",
+   "https://metin@upstash.com/blog/aws-s3-pricing-explained-2026",
+   "https://www.economize.cloud/blog/aws-s3-storage-classes-pricing-features",
+   "https://filebase.com/blog/aws-s3-pricing-in-2026-what-youll-actually-pay",
+   "https://www.cloudforecast.io/blog/amazon-s3-pricing-and-optimization-guide",
+   "https://amnic.com/blogs/amazon-s3-storage-costs",
+   "https://www.usage.ai/blogs/aws/s3-pricing",
+   "https://www.cloudoptimo.com/blog/a-look-into-aws-s3-pricing-models"
+  ],
+  "request_id": "23cb33e0-aa2c-4bb7-bf7b-950638b17061"
+ },
+ {
+  "id": 8,
+  "category": "pricing",
+  "q": "stripe fees for online payments",
+  "targets": [
+   "stripe.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.367483755999956,
+  "bytes": 12591,
+  "urls": [
+   "https://www.replo.app/tools/stripe-fee-calculator",
+   "https://checkoutpage.com/blog/stripe-processing-fees",
+   "https://www.thebalance.com/what-business-owners-need-to-know-about-stripe-fees-5194251",
+   "https://www.paymentninja.com/processors/stripe",
+   "https://merchantinsiders.com/blogs/stripe-fees",
+   "https://superdupr.com/blog/stripe-fees",
+   "https://www.weaudit.com/ratings/stripe/stripe-fees",
+   "https://www.mannypay.io/beyond-the-swipe/rates-and-fees/stripe-fees-explained-what-you-really-pay-beyond-the-headline-rate",
+   "https://www.novo.co/resources/stripe-fee-calculator",
+   "https://www.expertmarket.com/uk/merchant-accounts/stripe-payments-review"
+  ],
+  "request_id": "9e03530d-d006-41b8-a4e0-dd37c6590a81"
+ },
+ {
+  "id": 9,
+  "category": "pricing",
+  "q": "supabase pricing pro plan",
+  "targets": [
+   "supabase.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3445019509999838,
+  "bytes": 13870,
+  "urls": [
+   "https://www.jetadmin.io/blog/supabase-pricing-2026-guide-to-plans-limits-and-real-world-costs",
+   "https://makerkit.dev/blog/saas/supabase-pricing",
+   "https://www.metacto.com/blogs/the-true-cost-of-supabase-a-comprehensive-guide-to-pricing-integration-and-maintenance",
+   "https://www.morningstacks.com/developer-tools/supabase-pricing",
+   "https://catdoes.com/blog/supabase-pricing",
+   "https://schematichq.com/blog/supabase-pricing",
+   "https://rafftechnologies.com/learn/compare/supabase-alternative",
+   "https://www.bytebase.com/blog/supabase-vs-aws-pricing",
+   "https://justinmckelvey.com/blog/supabase-pricing",
+   "https://www.nocode.mba/articles/supabase-pricing"
+  ],
+  "request_id": "f632a73a-500e-4b21-866a-ccb38fa47eaa"
+ },
+ {
+  "id": 10,
+  "category": "pricing",
+  "q": "vercel pro plan pricing",
+  "targets": [
+   "vercel.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.32855531600012,
+  "bytes": 14937,
+  "urls": [
+   "https://schematichq.com/blog/vercel-pricing",
+   "https://temps.sh/blog/vercel-pricing-2026-pro-plan-explained",
+   "https://vercel.com/docs/plans/pro-plan",
+   "https://vercel.com/docs/plans/pro-plan?from=graph&source_path=%2Fdocs%2Fpricing%2Fregional-pricing%2Fbom1&source_site=vercel-docs&relationship=outbound&surface=html",
+   "https://www.stork.ai/blog/vercel-pricing-2026",
+   "https://focusreactive.com/vercel-cost-optimization",
+   "https://creditforstartups.com/pricing/vercel-pricing",
+   "https://makerkit.dev/blog/saas/vercel-cost",
+   "https://benchlm.ai/vercel/pricing",
+   "https://www.withorb.com/pricing-atlas/vercel"
+  ],
+  "request_id": "d63d40cc-d235-4292-888f-a5179f98c3b2"
+ },
+ {
+  "id": 11,
+  "category": "facts",
+  "q": "company behind the terraform infrastructure tool",
+  "targets": [
+   "hashicorp.com",
+   "terraform.io"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.26925042099992424,
+  "bytes": 10953,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Terraform_(software)",
+   "https://www.ibm.com/think/topics/terraform",
+   "https://en.wikipedia.org/wiki/Terraform_(software)#:~:text=Terraform%20is%20an%20infrastructure%2Das,HCL)%2C%20or%20optionally%20JSON.",
+   "https://www.xavor.com/blog/terraform-the-ultimate-infrastructure-as-code-tool",
+   "https://www.liatrio.ai/resources/blog/6-ways-to-use-terraform",
+   "https://venturebeat.com/business/terraform-hashicorp",
+   "https://www.scalecomputing.com/resources/what-is-terraform",
+   "https://www.xtivia.com/blog/unlocking-infrastructure-potential-with-terraform",
+   "https://www.varonis.com/blog/what-is-terraform",
+   "https://alvinrajan.medium.com/automated-infrastructure-through-terraform-1a2b3159ce96"
+  ],
+  "request_id": "18296dde-bc4e-428c-b067-2ba592d2d238"
+ },
+ {
+  "id": 12,
+  "category": "facts",
+  "q": "who maintains the curl tool",
+  "targets": [
+   "curl.se"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.34679663499991875,
+  "bytes": 11991,
+  "urls": [
+   "https://curl.se/docs/thename.html",
+   "https://en.wikipedia.org/wiki/CURL",
+   "https://factory.com/open-source-wikis/curl?page=apps%2Fcurl.md",
+   "https://curl.se",
+   "https://en.wikipedia.org/wiki/CURL#cite_note-Ryan,_Ryandel,_2018-21",
+   "https://dev.to/thegatewayguy/ai-security-tools-are-drowning-open-source-maintainers-curl-is-the-canary-3mp7",
+   "https://www.youtube.com/watch?v=V5vZWHP-RqU",
+   "https://hackerstations.com/setups/daniel_stenberg",
+   "https://www.centerconsulting.com/code-library/tools/curl",
+   "https://www.youtube.com/watch?v=zGebknxFX-M"
+  ],
+  "request_id": "9ba0284d-f1e5-47ef-b6b2-ad06af5b3f11"
+ },
+ {
+  "id": 13,
+  "category": "facts",
+  "q": "gitlab company headquarters",
+  "targets": [
+   "about.gitlab.com",
+   "gitlab.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.27253887799997756,
+  "bytes": 10798,
+  "urls": [
+   "https://tavily.com/knowledge/company/Es68hwB6ZAb8",
+   "https://www.clay.com/fr/dossier/gitlab-headquarters-office-locations",
+   "https://www.zoominfo.com/hq/gitlab-office-address/372685017",
+   "https://www.leadnear.com/company/us/gitlab-inc",
+   "https://graphiq.ai/dossier/gitlab",
+   "https://deployrocketship.com/companies/gitlab",
+   "https://www.thecodew.com/p/gitlab-company-profile-2026-ai-powered.html",
+   "https://stockanalysis.com/quote/bmv/GTLB/company",
+   "https://stockinvest.us/info/GTLB",
+   "https://www.softwarelore.com/companies/gitlab"
+  ],
+  "request_id": "1316b1dc-ebae-4cdd-8a3e-3de6d78dd190"
+ },
+ {
+  "id": 14,
+  "category": "facts",
+  "q": "official website of the duckdb database",
+  "targets": [
+   "duckdb.org"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3639475479999419,
+  "bytes": 11343,
+  "urls": [
+   "https://officialpedia.com/directory/duckdb",
+   "https://en.wikipedia.org/wiki/DuckDB",
+   "https://www.duckdb.org/faq",
+   "https://github.com/duckdb/duckdb-web/blob/main/faq.md",
+   "https://tavily.com/knowledge/company/BTo9xyvwtrz0",
+   "https://duckdb.org",
+   "https://duckdb.org/docs/2.0",
+   "https://dbdb.io/db/duckdb/revisions/3",
+   "https://dbdb.io/db/duckdb",
+   "https://en.wikipedia.org/wiki/DuckDB#DuckDB_Foundation"
+  ],
+  "request_id": "22704df8-96d9-46d1-b9fa-c9e55ad9212a"
+ },
+ {
+  "id": 15,
+  "category": "facts",
+  "q": "company that develops playwright",
+  "targets": [
+   "playwright.dev",
+   "microsoft.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.35904828399998223,
+  "bytes": 12768,
+  "urls": [
+   "https://finescrape.com/webscraping-questions/playwright/who-owns-playwright",
+   "https://www.newyorklatinculture.com?p=75175",
+   "https://akta.pro/company-profiles/000m3ha/playwrights-foundation",
+   "https://beatable.co/company/playwright.dev",
+   "https://wiki.ax-h.com/content/wikipedia_en_all_maxi_2026-08/Playwrights'_Company",
+   "https://tracxn.com/d/companies/playwright/__hV65SA9N_z68pT3kbanBmVtd175eqe3yclw5gedzBPA",
+   "https://www.playpenn.org/article/playpenn-2025-resident-playwright-selections-and-reimagined-citywide-conference",
+   "https://generalistprogrammer.com/tutorials/playwright-python-package-guide",
+   "https://www.cbinsights.com/company/playwright",
+   "https://www.pacificplaycompany.com/playwright.html"
+  ],
+  "request_id": "bf738e69-e22c-4708-9682-31929a5323f3"
+ },
+ {
+  "id": 16,
+  "category": "errors",
+  "q": "http 429 retry-after header meaning",
+  "targets": [
+   "developer.mozilla.org"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.35677701600002365,
+  "bytes": 12102,
+  "urls": [
+   "https://itwiki.kr/w/HTTP_429",
+   "https://cooldev.tools/reference/http-headers/retry-after",
+   "https://www.clickminded.com/status-code-429",
+   "https://dev.to/instawebhook/handling-429-too-many-requests-and-retry-after-headers-without-starving-other-endpoints-ocl",
+   "https://epctex.com/guides/errors/429-error-code",
+   "https://www.reqkey.com/blog/429-too-many-requests-retry-after",
+   "https://motitory.com/blog/http-retry-after",
+   "https://inferensys.com/glossary/tool-calling-and-api-execution/error-handling-and-retry-logic/retry-after-header",
+   "https://serpapi.com/blog/http-429-too-many-requests",
+   "https://wpnewsify.com/blog/mdn-429-too-many-requests-and-retry-after-http-rate-limiting-vs-api-retry-strategies"
+  ],
+  "request_id": "cc63050f-71b1-4992-b179-c3df5dd04775"
+ },
+ {
+  "id": 17,
+  "category": "errors",
+  "q": "github api secondary rate limit errors",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3671597989998645,
+  "bytes": 14787,
+  "urls": [
+   "https://errormedic.com/api/github-api/troubleshooting-github-api-rate-limits-fixing-401-403-429-and-timeout-errors",
+   "https://github.com/orgs/community/discussions/182610",
+   "https://www.errormedic.com/api/github-api/troubleshooting-github-api-rate-limit-403-429-and-authentication-401-errors",
+   "https://community.latenode.com/t/why-do-i-encounter-a-rate-limit-error-when-i-have-remaining-api-calls-on-github/25029",
+   "https://www.sazabi.com/dependencies/github/rate-limits",
+   "https://github.com/hub4j/github-api/issues/1805",
+   "https://www.heatware.net/devops-cloud/api-rate-limit-exceeded-error-429",
+   "https://devopsinterviewkb.com/questions/github/repository-governance/github-api-rate-limiting-secondary-limits",
+   "https://www.throttleproxy.com/articles/fix-github-secondary-rate-limit-errors",
+   "https://webpeak.org/blog/you-have-exceeded-a-secondary-rate-limit-github"
+  ],
+  "request_id": "fe060d70-9e47-4b06-8200-f0f754e2242e"
+ },
+ {
+  "id": 18,
+  "category": "errors",
+  "q": "postgres error code 42P01",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.37222118599993337,
+  "bytes": 13417,
+  "urls": [
+   "https://builder.ai2sql.io/blog/postgresql-error-42p01-relation-does-not-exist",
+   "https://www.bytebase.com/reference/postgres/error/42p01-undefined-table-postgres",
+   "https://philipmcclarence.com/how-to-diagnose-and-fix-the-42p01-undefined_table-error-code-in-postgres",
+   "https://www.getgalaxy.io/learn/common-errors/postgresql-undefined-table-42p01-error-explained-and-fixed-250db",
+   "https://drdroid.io/stack-diagnosis/supabase-database-error-code-42p01-is-encountered-when-trying-to-query-a-table-that-does-not-exist",
+   "https://stackexplained.com/errors/postgresql",
+   "https://www.postgresql.org/docs/current/errcodes-appendix.html",
+   "https://learn.microsoft.com/en-us/answers/questions/566888/type-npgsql-postgresexception-message-42p01-relati",
+   "https://comate.baidu.com/zh/page/6deiirbq5tm",
+   "https://dev.to/proofforge_live/postgres-42p01-relation-does-not-exist-in-supabase-6-causes-and-the-fix-that-does-not-leave-your-15g4"
+  ],
+  "request_id": "7206b636-58cc-4e99-bcba-c80189a38063"
+ },
+ {
+  "id": 19,
+  "category": "errors",
+  "q": "stripe api error card_declined",
+  "targets": [
+   "docs.stripe.com",
+   "stripe.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3243835040000249,
+  "bytes": 11746,
+  "urls": [
+   "https://fixerror.dev/stripe/card-declined",
+   "https://www.mintlify.com/peLuis123/Stripe_Back/guides/error-handling",
+   "https://www.rapidevelopers.com/stripe-guide/how-to-fix-card-declined-error-in-stripe-api",
+   "https://drdroid.io/integration-diagnosis-knowledge/stripe-billing-card-declined-error",
+   "https://www.mintlify.com/stripe/stripe-terminal-react-native/api/types/errors",
+   "https://y.uno/en/payment-error-codes/stripe",
+   "https://docs.stripe.com/error-codes",
+   "https://laracasts.com/discuss/channels/laravel/how-to-override-stripes-api-error-on-card-decline",
+   "https://github.com/stripe/stripe-terminal-react-native/issues/1045",
+   "https://medium.com/@tahakhan.dev/unit-testing-stripe-payment-decline-methods-in-node-js-using-chai-and-mocha-4a5d06b454dc"
+  ],
+  "request_id": "35cd968d-f790-4941-9f8f-82ad3e4c3335"
+ },
+ {
+  "id": 20,
+  "category": "errors",
+  "q": "slack api rate limiting tiers",
+  "targets": [
+   "api.slack.com",
+   "docs.slack.dev",
+   "slack.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.33361184599993976,
+  "bytes": 11639,
+  "urls": [
+   "https://rollout.com/api-hub/slack",
+   "https://www.lilachbullock.com/slack-api-rate-limits",
+   "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "https://docs.slack.dev/changelog/2018/03/01/great-rate-limits",
+   "https://api.slack.com/changelog/2018-03-great-rate-limits",
+   "https://errormedic.com/api/slack-api/resolving-slack-api-http-429-rate-limits-and-timeout-errors",
+   "https://www.conferbot.com/limits/slack",
+   "https://freeapihub.com/apis/slack-web-api",
+   "https://api-ceilings.github.io/theceiling/slack.html",
+   "https://www.activepieces.com/blog/slack-api-guide-access-rate-limits-errors-2026"
+  ],
+  "request_id": "69dc5e9c-8ef9-49e3-b648-fc79216828e5"
+ },
+ {
+  "id": 21,
+  "category": "niche",
+  "q": "open source alternative to calendly",
+  "targets": [
+   "cal.com"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3298475850001523,
+  "bytes": 13789,
+  "urls": [
+   "https://mith.tech/blog/open-source-calendly-alternative",
+   "https://www.opsily.com/hosting/calcom/open-source-calendly-alternative",
+   "https://use-apify.com/blog/calendly-alternatives-2026",
+   "https://www.youtube.com/watch?v=SfdGwj4ZHLQ",
+   "https://wz-it.com/blog/calcom-open-source-alternative-calendly",
+   "https://www.linkedin.com/posts/dynamo14324_three-open-source-alternatives-to-calendly-activity-7162889360558825472-_8Bx",
+   "https://railway.com/deploy/calcom-open-source-calendly-alternative--calcom-calendly-alternative",
+   "https://medium.com/elestio/discover-cal-com-the-open-source-alternative-to-calendly-053ad78a3fff",
+   "https://opensourcedex.com/alternative-to/calendly",
+   "https://selfhostedworld.com/alternative/calendly"
+  ],
+  "request_id": "e128a69e-7e91-42e0-b922-31ba3ea2b3a2"
+ },
+ {
+  "id": 22,
+  "category": "niche",
+  "q": "open source notion alternative",
+  "targets": [
+   "appflowy.io",
+   "affine.pro"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.32721367199997076,
+  "bytes": 14886,
+  "urls": [
+   "https://www.notelyn.com/blog/open-source-notion-alternative",
+   "https://createwithnotion.com/best-notion-open-source-alternatives",
+   "https://www.anygen.io/showcase/open-source-notion-alternative/index.html",
+   "https://muapi.ai/open-source/alternatives/notion",
+   "https://docmost.com/blog/open-source-notion-alternatives",
+   "https://ones.com/blog/top-5-open-source-notion-alternatives",
+   "https://www.opensourcealternatives.to/alternative-to/notion",
+   "https://xwiki.com/en/blog/open-source-notion-alternatives",
+   "https://www.xda-developers.com/forget-notion-open-source-alternatives-are-better",
+   "https://baserow.io/blog/best-notion-alternatives"
+  ],
+  "request_id": "5adcb861-cc78-4c29-bd71-faf1762ce4c2"
+ },
+ {
+  "id": 23,
+  "category": "niche",
+  "q": "open source postgres gui client for mac",
+  "targets": [
+   "beekeeperstudio.io"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.33670850400017116,
+  "bytes": 12015,
+  "urls": [
+   "https://postgresgui.com/download",
+   "https://postgresgui.com/ja",
+   "https://x.com/betterhn50/status/2130327052511236194",
+   "https://postgresgui.com/de",
+   "https://postgresgui.com/postgresql-gui-mac",
+   "https://postgresgui.com/open-source-postgres-gui",
+   "https://postgresgui.com/fr",
+   "https://postgresgui.com/blog/only-postgres-gui-mac-no-subscription",
+   "https://postgresgui.com",
+   "https://tabularis.dev/solutions/postgres-gui-mac"
+  ],
+  "request_id": "8a4ad8fe-3baf-4f2d-bc50-3cd13e000767"
+ },
+ {
+  "id": 24,
+  "category": "niche",
+  "q": "open source api client alternative to postman",
+  "targets": [
+   "hoppscotch.io"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.33456337300003725,
+  "bytes": 12530,
+  "urls": [
+   "https://gostman.vercel.app",
+   "https://medium.com/@ananya330/top-20-open-source-cloud-free-postman-alternatives-2024-updated-c486cac48e6d",
+   "https://www.opensourcealternatives.fyi/alternatives/postman",
+   "https://goreplay.org/blog/alternative-to-postman",
+   "https://bugbug.io/blog/test-automation-tools/postman-alternatives",
+   "https://huggingface.co/furudo-erika/awesome-postman-alternatives",
+   "https://scalar.com/alternatives/postman",
+   "https://www.opensourcealternatives.fyi/projects/requestly",
+   "https://github.com/furudo-erika/awesome-postman-alternatives",
+   "https://site24x7.com/learn/postman-best-free-alternatives.html"
+  ],
+  "request_id": "e064b383-d2e3-45bf-a5ce-33d5d22bcb87"
+ },
+ {
+  "id": 25,
+  "category": "niche",
+  "q": "self-hosted password manager open source",
+  "targets": [
+   "bitwarden.com",
+   "vaultwarden"
+  ],
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.34370125800001006,
+  "bytes": 13926,
+  "urls": [
+   "https://www.pwdfortress.com/en/blog/open-source-password-manager-2026",
+   "https://reclaimthenet.org/recommended-tool/psono",
+   "https://github.com/SoulNaturalist/zero_password_manager",
+   "https://blog.octabyte.io/posts/applications/vaultwarden/vaultwarden-the-lightweight-secure-open-source-password-manager",
+   "https://openalternative.co/blog/best-self-hosted-password-managers",
+   "https://www.opensourcealternatives.to/blog/self-hosted-password-manager",
+   "https://thesoftwarescout.com/best-self-hosted-password-manager-2026-top-picks-and-how-to-run-one",
+   "https://unlocked.everykey.com/best-open-source-password-managers-of-2026-free-secure-self-hostable",
+   "https://password-managers.cybernews.com/best-open-source-password-managers",
+   "https://medevel.com/14-web-password-managers"
+  ],
+  "request_id": "3aee2d8b-016f-47ed-ae1f-535ce17480c3"
+ },
+ {
+  "id": 26,
+  "category": "diversity",
+  "q": "rest api versioning best practices",
+  "targets": [
+   "martinfowler.com",
+   "restfulapi.net",
+   "swagger.io",
+   "learn.microsoft.com",
+   "aws.amazon.com"
+  ],
+  "min_targets": 4,
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.33822049300010804,
+  "bytes": 12971,
+  "urls": [
+   "https://json-server.dev/rest-api-versioning",
+   "https://deepdocs.dev/rest-api-best-practices",
+   "https://www.javathinking.com/blog/versioning-a-rest-api",
+   "https://medium.com/@alrazak/understanding-rest-api-versioning-25b12b939c8d",
+   "https://dev.to/_d7eb1c1703182e3ce1782/rest-api-best-practices-endpoint-naming-versioning-and-error-handling-4321",
+   "https://moldstud.com/articles/p-best-practices-for-documenting-your-rest-api-versions-enhance-usability-and-maintainability",
+   "https://www.swiftorial.com/swiftlessons/microservices-api-development/api-design-restful/rest-api-versioning",
+   "https://codingeasypeasy.com/blog/rest-api-versioning-in-django-best-practices-and-techniques-v1-v2",
+   "https://sesamedisk.com/rest-api-design-best-practices",
+   "https://anasufyide.netlify.app/blog/rest-api-design-best-practices"
+  ],
+  "request_id": "77db6145-6d24-49da-a475-c7046e5a20a2"
+ },
+ {
+  "id": 27,
+  "category": "diversity",
+  "q": "kafka vs rabbitmq for event streaming",
+  "targets": [
+   "confluent.io",
+   "rabbitmq.com",
+   "cloudamqp.com",
+   "stackoverflow.com",
+   "reddit.com"
+  ],
+  "min_targets": 4,
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.36870086199996877,
+  "bytes": 14020,
+  "urls": [
+   "https://www.conduktor.io/glossary/kafka-vs-rabbitmq",
+   "https://www.linkedin.com/posts/arun-panjiyar-76b79b25a_kafka-vs-rabbitmq-whats-the-actual-difference-activity-7404928006361739265-xoNV",
+   "https://modal.com/blog/rabbitmq-vs-kafka-article",
+   "https://medium.com/@gangoladeepa/kafka-vs-rabbitmq-choosing-the-right-event-broker-for-microservices-93fd20ee2b73?source=rss------rabbitmq-5",
+   "https://www.datacamp.com/blog/kafka-vs-rabbitmq",
+   "https://www.youtube.com/watch?v=1HOVtQ-_fcE",
+   "https://www.mgsoftware.nl/en/vergelijking/kafka-vs-rabbitmq",
+   "https://www.cloudthat.com/resources/blog/decoding-kafka-vs-rabbitmq-for-modern-real-time-applications",
+   "https://www.rabbitmq.com/docs/compare/kafka",
+   "https://www.rabbitmq.com/docs/next/compare/kafka"
+  ],
+  "request_id": "f46b7e7e-7d06-480e-a786-fbfcba103779"
+ },
+ {
+  "id": 28,
+  "category": "diversity",
+  "q": "monorepo build tooling comparison",
+  "targets": [
+   "turbo.build",
+   "nx.dev",
+   "bazel.build",
+   "github.com"
+  ],
+  "min_targets": 3,
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3388091459999032,
+  "bytes": 14341,
+  "urls": [
+   "https://hi%40sourcegraph.comsupport@sourcegraph.com/blog/monorepo-build-tools",
+   "https://hinterbuild.com/blog/monorepo-vs-multi-repo-engineering-tradeoffs",
+   "https://sourcegraph.com/blog/monorepo-build-tools",
+   "https://codelit.io/blog/monorepo-architecture-guide",
+   "https://www.devtoolsguide.com/monorepo-tools-comparison",
+   "https://www.pistack.xyz/posts/2026-09-08-javascript-monorepo-build-tools-nx-turborepo-rush-comparison",
+   "https://devopsboys.com/blog/nx-vs-turborepo-vs-bazel-monorepo-2026",
+   "https://dev.to/guang_diyuzhi_74b0fec2c09/turborepo-vs-nx-vs-lerna-monorepo-tooling-in-2026-1blb",
+   "https://blog.codercops.com/blog/monorepo-tooling-turborepo-nx-pnpm-2026",
+   "https://algoroq.io/compare-tech/turborepo-vs-nx"
+  ],
+  "request_id": "b159fc10-d6fa-4638-80dd-74e831dbb833"
+ },
+ {
+  "id": 29,
+  "category": "diversity",
+  "q": "webassembly performance benchmarks",
+  "targets": [
+   "webassembly.org",
+   "github.com",
+   "wasmer.io",
+   "bytecodealliance.org"
+  ],
+  "min_targets": 3,
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.4067614389998653,
+  "bytes": 13989,
+  "urls": [
+   "https://www.hostmycode.com/blog/webassembly-runtime-performance-analysis-v8-wasmtime-wamr-benchmarks-production-deployments-2026",
+   "https://github.com/BenchmarkingWasm/BenchmarkingWebAssembly",
+   "https://www.usenix.org/system/files/atc19-jangda.pdf",
+   "https://benchmarkingwasm.github.io/BenchmarkingWebAssembly",
+   "https://ar5iv.labs.arxiv.org/html/1901.09056",
+   "https://wasmruntime.com/en/benchmarks",
+   "https://www.usenix.org/conference/atc19/presentation/jangda",
+   "https://innovationregister.portdebarcelona.cat/webassembly-performance",
+   "https://www.alphaxiv.org/abs/1901.09056",
+   "https://www.youtube.com/watch?v=dK-8O-ajQQQ"
+  ],
+  "request_id": "0c1e1509-7b61-44b5-a90e-ba748a90f68f"
+ },
+ {
+  "id": 30,
+  "category": "diversity",
+  "q": "pgvector vs pinecone comparison",
+  "targets": [
+   "github.com",
+   "pinecone.io",
+   "supabase.com",
+   "learn.microsoft.com"
+  ],
+  "min_targets": 3,
+  "rep": 2,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.37245454699996117,
+  "bytes": 12427,
+  "urls": [
+   "https://www.velodb.io/glossary/pinecone-vector-database",
+   "https://www.braincuber.com/blog/pinecone-vs-pgvector-which-vector-db-for-your-project",
+   "https://omiid.me/notebook/54/pgvector-vs-pinecone-for-rag",
+   "https://encore.dev/articles/pgvector-vs-pinecone",
+   "https://www.pinecone.io/blog/pg-pinecone-render",
+   "https://dev.to/mehmetakar/pinecone-vs-pgvector-vs-upstash-vector-db-benchmark-3l73",
+   "https://krunalkanojiya.com/blog/pgvector-vs-pinecone",
+   "https://www.booleanbeyond.com/en/insights/pgvector-vs-pinecone-when-postgresql-enough-vector-search",
+   "https://www.pinecone.io/blog/pinecone-vs-pgvector",
+   "https://medium.com/timescale/pgvector-vs-pinecone-vector-database-performance-and-cost-comparison-269f012f2ef4"
+  ],
+  "request_id": "13dfb456-fec4-47be-9df4-dfedc936dd9c"
+ },
+ {
+  "id": 1,
+  "category": "docs",
+  "q": "how to stream server-sent events in FastAPI responses",
+  "targets": [
+   "fastapi.tiangolo.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3476071919999413,
+  "bytes": 14671,
+  "urls": [
+   "https://fastapi.tiangolo.com/ko/reference/sse",
+   "https://www.mintlify.com/fastapi/fastapi/advanced/server-sent-events",
+   "https://fastapi.tiangolo.com/zh-hant/tutorial/server-sent-events",
+   "https://fastapi.tiangolo.com/ja/tutorial/server-sent-events",
+   "https://dev.to/sirmax/streaming-responses-with-server-sent-events-a-practical-guide-with-python-code-135p",
+   "https://www.server-sent-events.com/backend-stream-generation-connection-management/python-fastapi-sse-implementation-guide",
+   "https://www.compilenrun.com/docs/framework/fastapi/fastapi-advanced-features/fastapi-response-streaming",
+   "https://fastapi.tiangolo.com/es/tutorial/server-sent-events",
+   "https://theneuralbase.com/fastapi/qna/server-sent-events-fastapi-llm-streaming",
+   "https://factory.ai/open-source-wikis/fastapi?page=features%2Fserver-sent-events.md"
+  ],
+  "request_id": "17286ebc-3541-4fc3-a588-006f6ca127d6"
+ },
+ {
+  "id": 2,
+  "category": "docs",
+  "q": "postgres row-level security policy syntax",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3312394240001595,
+  "bytes": 14429,
+  "urls": [
+   "https://www.skillsdirectory.com/skills/curiositech-postgres-row-level-security",
+   "https://help.aliyun.com/en/hologres/security-and-compliance/row-level-security",
+   "https://www.postgresql.org/docs/current/sql-createpolicy.html",
+   "https://www.enterprisedb.com/postgres-tutorials/how-implement-column-and-row-level-security-postgresql",
+   "https://neon.com/postgresql/postgresql-administration/postgresql-row-level-security",
+   "https://docs.opengauss.org/en/docs/2.0.1/docs/Developerguide/create-row-level-security-policy.html",
+   "https://www.postgresscripts.com/post/audit-row-level-security-policies-pg-policies",
+   "https://dev.to/brianmmdev/an-introduction-to-postgres-row-level-security-rls-306k",
+   "https://www.alibabacloud.com/help/en/hologres/security-and-compliance/row-level-security",
+   "https://tessl.io/registry/testland/row-level-security-postgres-reference/1.3.3"
+  ],
+  "request_id": "10079189-dd67-43b9-8098-90a400421e10"
+ },
+ {
+  "id": 3,
+  "category": "docs",
+  "q": "github actions matrix strategy fail-fast",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.335723655000038,
+  "bytes": 13085,
+  "urls": [
+   "https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions",
+   "https://www.stephane-robert.info/en/docs/github-actions/workflows/matrix-strategy",
+   "https://medium.com/credera-engineering/matrix-strategies-in-github-actions-56dd6defeb04",
+   "https://octopus.com/devops/github-actions/github-actions-matrix",
+   "https://oneuptime.com/blog/post/2025-12-20-github-actions-matrix-builds/view",
+   "https://adamtheautomator.com/github-actions-matrix",
+   "https://runs-on.com/github-actions/the-matrix-strategy",
+   "https://www.testmuai.com/blog/github-actions-matrix",
+   "https://www.edwardthomson.com/blog/github_actions_6_fail_fast_matrix_workflows.html",
+   "https://oneuptime.com/blog/post/2026-02-02-github-actions-matrix-builds/view"
+  ],
+  "request_id": "0380d572-09d9-4f07-bf21-f93951ac5b7d"
+ },
+ {
+  "id": 4,
+  "category": "docs",
+  "q": "react useEffect cleanup function",
+  "targets": [
+   "react.dev"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3399524620001557,
+  "bytes": 14820,
+  "urls": [
+   "https://medium.com/@vishalkalia.er/what-is-the-useeffect-cleanup-function-and-how-it-works-83d8c67a1a10",
+   "https://dev.to/thenamerahulkr/what-is-the-react-useeffect-cleanup-function-and-how-it-works-m1d",
+   "https://www.linkedin.com/pulse/understanding-react-useeffect-cleanup-function-sai-kumar-munagala-uwmpc",
+   "https://medium.com/zipyai/understanding-reacts-useeffect-cleanup-function-cc595b0cf200",
+   "https://www.haikel-fazzani.eu.org/reactjs/react-useeffect-hook",
+   "https://security@strapi.io/blog/what-is-react-useeffect-hook-complete-guide",
+   "https://19.react.dev/reference/react/useEffect",
+   "https://refine.dev/blog/useeffect-cleanup",
+   "https://opyjo2.hashnode.dev/cleanup-in-reacts-useeffect",
+   "https://daily-dev-tips.com/posts/react-useeffect-cleanup"
+  ],
+  "request_id": "f66feedf-7d92-4086-a1db-55c57d15c5d5"
+ },
+ {
+  "id": 5,
+  "category": "docs",
+  "q": "kubernetes liveness readiness startup probes",
+  "targets": [
+   "kubernetes.io"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3434031710000909,
+  "bytes": 14188,
+  "urls": [
+   "https://kodekloud.com/blog/liveness-vs-readiness-vs-startup-probes",
+   "https://kubernetes.recipes/recipes/deployments/kubernetes-readiness-liveness-startup",
+   "https://hostman.com/tutorials/liveness-readiness-and-startup-probes-in-kubernetes",
+   "https://timeweb.cloud/tutorials/kubernetes/liveness-readiness-startup-probes-v-kubernetes",
+   "https://kubernetes.io/ja/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "https://www.civo.com/academy/kubernetes-objects/container-probes",
+   "https://k8s.io/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "https://www.plural.sh/blog/kubernetes-probes-types/amp",
+   "https://www.kubernetes.ltd/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "https://www.cloudoptimo.com/blog/liveness-readiness-startup-probes-kubernetes"
+  ],
+  "request_id": "34482ea9-012b-4e16-9fc6-73cc35ab7872"
+ },
+ {
+  "id": 6,
+  "category": "pricing",
+  "q": "openai api pricing per million tokens",
+  "targets": [
+   "openai.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.34338191999995615,
+  "bytes": 12330,
+  "urls": [
+   "https://www.g2.com/articles/openai-api-pricing",
+   "https://devshot.co/blog/openai-api-pricing",
+   "https://justinmckelvey.com/blog/openai-api-pricing?ref=cms.llms.blog",
+   "https://comparedge.com/tools/openai-api/pricing",
+   "https://aitoolsrank.io/how/openai-api-pricing",
+   "https://leanopstech.com/blog/openai-api-pricing",
+   "https://www.cloudzero.com/blog/openai-api-cost-per-token",
+   "https://www.bearly.ai/guides/openai-api-pricing",
+   "https://aibusinessweekly.net/p/openai-api-pricing",
+   "https://costbench.com/software/llm-api-providers/openai-api"
+  ],
+  "request_id": "50169978-e562-4ffb-8262-bc17027c419b"
+ },
+ {
+  "id": 7,
+  "category": "pricing",
+  "q": "aws s3 standard storage pricing",
+  "targets": [
+   "aws.amazon.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3914223460001267,
+  "bytes": 14827,
+  "urls": [
+   "https://www.cloudzero.com/blog/s3-pricing",
+   "https://www.devzero.io/blog/aws-s3-pricing",
+   "https://upstash.com/blog/aws-s3-pricing-explained-2026",
+   "https://metin@upstash.com/blog/aws-s3-pricing-explained-2026",
+   "https://www.economize.cloud/blog/aws-s3-storage-classes-pricing-features",
+   "https://filebase.com/blog/aws-s3-pricing-in-2026-what-youll-actually-pay",
+   "https://www.cloudforecast.io/blog/amazon-s3-pricing-and-optimization-guide",
+   "https://amnic.com/blogs/amazon-s3-storage-costs",
+   "https://www.usage.ai/blogs/aws/s3-pricing",
+   "https://www.cloudoptimo.com/blog/a-look-into-aws-s3-pricing-models"
+  ],
+  "request_id": "539980f4-d20e-4a50-9320-bf8703727ab4"
+ },
+ {
+  "id": 8,
+  "category": "pricing",
+  "q": "stripe fees for online payments",
+  "targets": [
+   "stripe.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.33532196199985265,
+  "bytes": 12591,
+  "urls": [
+   "https://www.replo.app/tools/stripe-fee-calculator",
+   "https://checkoutpage.com/blog/stripe-processing-fees",
+   "https://www.thebalance.com/what-business-owners-need-to-know-about-stripe-fees-5194251",
+   "https://www.paymentninja.com/processors/stripe",
+   "https://merchantinsiders.com/blogs/stripe-fees",
+   "https://superdupr.com/blog/stripe-fees",
+   "https://www.weaudit.com/ratings/stripe/stripe-fees",
+   "https://www.mannypay.io/beyond-the-swipe/rates-and-fees/stripe-fees-explained-what-you-really-pay-beyond-the-headline-rate",
+   "https://www.novo.co/resources/stripe-fee-calculator",
+   "https://www.expertmarket.com/uk/merchant-accounts/stripe-payments-review"
+  ],
+  "request_id": "79b72f20-e001-4954-9740-f31c69e8421f"
+ },
+ {
+  "id": 9,
+  "category": "pricing",
+  "q": "supabase pricing pro plan",
+  "targets": [
+   "supabase.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.34518822099994395,
+  "bytes": 13870,
+  "urls": [
+   "https://www.jetadmin.io/blog/supabase-pricing-2026-guide-to-plans-limits-and-real-world-costs",
+   "https://makerkit.dev/blog/saas/supabase-pricing",
+   "https://www.metacto.com/blogs/the-true-cost-of-supabase-a-comprehensive-guide-to-pricing-integration-and-maintenance",
+   "https://www.morningstacks.com/developer-tools/supabase-pricing",
+   "https://catdoes.com/blog/supabase-pricing",
+   "https://schematichq.com/blog/supabase-pricing",
+   "https://rafftechnologies.com/learn/compare/supabase-alternative",
+   "https://www.bytebase.com/blog/supabase-vs-aws-pricing",
+   "https://justinmckelvey.com/blog/supabase-pricing",
+   "https://www.nocode.mba/articles/supabase-pricing"
+  ],
+  "request_id": "15e39163-9437-43c1-b74d-e652ecbb6af1"
+ },
+ {
+  "id": 10,
+  "category": "pricing",
+  "q": "vercel pro plan pricing",
+  "targets": [
+   "vercel.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.32628612000007706,
+  "bytes": 14937,
+  "urls": [
+   "https://schematichq.com/blog/vercel-pricing",
+   "https://temps.sh/blog/vercel-pricing-2026-pro-plan-explained",
+   "https://vercel.com/docs/plans/pro-plan",
+   "https://vercel.com/docs/plans/pro-plan?from=graph&source_path=%2Fdocs%2Fpricing%2Fregional-pricing%2Fbom1&source_site=vercel-docs&relationship=outbound&surface=html",
+   "https://www.stork.ai/blog/vercel-pricing-2026",
+   "https://focusreactive.com/vercel-cost-optimization",
+   "https://creditforstartups.com/pricing/vercel-pricing",
+   "https://makerkit.dev/blog/saas/vercel-cost",
+   "https://benchlm.ai/vercel/pricing",
+   "https://www.withorb.com/pricing-atlas/vercel"
+  ],
+  "request_id": "fa6f4aa3-053d-4a6e-a6cb-ead69e7df6c0"
+ },
+ {
+  "id": 11,
+  "category": "facts",
+  "q": "company behind the terraform infrastructure tool",
+  "targets": [
+   "hashicorp.com",
+   "terraform.io"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.2740535009997984,
+  "bytes": 10953,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Terraform_(software)",
+   "https://www.ibm.com/think/topics/terraform",
+   "https://en.wikipedia.org/wiki/Terraform_(software)#:~:text=Terraform%20is%20an%20infrastructure%2Das,HCL)%2C%20or%20optionally%20JSON.",
+   "https://www.xavor.com/blog/terraform-the-ultimate-infrastructure-as-code-tool",
+   "https://www.liatrio.ai/resources/blog/6-ways-to-use-terraform",
+   "https://venturebeat.com/business/terraform-hashicorp",
+   "https://www.scalecomputing.com/resources/what-is-terraform",
+   "https://www.xtivia.com/blog/unlocking-infrastructure-potential-with-terraform",
+   "https://www.varonis.com/blog/what-is-terraform",
+   "https://alvinrajan.medium.com/automated-infrastructure-through-terraform-1a2b3159ce96"
+  ],
+  "request_id": "dcd510a6-a7c9-45b8-ba86-a485aa3ce52a"
+ },
+ {
+  "id": 12,
+  "category": "facts",
+  "q": "who maintains the curl tool",
+  "targets": [
+   "curl.se"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3701497270001255,
+  "bytes": 11991,
+  "urls": [
+   "https://curl.se/docs/thename.html",
+   "https://en.wikipedia.org/wiki/CURL",
+   "https://factory.com/open-source-wikis/curl?page=apps%2Fcurl.md",
+   "https://curl.se",
+   "https://en.wikipedia.org/wiki/CURL#cite_note-Ryan,_Ryandel,_2018-21",
+   "https://dev.to/thegatewayguy/ai-security-tools-are-drowning-open-source-maintainers-curl-is-the-canary-3mp7",
+   "https://www.youtube.com/watch?v=V5vZWHP-RqU",
+   "https://hackerstations.com/setups/daniel_stenberg",
+   "https://www.centerconsulting.com/code-library/tools/curl",
+   "https://www.youtube.com/watch?v=zGebknxFX-M"
+  ],
+  "request_id": "88299400-8523-4923-8aa3-9dd01d11cbed"
+ },
+ {
+  "id": 13,
+  "category": "facts",
+  "q": "gitlab company headquarters",
+  "targets": [
+   "about.gitlab.com",
+   "gitlab.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.2736612530000002,
+  "bytes": 10798,
+  "urls": [
+   "https://tavily.com/knowledge/company/Es68hwB6ZAb8",
+   "https://www.clay.com/fr/dossier/gitlab-headquarters-office-locations",
+   "https://www.zoominfo.com/hq/gitlab-office-address/372685017",
+   "https://www.leadnear.com/company/us/gitlab-inc",
+   "https://graphiq.ai/dossier/gitlab",
+   "https://deployrocketship.com/companies/gitlab",
+   "https://www.thecodew.com/p/gitlab-company-profile-2026-ai-powered.html",
+   "https://stockanalysis.com/quote/bmv/GTLB/company",
+   "https://stockinvest.us/info/GTLB",
+   "https://www.softwarelore.com/companies/gitlab"
+  ],
+  "request_id": "f434c092-2795-4bc4-9d7e-4335aa31cf8a"
+ },
+ {
+  "id": 14,
+  "category": "facts",
+  "q": "official website of the duckdb database",
+  "targets": [
+   "duckdb.org"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.36302391200001694,
+  "bytes": 11343,
+  "urls": [
+   "https://officialpedia.com/directory/duckdb",
+   "https://en.wikipedia.org/wiki/DuckDB",
+   "https://www.duckdb.org/faq",
+   "https://github.com/duckdb/duckdb-web/blob/main/faq.md",
+   "https://tavily.com/knowledge/company/BTo9xyvwtrz0",
+   "https://duckdb.org",
+   "https://duckdb.org/docs/2.0",
+   "https://dbdb.io/db/duckdb/revisions/3",
+   "https://dbdb.io/db/duckdb",
+   "https://en.wikipedia.org/wiki/DuckDB#DuckDB_Foundation"
+  ],
+  "request_id": "281909d2-17c8-490e-b951-eb5c8e4b0756"
+ },
+ {
+  "id": 15,
+  "category": "facts",
+  "q": "company that develops playwright",
+  "targets": [
+   "playwright.dev",
+   "microsoft.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.36954621100016993,
+  "bytes": 12768,
+  "urls": [
+   "https://finescrape.com/webscraping-questions/playwright/who-owns-playwright",
+   "https://www.newyorklatinculture.com?p=75175",
+   "https://akta.pro/company-profiles/000m3ha/playwrights-foundation",
+   "https://beatable.co/company/playwright.dev",
+   "https://wiki.ax-h.com/content/wikipedia_en_all_maxi_2026-08/Playwrights'_Company",
+   "https://tracxn.com/d/companies/playwright/__hV65SA9N_z68pT3kbanBmVtd175eqe3yclw5gedzBPA",
+   "https://www.playpenn.org/article/playpenn-2025-resident-playwright-selections-and-reimagined-citywide-conference",
+   "https://generalistprogrammer.com/tutorials/playwright-python-package-guide",
+   "https://www.cbinsights.com/company/playwright",
+   "https://www.pacificplaycompany.com/playwright.html"
+  ],
+  "request_id": "bb092310-f325-4257-870f-8f355ca8df83"
+ },
+ {
+  "id": 16,
+  "category": "errors",
+  "q": "http 429 retry-after header meaning",
+  "targets": [
+   "developer.mozilla.org"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.36389246499993533,
+  "bytes": 12102,
+  "urls": [
+   "https://itwiki.kr/w/HTTP_429",
+   "https://cooldev.tools/reference/http-headers/retry-after",
+   "https://www.clickminded.com/status-code-429",
+   "https://dev.to/instawebhook/handling-429-too-many-requests-and-retry-after-headers-without-starving-other-endpoints-ocl",
+   "https://epctex.com/guides/errors/429-error-code",
+   "https://www.reqkey.com/blog/429-too-many-requests-retry-after",
+   "https://motitory.com/blog/http-retry-after",
+   "https://inferensys.com/glossary/tool-calling-and-api-execution/error-handling-and-retry-logic/retry-after-header",
+   "https://serpapi.com/blog/http-429-too-many-requests",
+   "https://wpnewsify.com/blog/mdn-429-too-many-requests-and-retry-after-http-rate-limiting-vs-api-retry-strategies"
+  ],
+  "request_id": "6fd2d958-3bd3-4686-b3b4-62aba0e8fbb0"
+ },
+ {
+  "id": 17,
+  "category": "errors",
+  "q": "github api secondary rate limit errors",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3620452220000061,
+  "bytes": 14787,
+  "urls": [
+   "https://errormedic.com/api/github-api/troubleshooting-github-api-rate-limits-fixing-401-403-429-and-timeout-errors",
+   "https://github.com/orgs/community/discussions/182610",
+   "https://www.errormedic.com/api/github-api/troubleshooting-github-api-rate-limit-403-429-and-authentication-401-errors",
+   "https://community.latenode.com/t/why-do-i-encounter-a-rate-limit-error-when-i-have-remaining-api-calls-on-github/25029",
+   "https://www.sazabi.com/dependencies/github/rate-limits",
+   "https://github.com/hub4j/github-api/issues/1805",
+   "https://www.heatware.net/devops-cloud/api-rate-limit-exceeded-error-429",
+   "https://devopsinterviewkb.com/questions/github/repository-governance/github-api-rate-limiting-secondary-limits",
+   "https://www.throttleproxy.com/articles/fix-github-secondary-rate-limit-errors",
+   "https://webpeak.org/blog/you-have-exceeded-a-secondary-rate-limit-github"
+  ],
+  "request_id": "485e0569-2f7e-46df-b6e0-4c7fc6bdf0bb"
+ },
+ {
+  "id": 18,
+  "category": "errors",
+  "q": "postgres error code 42P01",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3395931529998961,
+  "bytes": 13417,
+  "urls": [
+   "https://builder.ai2sql.io/blog/postgresql-error-42p01-relation-does-not-exist",
+   "https://www.bytebase.com/reference/postgres/error/42p01-undefined-table-postgres",
+   "https://philipmcclarence.com/how-to-diagnose-and-fix-the-42p01-undefined_table-error-code-in-postgres",
+   "https://www.getgalaxy.io/learn/common-errors/postgresql-undefined-table-42p01-error-explained-and-fixed-250db",
+   "https://drdroid.io/stack-diagnosis/supabase-database-error-code-42p01-is-encountered-when-trying-to-query-a-table-that-does-not-exist",
+   "https://stackexplained.com/errors/postgresql",
+   "https://www.postgresql.org/docs/current/errcodes-appendix.html",
+   "https://learn.microsoft.com/en-us/answers/questions/566888/type-npgsql-postgresexception-message-42p01-relati",
+   "https://comate.baidu.com/zh/page/6deiirbq5tm",
+   "https://dev.to/proofforge_live/postgres-42p01-relation-does-not-exist-in-supabase-6-causes-and-the-fix-that-does-not-leave-your-15g4"
+  ],
+  "request_id": "05ed3553-ee7c-4339-a191-e87ce2f86b81"
+ },
+ {
+  "id": 19,
+  "category": "errors",
+  "q": "stripe api error card_declined",
+  "targets": [
+   "docs.stripe.com",
+   "stripe.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3386003130001427,
+  "bytes": 11746,
+  "urls": [
+   "https://fixerror.dev/stripe/card-declined",
+   "https://www.mintlify.com/peLuis123/Stripe_Back/guides/error-handling",
+   "https://www.rapidevelopers.com/stripe-guide/how-to-fix-card-declined-error-in-stripe-api",
+   "https://drdroid.io/integration-diagnosis-knowledge/stripe-billing-card-declined-error",
+   "https://www.mintlify.com/stripe/stripe-terminal-react-native/api/types/errors",
+   "https://y.uno/en/payment-error-codes/stripe",
+   "https://docs.stripe.com/error-codes",
+   "https://laracasts.com/discuss/channels/laravel/how-to-override-stripes-api-error-on-card-decline",
+   "https://github.com/stripe/stripe-terminal-react-native/issues/1045",
+   "https://medium.com/@tahakhan.dev/unit-testing-stripe-payment-decline-methods-in-node-js-using-chai-and-mocha-4a5d06b454dc"
+  ],
+  "request_id": "e943ef52-af0c-4da5-a763-dad6500e9a1a"
+ },
+ {
+  "id": 20,
+  "category": "errors",
+  "q": "slack api rate limiting tiers",
+  "targets": [
+   "api.slack.com",
+   "docs.slack.dev",
+   "slack.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.33298476400000254,
+  "bytes": 11639,
+  "urls": [
+   "https://rollout.com/api-hub/slack",
+   "https://www.lilachbullock.com/slack-api-rate-limits",
+   "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "https://docs.slack.dev/changelog/2018/03/01/great-rate-limits",
+   "https://api.slack.com/changelog/2018-03-great-rate-limits",
+   "https://errormedic.com/api/slack-api/resolving-slack-api-http-429-rate-limits-and-timeout-errors",
+   "https://www.conferbot.com/limits/slack",
+   "https://freeapihub.com/apis/slack-web-api",
+   "https://api-ceilings.github.io/theceiling/slack.html",
+   "https://www.activepieces.com/blog/slack-api-guide-access-rate-limits-errors-2026"
+  ],
+  "request_id": "34172729-5068-4706-aa42-db5c9abfe034"
+ },
+ {
+  "id": 21,
+  "category": "niche",
+  "q": "open source alternative to calendly",
+  "targets": [
+   "cal.com"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3419348380000429,
+  "bytes": 13789,
+  "urls": [
+   "https://mith.tech/blog/open-source-calendly-alternative",
+   "https://www.opsily.com/hosting/calcom/open-source-calendly-alternative",
+   "https://use-apify.com/blog/calendly-alternatives-2026",
+   "https://www.youtube.com/watch?v=SfdGwj4ZHLQ",
+   "https://wz-it.com/blog/calcom-open-source-alternative-calendly",
+   "https://www.linkedin.com/posts/dynamo14324_three-open-source-alternatives-to-calendly-activity-7162889360558825472-_8Bx",
+   "https://railway.com/deploy/calcom-open-source-calendly-alternative--calcom-calendly-alternative",
+   "https://medium.com/elestio/discover-cal-com-the-open-source-alternative-to-calendly-053ad78a3fff",
+   "https://opensourcedex.com/alternative-to/calendly",
+   "https://selfhostedworld.com/alternative/calendly"
+  ],
+  "request_id": "fe776354-0803-4db0-9432-ba65a6128403"
+ },
+ {
+  "id": 22,
+  "category": "niche",
+  "q": "open source notion alternative",
+  "targets": [
+   "appflowy.io",
+   "affine.pro"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3370757339998818,
+  "bytes": 14886,
+  "urls": [
+   "https://www.notelyn.com/blog/open-source-notion-alternative",
+   "https://createwithnotion.com/best-notion-open-source-alternatives",
+   "https://www.anygen.io/showcase/open-source-notion-alternative/index.html",
+   "https://muapi.ai/open-source/alternatives/notion",
+   "https://docmost.com/blog/open-source-notion-alternatives",
+   "https://ones.com/blog/top-5-open-source-notion-alternatives",
+   "https://www.opensourcealternatives.to/alternative-to/notion",
+   "https://xwiki.com/en/blog/open-source-notion-alternatives",
+   "https://www.xda-developers.com/forget-notion-open-source-alternatives-are-better",
+   "https://baserow.io/blog/best-notion-alternatives"
+  ],
+  "request_id": "8b3dad15-17fe-4ffd-b951-d95556ca6f26"
+ },
+ {
+  "id": 23,
+  "category": "niche",
+  "q": "open source postgres gui client for mac",
+  "targets": [
+   "beekeeperstudio.io"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3394623260001026,
+  "bytes": 12015,
+  "urls": [
+   "https://postgresgui.com/download",
+   "https://postgresgui.com/ja",
+   "https://x.com/betterhn50/status/2130327052511236194",
+   "https://postgresgui.com/de",
+   "https://postgresgui.com/postgresql-gui-mac",
+   "https://postgresgui.com/open-source-postgres-gui",
+   "https://postgresgui.com/fr",
+   "https://postgresgui.com/blog/only-postgres-gui-mac-no-subscription",
+   "https://postgresgui.com",
+   "https://tabularis.dev/solutions/postgres-gui-mac"
+  ],
+  "request_id": "adb2991e-3820-41b7-a70a-aa852d1674b7"
+ },
+ {
+  "id": 24,
+  "category": "niche",
+  "q": "open source api client alternative to postman",
+  "targets": [
+   "hoppscotch.io"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.32876005299999633,
+  "bytes": 12530,
+  "urls": [
+   "https://gostman.vercel.app",
+   "https://medium.com/@ananya330/top-20-open-source-cloud-free-postman-alternatives-2024-updated-c486cac48e6d",
+   "https://www.opensourcealternatives.fyi/alternatives/postman",
+   "https://goreplay.org/blog/alternative-to-postman",
+   "https://bugbug.io/blog/test-automation-tools/postman-alternatives",
+   "https://huggingface.co/furudo-erika/awesome-postman-alternatives",
+   "https://scalar.com/alternatives/postman",
+   "https://www.opensourcealternatives.fyi/projects/requestly",
+   "https://github.com/furudo-erika/awesome-postman-alternatives",
+   "https://site24x7.com/learn/postman-best-free-alternatives.html"
+  ],
+  "request_id": "521d4b40-5c64-4457-8c9c-c9278042b9ce"
+ },
+ {
+  "id": 25,
+  "category": "niche",
+  "q": "self-hosted password manager open source",
+  "targets": [
+   "bitwarden.com",
+   "vaultwarden"
+  ],
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.33334681799988175,
+  "bytes": 13926,
+  "urls": [
+   "https://www.pwdfortress.com/en/blog/open-source-password-manager-2026",
+   "https://reclaimthenet.org/recommended-tool/psono",
+   "https://github.com/SoulNaturalist/zero_password_manager",
+   "https://blog.octabyte.io/posts/applications/vaultwarden/vaultwarden-the-lightweight-secure-open-source-password-manager",
+   "https://openalternative.co/blog/best-self-hosted-password-managers",
+   "https://www.opensourcealternatives.to/blog/self-hosted-password-manager",
+   "https://thesoftwarescout.com/best-self-hosted-password-manager-2026-top-picks-and-how-to-run-one",
+   "https://unlocked.everykey.com/best-open-source-password-managers-of-2026-free-secure-self-hostable",
+   "https://password-managers.cybernews.com/best-open-source-password-managers",
+   "https://medevel.com/14-web-password-managers"
+  ],
+  "request_id": "8359eca4-fc18-4b91-ab64-6fe9884fbb9c"
+ },
+ {
+  "id": 26,
+  "category": "diversity",
+  "q": "rest api versioning best practices",
+  "targets": [
+   "martinfowler.com",
+   "restfulapi.net",
+   "swagger.io",
+   "learn.microsoft.com",
+   "aws.amazon.com"
+  ],
+  "min_targets": 4,
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.35977625700002136,
+  "bytes": 12971,
+  "urls": [
+   "https://json-server.dev/rest-api-versioning",
+   "https://deepdocs.dev/rest-api-best-practices",
+   "https://www.javathinking.com/blog/versioning-a-rest-api",
+   "https://medium.com/@alrazak/understanding-rest-api-versioning-25b12b939c8d",
+   "https://dev.to/_d7eb1c1703182e3ce1782/rest-api-best-practices-endpoint-naming-versioning-and-error-handling-4321",
+   "https://moldstud.com/articles/p-best-practices-for-documenting-your-rest-api-versions-enhance-usability-and-maintainability",
+   "https://www.swiftorial.com/swiftlessons/microservices-api-development/api-design-restful/rest-api-versioning",
+   "https://codingeasypeasy.com/blog/rest-api-versioning-in-django-best-practices-and-techniques-v1-v2",
+   "https://sesamedisk.com/rest-api-design-best-practices",
+   "https://anasufyide.netlify.app/blog/rest-api-design-best-practices"
+  ],
+  "request_id": "2f4f1ae9-bcd8-41b7-b953-5ef763c8499d"
+ },
+ {
+  "id": 27,
+  "category": "diversity",
+  "q": "kafka vs rabbitmq for event streaming",
+  "targets": [
+   "confluent.io",
+   "rabbitmq.com",
+   "cloudamqp.com",
+   "stackoverflow.com",
+   "reddit.com"
+  ],
+  "min_targets": 4,
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.35629865700002483,
+  "bytes": 14020,
+  "urls": [
+   "https://www.conduktor.io/glossary/kafka-vs-rabbitmq",
+   "https://www.linkedin.com/posts/arun-panjiyar-76b79b25a_kafka-vs-rabbitmq-whats-the-actual-difference-activity-7404928006361739265-xoNV",
+   "https://modal.com/blog/rabbitmq-vs-kafka-article",
+   "https://medium.com/@gangoladeepa/kafka-vs-rabbitmq-choosing-the-right-event-broker-for-microservices-93fd20ee2b73?source=rss------rabbitmq-5",
+   "https://www.datacamp.com/blog/kafka-vs-rabbitmq",
+   "https://www.youtube.com/watch?v=1HOVtQ-_fcE",
+   "https://www.mgsoftware.nl/en/vergelijking/kafka-vs-rabbitmq",
+   "https://www.cloudthat.com/resources/blog/decoding-kafka-vs-rabbitmq-for-modern-real-time-applications",
+   "https://www.rabbitmq.com/docs/compare/kafka",
+   "https://www.rabbitmq.com/docs/next/compare/kafka"
+  ],
+  "request_id": "d66c1037-b424-480f-8f25-8a015383f762"
+ },
+ {
+  "id": 28,
+  "category": "diversity",
+  "q": "monorepo build tooling comparison",
+  "targets": [
+   "turbo.build",
+   "nx.dev",
+   "bazel.build",
+   "github.com"
+  ],
+  "min_targets": 3,
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3677714079999532,
+  "bytes": 14341,
+  "urls": [
+   "https://hi%40sourcegraph.comsupport@sourcegraph.com/blog/monorepo-build-tools",
+   "https://hinterbuild.com/blog/monorepo-vs-multi-repo-engineering-tradeoffs",
+   "https://sourcegraph.com/blog/monorepo-build-tools",
+   "https://codelit.io/blog/monorepo-architecture-guide",
+   "https://www.devtoolsguide.com/monorepo-tools-comparison",
+   "https://www.pistack.xyz/posts/2026-09-08-javascript-monorepo-build-tools-nx-turborepo-rush-comparison",
+   "https://devopsboys.com/blog/nx-vs-turborepo-vs-bazel-monorepo-2026",
+   "https://dev.to/guang_diyuzhi_74b0fec2c09/turborepo-vs-nx-vs-lerna-monorepo-tooling-in-2026-1blb",
+   "https://blog.codercops.com/blog/monorepo-tooling-turborepo-nx-pnpm-2026",
+   "https://algoroq.io/compare-tech/turborepo-vs-nx"
+  ],
+  "request_id": "8226b924-e5e2-45b1-acf9-76e7ba9a6379"
+ },
+ {
+  "id": 29,
+  "category": "diversity",
+  "q": "webassembly performance benchmarks",
+  "targets": [
+   "webassembly.org",
+   "github.com",
+   "wasmer.io",
+   "bytecodealliance.org"
+  ],
+  "min_targets": 3,
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.3833357889998297,
+  "bytes": 13989,
+  "urls": [
+   "https://www.hostmycode.com/blog/webassembly-runtime-performance-analysis-v8-wasmtime-wamr-benchmarks-production-deployments-2026",
+   "https://github.com/BenchmarkingWasm/BenchmarkingWebAssembly",
+   "https://www.usenix.org/system/files/atc19-jangda.pdf",
+   "https://benchmarkingwasm.github.io/BenchmarkingWebAssembly",
+   "https://ar5iv.labs.arxiv.org/html/1901.09056",
+   "https://wasmruntime.com/en/benchmarks",
+   "https://www.usenix.org/conference/atc19/presentation/jangda",
+   "https://innovationregister.portdebarcelona.cat/webassembly-performance",
+   "https://www.alphaxiv.org/abs/1901.09056",
+   "https://www.youtube.com/watch?v=dK-8O-ajQQQ"
+  ],
+  "request_id": "afd08913-2c64-4c13-902a-af0625754dd0"
+ },
+ {
+  "id": 30,
+  "category": "diversity",
+  "q": "pgvector vs pinecone comparison",
+  "targets": [
+   "github.com",
+   "pinecone.io",
+   "supabase.com",
+   "learn.microsoft.com"
+  ],
+  "min_targets": 3,
+  "rep": 3,
+  "provider": "tavily",
+  "status": 200,
+  "latency_s": 0.33409261699989656,
+  "bytes": 12427,
+  "urls": [
+   "https://www.velodb.io/glossary/pinecone-vector-database",
+   "https://www.braincuber.com/blog/pinecone-vs-pgvector-which-vector-db-for-your-project",
+   "https://omiid.me/notebook/54/pgvector-vs-pinecone-for-rag",
+   "https://encore.dev/articles/pgvector-vs-pinecone",
+   "https://www.pinecone.io/blog/pg-pinecone-render",
+   "https://dev.to/mehmetakar/pinecone-vs-pgvector-vs-upstash-vector-db-benchmark-3l73",
+   "https://krunalkanojiya.com/blog/pgvector-vs-pinecone",
+   "https://www.booleanbeyond.com/en/insights/pgvector-vs-pinecone-when-postgresql-enough-vector-search",
+   "https://www.pinecone.io/blog/pinecone-vs-pgvector",
+   "https://medium.com/timescale/pgvector-vs-pinecone-vector-database-performance-and-cost-comparison-269f012f2ef4"
+  ],
+  "request_id": "b26fe6f1-a132-44b3-96cf-80f1f8a7dccd"
+ }
+]

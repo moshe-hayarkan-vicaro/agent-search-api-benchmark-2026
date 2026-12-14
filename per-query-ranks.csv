@@ -1,0 +1,31 @@
+id,category,query,targets,exa_rep1,exa_rep2,exa_rep3,serper_rep1,serper_rep2,serper_rep3,parallel_rep1,parallel_rep2,parallel_rep3,tavily_rep1,tavily_rep2,tavily_rep3,tavily_advanced_rep1,tavily_advanced_rep2,tavily_advanced_rep3
+1,docs,how to stream server-sent events in FastAPI responses,fastapi.tiangolo.com,1,1,1,1,1,1,1,1,1,1,1,1,5,5,5
+2,docs,postgres row-level security policy syntax,postgresql.org,1,1,1,miss,1,1,1,1,1,3,3,3,7,7,7
+3,docs,github actions matrix strategy fail-fast,docs.github.com,1,1,1,1,1,1,1,1,1,1,1,1,6,6,6
+4,docs,react useEffect cleanup function,react.dev,1,1,1,1,1,1,1,1,1,7,7,7,miss,miss,miss
+5,docs,kubernetes liveness readiness startup probes,kubernetes.io,1,1,1,1,1,1,1,1,1,5,5,5,3,3,3
+6,pricing,openai api pricing per million tokens,openai.com,1,1,1,1,1,1,miss,miss,miss,miss,miss,miss,miss,miss,miss
+7,pricing,aws s3 standard storage pricing,aws.amazon.com,1,1,1,1,1,1,miss,miss,miss,miss,miss,miss,miss,miss,miss
+8,pricing,stripe fees for online payments,stripe.com,1,1,1,1,1,1,1,1,1,miss,miss,miss,miss,miss,miss
+9,pricing,supabase pricing pro plan,supabase.com,1,1,1,1,1,1,1,1,1,miss,miss,miss,6,6,6
+10,pricing,vercel pro plan pricing,vercel.com,1,1,1,1,1,1,1,1,1,3,3,3,3,3,3
+11,facts,company behind the terraform infrastructure tool,hashicorp.com;terraform.io,2,2,2,2,2,2,1,1,1,miss,miss,miss,miss,miss,miss
+12,facts,who maintains the curl tool,curl.se,1,1,1,3,5,3,2,2,2,1,1,1,2,2,2
+13,facts,gitlab company headquarters,about.gitlab.com;gitlab.com,1,1,1,1,1,1,5,5,5,miss,miss,miss,miss,miss,miss
+14,facts,official website of the duckdb database,duckdb.org,1,1,1,1,1,1,1,1,1,3,3,3,3,3,3
+15,facts,company that develops playwright,playwright.dev;microsoft.com,miss,miss,miss,2,5,2,2,2,2,miss,miss,miss,miss,miss,miss
+16,errors,http 429 retry-after header meaning,developer.mozilla.org,1,1,1,1,1,1,1,1,1,miss,miss,miss,miss,miss,miss
+17,errors,github api secondary rate limit errors,docs.github.com,1,1,1,2,1,1,1,1,1,miss,miss,miss,2,2,2
+18,errors,postgres error code 42P01,postgresql.org,3,2,2,4,5,3,1,1,1,7,7,7,9,9,9
+19,errors,stripe api error card_declined,docs.stripe.com;stripe.com,1,1,1,1,1,1,1,1,1,7,7,7,3,3,3
+20,errors,slack api rate limiting tiers,api.slack.com;docs.slack.dev;slack.com,1,1,1,1,1,1,1,1,1,3,3,3,6,6,6
+21,niche,open source alternative to calendly,cal.com,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss
+22,niche,open source notion alternative,appflowy.io;affine.pro,miss,miss,miss,miss,miss,miss,1,1,1,miss,miss,miss,miss,miss,miss
+23,niche,open source postgres gui client for mac,beekeeperstudio.io,9,9,9,5,5,7,miss,miss,miss,miss,miss,miss,miss,miss,miss
+24,niche,open source api client alternative to postman,hoppscotch.io,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss,miss
+25,niche,self-hosted password manager open source,bitwarden.com;vaultwarden,2,2,2,4,7,miss,3,3,2,miss,miss,miss,miss,miss,miss
+26,diversity,rest api versioning best practices,martinfowler.com;restfulapi.net;swagger.io;learn.microsoft.com;aws.amazon.com,4,4,4,10,9,miss,1,1,1,miss,miss,miss,miss,miss,miss
+27,diversity,kafka vs rabbitmq for event streaming,confluent.io;rabbitmq.com;cloudamqp.com;stackoverflow.com;reddit.com,1,1,1,3,2,2,1,1,1,9,9,9,4,4,4
+28,diversity,monorepo build tooling comparison,turbo.build;nx.dev;bazel.build;github.com,miss,miss,miss,8,miss,3,miss,miss,miss,miss,miss,miss,miss,miss,miss
+29,diversity,webassembly performance benchmarks,webassembly.org;github.com;wasmer.io;bytecodealliance.org,2,4,3,9,3,miss,miss,miss,miss,2,2,2,8,8,8
+30,diversity,pgvector vs pinecone comparison,github.com;pinecone.io;supabase.com;learn.microsoft.com,1,1,1,2,2,2,8,8,8,5,5,5,7,7,7

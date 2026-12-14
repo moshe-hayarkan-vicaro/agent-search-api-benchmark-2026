@@ -1,0 +1,2401 @@
+[
+ {
+  "id": 1,
+  "category": "docs",
+  "q": "how to stream server-sent events in FastAPI responses",
+  "targets": [
+   "fastapi.tiangolo.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.2861136750000242,
+  "bytes": 4688,
+  "urls": [
+   "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+   "https://medium.com/@nandagopal05/server-sent-events-with-python-fastapi-f1960e0c8e4b",
+   "https://stackoverflow.com/questions/58895486/how-to-send-server-side-events-from-python-fastapi-upon-calls-to-a-function-th",
+   "https://github.com/AndreyKlychnikov/fastapi-sse",
+   "https://fastapi.tiangolo.com/reference/sse/",
+   "https://pypi.org/project/fastapi-sse/",
+   "https://fastapi.tiangolo.com/advanced/custom-response/",
+   "https://www.youtube.com/watch?v=hOAAg1WaZh8",
+   "https://stackoverflow.com/questions/79418087/how-to-trigger-a-sse-with-fastapi",
+   "https://www.reddit.com/r/FastAPI/comments/1lfzhvj/realtime_notifications_in_python_using_fastapi/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 2,
+  "category": "docs",
+  "q": "postgres row-level security policy syntax",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 2.4023020610000003,
+  "bytes": 4693,
+  "urls": [
+   "https://community.wappler.io/t/support-for-postgresql-row-level-security-rls/47465",
+   "https://www.hivenet.com/post/postgresql-row-level-security",
+   "https://medium.com/postgresql-blogs/postgresql-row-level-security-a42d9571b09f",
+   "https://stackoverflow.com/questions/69399482/postgres-row-level-security-doesnt-allow-update-on-restrictive-select-policy",
+   "https://tomodahinata.com/en/blog/supabase-rls-getting-started-enable-first-policy-guide",
+   "https://postgrespro.ru/docs/postgrespro/9.6/ddl-rowsecurity?lang=en",
+   "https://www.stanza.dev/courses/postgresql-security/row-level-security/postgresql-security-rls-intro",
+   "https://sagargulabani.medium.com/row-level-security-in-postgresql-5d26cdd6a07d",
+   "https://safeguard.sh/resources/blog/postgres-row-level-security-for-multi-tenant-saas-how-it-works"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 3,
+  "category": "docs",
+  "q": "github actions matrix strategy fail-fast",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.066079825000088,
+  "bytes": 5034,
+  "urls": [
+   "https://docs.github.com/actions/writing-workflows/choosing-what-your-workflow-does/running-variations-of-jobs-in-a-workflow",
+   "https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions",
+   "https://www.edwardthomson.com/blog/github_actions_6_fail_fast_matrix_workflows.html",
+   "https://stackoverflow.com/questions/78293605/disabling-fail-fast-on-workflow-call",
+   "https://runs-on.com/github-actions/the-matrix-strategy/",
+   "https://medium.com/credera-engineering/matrix-strategies-in-github-actions-56dd6defeb04",
+   "https://octopus.com/devops/github-actions/github-actions-matrix/",
+   "https://github.com/orgs/community/discussions/176052",
+   "https://www.youtube.com/watch?v=FSQDtRMtSHo",
+   "https://www.reddit.com/r/learnprogramming/comments/1oufk17/anyone_here_using_github_actions_matrix_strategy/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 4,
+  "category": "docs",
+  "q": "react useEffect cleanup function",
+  "targets": [
+   "react.dev"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.7989067909998084,
+  "bytes": 5354,
+  "urls": [
+   "https://react.dev/reference/react/useEffect",
+   "https://blog.logrocket.com/understanding-react-useeffect-cleanup-function/",
+   "https://www.reddit.com/r/reactjs/comments/prvg2k/whats_the_purpose_of_cleanup_function_in_useeffect/",
+   "https://dev.to/werliton/useeffect-with-cleanup-function-in-react-what-it-is-when-to-use-it-and-why-k18",
+   "https://stackoverflow.com/questions/57023074/why-is-the-cleanup-function-from-useeffect-called-on-every-render",
+   "https://refine.dev/blog/useeffect-cleanup/",
+   "https://reacttraining.com/blog/useEffect-cleanup",
+   "https://medium.com/@vishalkalia.er/what-is-the-useeffect-cleanup-function-and-how-it-works-83d8c67a1a10",
+   "https://www.youtube.com/watch?v=50EJWAnVQtM",
+   "https://www.geeksforgeeks.org/reactjs/reactjs-useeffect-hook/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 5,
+  "category": "docs",
+  "q": "kubernetes liveness readiness startup probes",
+  "targets": [
+   "kubernetes.io"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.7916058620000967,
+  "bytes": 4787,
+  "urls": [
+   "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+   "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+   "https://medium.com/@muppedaanvesh/a-hands-on-guide-to-kubernetes-probes-liveness-readiness-and-startup-probes-ee047ebab504",
+   "https://www.cloudoptimo.com/blog/liveness-readiness-startup-probes-kubernetes/",
+   "https://kodekloud.com/blog/liveness-vs-readiness-vs-startup-probes/",
+   "https://www.youtube.com/watch?v=6_zxiCqCOPM",
+   "https://builder.aws.com/content/3Icavi35221rjYo5FMCdS2K9iR1/kubernetes-health-checks-liveness-readiness-and-startup-probes",
+   "https://spacelift.io/blog/kubernetes-liveness-probe",
+   "https://www.geeksforgeeks.org/devops/how-to-use-kubernetes-liveness-and-readiness-probes/",
+   "https://kevinwelter.com/en/blog/kubernetes-probes"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 6,
+  "category": "pricing",
+  "q": "openai api pricing per million tokens",
+  "targets": [
+   "openai.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.7488708890000453,
+  "bytes": 4585,
+  "urls": [
+   "https://developers.openai.com/api/docs/pricing",
+   "https://benchlm.ai/openai/api-pricing",
+   "https://www.silicondata.com/use-cases/openai-api-pricing-per-1m-tokens",
+   "https://autosheet.com/tools/openai-chatgpt-api-pricing-calculator",
+   "https://www.cloudzero.com/blog/openai-pricing/",
+   "https://www.reddit.com/r/OpenAI/comments/1kvzptn/question_about_api_model_pricing_and_price_per_1m/",
+   "https://openai.com/business/pricing/",
+   "https://pricepertoken.com/pricing-page/provider/openai",
+   "https://justinmckelvey.com/blog/openai-api-pricing",
+   "https://proxidize.com/blog/openai-api-pricing/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 7,
+  "category": "pricing",
+  "q": "aws s3 standard storage pricing",
+  "targets": [
+   "aws.amazon.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.16668724200008,
+  "bytes": 4450,
+  "urls": [
+   "https://aws.amazon.com/s3/pricing/",
+   "https://www.reddit.com/r/aws/comments/awemzh/cost_of_storing_18tb_in_s3/",
+   "https://cloudburn.io/tools/amazon-s3-pricing-calculator",
+   "https://www.cloudzero.com/blog/s3-pricing/",
+   "https://aws.amazon.com/s3/storage-classes/",
+   "https://www.enterprisestorageforum.com/cloud/aws-s3-pricing/",
+   "https://www.cloudforecast.io/blog/amazon-s3-pricing-and-optimization-guide/",
+   "https://upstash.com/blog/aws-s3-pricing-explained-2026",
+   "https://costgoat.com/pricing/amazon-s3",
+   "https://cloudian.com/blog/5-components-of-aws-s3-storage-pricing/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 8,
+  "category": "pricing",
+  "q": "stripe fees for online payments",
+  "targets": [
+   "stripe.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.1783858100000089,
+  "bytes": 4309,
+  "urls": [
+   "https://stripe.com/pricing",
+   "https://wise.com/us/blog/stripe-fees",
+   "https://stripe.com/resources/more/payment-gateway-fees",
+   "https://www.nerdwallet.com/business/software/learn/stripe-fees",
+   "http://help.invoicesimple.com/en/articles/12758900-what-are-the-stripe-processing-fees",
+   "https://stripe.com/payments",
+   "https://freemius.com/blog/stripe-transaction-fees-real-cost/",
+   "https://www.replo.app/tools/stripe-fee-calculator",
+   "https://paymentforstripe.com/pricing"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 9,
+  "category": "pricing",
+  "q": "supabase pricing pro plan",
+  "targets": [
+   "supabase.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.1435620219999691,
+  "bytes": 3714,
+  "urls": [
+   "https://supabase.com/pricing",
+   "https://supabase.com/docs/guides/platform/billing-on-supabase",
+   "https://www.reddit.com/r/Supabase/comments/1l9kvd0/is_supabase_costly/",
+   "https://www.activepieces.com/blog/supabase-pricing-free-tier-limits-pro-costs-egress",
+   "https://www.jetadmin.io/blog/supabase-pricing-2026-guide-to-plans-limits-and-real-world-costs/",
+   "https://schematichq.com/blog/supabase-pricing",
+   "https://makerkit.dev/pricing-calculator/supabase",
+   "https://catdoes.com/blog/supabase-pricing"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 10,
+  "category": "pricing",
+  "q": "vercel pro plan pricing",
+  "targets": [
+   "vercel.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.3032518889999665,
+  "bytes": 3593,
+  "urls": [
+   "https://vercel.com/pricing",
+   "https://vercel.com/docs/plans/pro-plan",
+   "https://www.reddit.com/r/nextjs/comments/14r4f78/im_perplexed_about_vercels_pricing_per_user/",
+   "https://schematichq.com/blog/vercel-pricing",
+   "https://vercel.com/docs/plans/hobby",
+   "https://focusreactive.com/vercel-cost-optimization/",
+   "https://vercel.com/docs/plans"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 11,
+  "category": "facts",
+  "q": "company behind the terraform infrastructure tool",
+  "targets": [
+   "hashicorp.com",
+   "terraform.io"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9292503199999373,
+  "bytes": 4431,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Terraform_(software)",
+   "https://developer.hashicorp.com/terraform",
+   "https://www.ibm.com/think/topics/terraform",
+   "https://www.quora.com/Is-Terraform-from-Hashicorp-used-by-tech-companies",
+   "https://www.g2.com/discussions/what-kind-of-tool-is-terraform",
+   "https://www.youtube.com/watch?v=ZFLWA1kQ3ls",
+   "https://www.hashicorp.com/en/products/terraform",
+   "https://www.pluralsight.com/resources/blog/cloud/what-is-terraform-infrastructure-as-code-iac",
+   "https://www.reddit.com/r/devops/comments/1ps5058/which_infrastructure_as_code_tools_are_actually/",
+   "https://www.varonis.com/blog/what-is-terraform"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 12,
+  "category": "facts",
+  "q": "who maintains the curl tool",
+  "targets": [
+   "curl.se"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.4609497260000808,
+  "bytes": 4477,
+  "urls": [
+   "https://en.wikipedia.org/wiki/CURL",
+   "https://www.reddit.com/r/programming/comments/1nesqco/the_challenge_of_maintaining_curl/",
+   "https://curl.se/",
+   "https://dev.to/thegatewayguy/ai-security-tools-are-drowning-open-source-maintainers-curl-is-the-canary-3mp7",
+   "https://www.facebook.com/fb-answers/what-is-curl-tool/",
+   "https://www.peteonsoftware.com/index.php/2024/07/12/core-tools-to-know-curl/",
+   "https://reqbin.com/curl",
+   "https://thenewstack.io/the-world-runs-20-billion-instances-of-curl-wheres-the-support/",
+   "https://lwn.net/Articles/1034966/",
+   "https://daniel.haxx.se/blog/2018/01/13/microsoft-curls-too/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 13,
+  "category": "facts",
+  "q": "gitlab company headquarters",
+  "targets": [
+   "about.gitlab.com",
+   "gitlab.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 2.359471984000038,
+  "bytes": 4410,
+  "urls": [
+   "https://about.gitlab.com/company/visiting/",
+   "https://en.wikipedia.org/wiki/GitLab_Inc.",
+   "https://www.linkedin.com/company/gitlab-com",
+   "https://www.bloomberg.com/profile/company/GTLB:US",
+   "https://www.bbb.org/us/ca/san-francisco/profile/computer-software/gitlab-1116-955947",
+   "https://www.zoominfo.com/hq/gitlab-office-address/372685017",
+   "https://www.forbes.com/companies/gitlab/",
+   "https://jobspipe.dev/hiring/about.gitlab.com/locations",
+   "https://www.dnb.com/business-directory/company-profiles/gitlab_inc.f93ed43edfd2bbff205766abbabc154a",
+   "https://www.investing.com/equities/gitlab-company-profile"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 14,
+  "category": "facts",
+  "q": "official website of the duckdb database",
+  "targets": [
+   "duckdb.org"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.7825116019998859,
+  "bytes": 3732,
+  "urls": [
+   "https://duckdb.org/",
+   "https://github.com/duckdb/duckdb",
+   "https://duckdb.org/docs/2.0/",
+   "https://duckdb.org/docs/2.0/installation",
+   "https://motherduck.com/",
+   "https://en.wikipedia.org/wiki/DuckDB",
+   "https://duckdb.org/why_duckdb.html",
+   "https://docs.datadoghq.com/integrations/duckdb/",
+   "https://www.metabase.com/data-sources/duckdb",
+   "https://duckdb.org/news/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 15,
+  "category": "facts",
+  "q": "company that develops playwright",
+  "targets": [
+   "playwright.dev",
+   "microsoft.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.510236101999908,
+  "bytes": 4747,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Playwright_(software)",
+   "https://azure.microsoft.com/en-us/products/playwright-testing",
+   "https://github.com/microsoft/playwright",
+   "https://www.linkedin.com/company/playwrightweb",
+   "https://playwright.dev/",
+   "https://azure.microsoft.com/en-us/blog/announcing-microsoft-playwright-testing-scalable-end-to-end-testing-for-modern-web-apps/",
+   "https://medium.com/@testerstalk/what-is-playwright-what-are-advantages-18a53b1b974e",
+   "https://testguild.com/tools/playwright",
+   "https://www.concettolabs.com/playwright-automation-testing-services",
+   "https://www.reddit.com/r/QualityAssurance/comments/14o78kv/which_companies_are_using_playwrighttest/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 16,
+  "category": "errors",
+  "q": "http 429 retry-after header meaning",
+  "targets": [
+   "developer.mozilla.org"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 3.3479196669998146,
+  "bytes": 5326,
+  "urls": [
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After",
+   "https://stackoverflow.com/questions/53457432/what-is-the-correct-client-reaction-to-a-http-429-when-the-client-is-multi-threa",
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+   "https://github.com/git-lfs/git-lfs/issues/6007",
+   "https://community.tyk.io/t/how-to-send-back-a-retry-after-response-header-with-429/7472",
+   "https://www.olostep.com/glossary/web-scraping-apis/what-is-429-error-web-scraping",
+   "https://forums.servicestack.net/t/headers-from-poststringtourl-when-429-response/11866",
+   "https://http.dev/retry-after",
+   "https://community.atlassian.com/forums/discussion/1656672/im-not-able-to-get-retry-after-header-on-getting-429",
+   "https://medium.com/@vipulm124/mastering-the-retry-after-http-header-095becd33177"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 17,
+  "category": "errors",
+  "q": "github api secondary rate limit errors",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 4.257813204000058,
+  "bytes": 3973,
+  "urls": [
+   "https://learn.microsoft.com/en-us/microsoft-cloud/dev/dev-proxy/concepts/github-api-rate-limit-exceeded",
+   "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+   "https://docs.github.com/en/rest/using-the-rest-api/troubleshooting-the-rest-api",
+   "https://stackoverflow.com/questions/70030298/continuously-hitting-the-github-secondary-rate-limit-even-after-following-the-be",
+   "https://github.com/orgs/community/discussions/182610",
+   "https://github.com/hub4j/github-api/issues/1842",
+   "https://learn.microsoft.com/en-us/microsoft-cloud/dev/dev-proxy/how-to/test-github-api-rate-limit-handling"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 18,
+  "category": "errors",
+  "q": "postgres error code 42P01",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.7558970549998776,
+  "bytes": 6284,
+  "urls": [
+   "https://stackoverflow.com/questions/26631205/postgresql-error-42p01-relation-table-does-not-exist",
+   "https://builder.ai2sql.io/blog/postgresql-error-42p01-relation-does-not-exist",
+   "https://dba.stackexchange.com/questions/101570/error-42p01-relation-does-not-exist",
+   "https://www.postgresql.org/docs/current/errcodes-appendix.html",
+   "https://bobcares.com/blog/postgresql-error-42p01/",
+   "https://learn.microsoft.com/en-us/answers/questions/566888/type-npgsql-postgresexception-message-42p01-relati",
+   "https://www.bytebase.com/reference/postgres/error/42p01-undefined-table-postgres/",
+   "https://www.reddit.com/r/SQL/comments/10edh7i/error_42p01_postgresql/",
+   "https://forums.visual-paradigm.com/t/error-42p01-relation-x-does-not-exist/9272",
+   "https://github.com/npgsql/npgsql/issues/2891"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 19,
+  "category": "errors",
+  "q": "stripe api error card_declined",
+  "targets": [
+   "docs.stripe.com",
+   "stripe.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.432657830999915,
+  "bytes": 3601,
+  "urls": [
+   "https://docs.stripe.com/error-codes",
+   "https://docs.stripe.com/declines/codes",
+   "https://docs.stripe.com/error-handling",
+   "https://docs.stripe.com/declines/card",
+   "https://docs.stripe.com/api/errors",
+   "https://github.com/stripe/stripe-terminal-react-native/issues/1045",
+   "https://www.rapidevelopers.com/stripe-guide/how-to-fix-stripe-payment-failed-issue",
+   "https://stackoverflow.com/questions/41789157/how-can-i-invoke-an-error-in-my-stripe-card-createtoken-function",
+   "https://getrackz.com/stripe-errors"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 20,
+  "category": "errors",
+  "q": "slack api rate limiting tiers",
+  "targets": [
+   "api.slack.com",
+   "docs.slack.dev",
+   "slack.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 2.869355655999925,
+  "bytes": 4771,
+  "urls": [
+   "https://docs.slack.dev/apis/web-api/rate-limits",
+   "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+   "https://medium.com/slack-developer-blog/handling-rate-limits-with-slacks-apis-f6f8a63bdbdc",
+   "https://www.reddit.com/r/Slack/comments/zx22lz/api_rate_limit_is_there_api_to_send_a_single/",
+   "https://docs.slack.dev/changelog/2018/03/01/great-rate-limits",
+   "https://trailhead.salesforce.com/trailblazer-community/feed/0D5KX00000KhkPK0AZ",
+   "https://www.sapotacorp.vn/blog/slack-rate-limits-backoff",
+   "https://stackoverflow.com/questions/71393951/what-is-the-slack-api-workspace-rate-limit-for-chat-postmessage",
+   "https://www.linkedin.com/posts/grinich_the-new-slack-api-rate-limits-are-absolutely-activity-7352209522511265792-RlY4",
+   "https://stackoverflow.com/questions/58316972/slack-api-rate-limits-respecting-retry-after-and-still-getting-limited"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 21,
+  "category": "niche",
+  "q": "open source alternative to calendly",
+  "targets": [
+   "cal.com"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.0344435399999838,
+  "bytes": 4868,
+  "urls": [
+   "https://www.reddit.com/r/selfhosted/comments/1oquahp/calendly_alternative/",
+   "https://github.com/lunchpaillola/calendso",
+   "https://selfhostedworld.com/alternative/calendly",
+   "https://use-apify.com/blog/calendly-alternatives-2026",
+   "https://tidycal.com/compare/calendly-alternatives",
+   "https://cloud68.co/blog/open-source-calendly-alternative-for-appointment-scheduling",
+   "https://www.opensourcealternatives.to/item/cal",
+   "https://contabo.com/blog/calcom-vs-calendly/",
+   "https://www.youtube.com/watch?v=SfdGwj4ZHLQ",
+   "https://pinggy.io/blog/self_hosted_calendly_alternatives/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 22,
+  "category": "niche",
+  "q": "open source notion alternative",
+  "targets": [
+   "appflowy.io",
+   "affine.pro"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.4008041500001127,
+  "bytes": 6369,
+  "urls": [
+   "https://www.opensourcealternatives.to/alternative-to/notion",
+   "https://www.reddit.com/r/Notion/comments/16zon95/are_there_any_offlineopensource_alternatives_to/",
+   "https://www.xda-developers.com/forget-notion-open-source-alternatives-are-better/",
+   "https://appflowy.com/compare/notion-vs-appflowy",
+   "https://github.com/topics/notion-alternative",
+   "https://medium.com/@danielasgharian/the-best-notion-alternatives-right-now-a999584d0ef5",
+   "https://www.reddit.com/r/PKMS/comments/1qgxvvn/an_actual_open_source_notion_alternative_without/",
+   "https://www.facebook.com/groups/developerkaki/posts/2363229467356286/",
+   "https://itsfoss.com/notion-alternatives/",
+   "https://www.youtube.com/watch?v=9kyqC8XNQH0"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 23,
+  "category": "niche",
+  "q": "open source postgres gui client for mac",
+  "targets": [
+   "beekeeperstudio.io"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9922183129999667,
+  "bytes": 4434,
+  "urls": [
+   "https://www.pgadmin.org/",
+   "https://www.reddit.com/r/SQL/comments/nwa9gm/postgresql_gui_for_mac/",
+   "https://wiki.postgresql.org/wiki/PostgreSQL_Clients",
+   "https://postgresapp.com/documentation/gui-tools.html",
+   "https://www.beekeeperstudio.io/db/postgres-client/",
+   "https://www.reddit.com/r/PostgreSQL/comments/pu3j2f/what_ui_client_do_you_use_for_postgres_database/",
+   "https://www.quora.com/What-is-the-best-free-GUI-PostgreSQL-client-for-macOS",
+   "https://stackoverflow.com/questions/45263530/can-anyone-recommend-a-useful-postgresql-gui-tool",
+   "https://queryglow.com/blog/best-postgresql-client",
+   "https://github.com/paxa/postbird"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 24,
+  "category": "niche",
+  "q": "open source api client alternative to postman",
+  "targets": [
+   "hoppscotch.io"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9438891629999944,
+  "bytes": 6202,
+  "urls": [
+   "https://apisyouwonthate.com/blog/http-clients-alternatives-to-postman/",
+   "https://www.reddit.com/r/selfhosted/comments/152ew7v/good_alternative_to_postman/",
+   "https://github.com/stepci/awesome-api-clients",
+   "https://betterstack.com/community/comparisons/postman-alternative/",
+   "https://www.youtube.com/watch?v=4FOZ9V35KTw",
+   "https://stackoverflow.com/beta/discussions/78677824/is-there-a-free-alternative-to-postman",
+   "https://learn.g2.com/postman-alternatives",
+   "https://requestly.com/alternatives/postman-alternative/",
+   "https://devm.io/api/postman-alternative-api-development-offline-secure",
+   "https://katalon.com/resources-center/blog/postman-alternatives-api-testing"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 25,
+  "category": "niche",
+  "q": "self-hosted password manager open source",
+  "targets": [
+   "bitwarden.com",
+   "vaultwarden"
+  ],
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.7771690640001907,
+  "bytes": 4296,
+  "urls": [
+   "https://www.reddit.com/r/selfhosted/comments/1csowx5/password_manager/",
+   "https://kubedo.com/blog-best-self-hosted-password-managers-2025/",
+   "https://psono.com/",
+   "https://bitwarden.com/open-source/",
+   "https://www.opensourcealternatives.to/blog/self-hosted-password-manager",
+   "https://www.reddit.com/r/selfhosted/comments/1pwwjm4/selfhostable_opensource_password_managers_2025/",
+   "https://community.spiceworks.com/t/opensource-self-hosted-web-password-managers/1163763",
+   "https://forum.level1techs.com/t/best-free-open-source-password-manager-that-is-secure/246763",
+   "https://www.passbolt.com/",
+   "https://bitwarden.com/self-hosted-password-manager-on-premises/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 26,
+  "category": "diversity",
+  "q": "rest api versioning best practices",
+  "targets": [
+   "martinfowler.com",
+   "restfulapi.net",
+   "swagger.io",
+   "learn.microsoft.com",
+   "aws.amazon.com"
+  ],
+  "min_targets": 4,
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.6598421930000313,
+  "bytes": 4951,
+  "urls": [
+   "https://www.speakeasy.com/api-design/versioning",
+   "https://github.com/orgs/community/discussions/158828",
+   "https://www.reddit.com/r/laravel/comments/1ajarn0/best_practice_for_api_versioning/",
+   "https://www.reddit.com/r/programming/comments/t2sv52/evolving_your_restful_apis_a_stepbystep_approach/",
+   "https://www.postman.com/api-platform/api-versioning/",
+   "https://stackoverflow.com/questions/389169/best-practices-for-api-versioning",
+   "https://spring.io/blog/2025/09/16/api-versioning-in-spring/",
+   "https://redocly.com/blog/api-versioning-best-practices",
+   "https://www.xmatters.com/blog/api-versioning-strategies",
+   "https://restfulapi.net/versioning/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 27,
+  "category": "diversity",
+  "q": "kafka vs rabbitmq for event streaming",
+  "targets": [
+   "confluent.io",
+   "rabbitmq.com",
+   "cloudamqp.com",
+   "stackoverflow.com",
+   "reddit.com"
+  ],
+  "min_targets": 4,
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9484118309999303,
+  "bytes": 4965,
+  "urls": [
+   "https://aws.amazon.com/compare/the-difference-between-rabbitmq-and-kafka/",
+   "https://medium.com/@taycode/rabbitmq-vs-kafka-a-practical-guide-61b82c096cf7",
+   "https://www.reddit.com/r/apachekafka/comments/1159qar/why_would_you_choose_rabbitmq_as_a_message_broker/",
+   "https://www.confluent.io/blog/kafka-fastest-messaging-system/",
+   "https://www.rabbitmq.com/docs/compare/kafka",
+   "https://www.datacamp.com/blog/kafka-vs-rabbitmq",
+   "https://www.youtube.com/watch?v=1HOVtQ-_fcE",
+   "https://www.cloudamqp.com/blog/when-to-use-rabbitmq-or-apache-kafka/",
+   "https://blogs.vmware.com/tanzu/rabbitmq-event-streaming-broker/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 28,
+  "category": "diversity",
+  "q": "monorepo build tooling comparison",
+  "targets": [
+   "turbo.build",
+   "nx.dev",
+   "bazel.build",
+   "github.com"
+  ],
+  "min_targets": 3,
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.336058279999861,
+  "bytes": 5908,
+  "urls": [
+   "https://monorepo.tools/compare",
+   "https://www.reddit.com/r/devops/comments/1fokv44/so_which_monorepo_tool_do_you_suggest/",
+   "https://sourcegraph.com/blog/monorepo-build-tools",
+   "https://monorepo.tools/",
+   "https://mill-build.org/blog/2-monorepo-build-tool.html",
+   "https://www.aviator.co/blog/monorepo-tools/",
+   "https://itnext.io/the-3-best-monorepo-tools-for-2023-290bd4be8f0b",
+   "https://github.com/korfuri/awesome-monorepo",
+   "https://www.reddit.com/r/devops/comments/1ey1c1w/monorepo_users_what_tools_do_you_use/",
+   "https://stackoverflow.com/questions/76259669/choosing-the-right-build-system-for-a-multi-tech-stack-monorepo-project"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 29,
+  "category": "diversity",
+  "q": "webassembly performance benchmarks",
+  "targets": [
+   "webassembly.org",
+   "github.com",
+   "wasmer.io",
+   "bytecodealliance.org"
+  ],
+  "min_targets": 3,
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.2345559899999898,
+  "bytes": 4901,
+  "urls": [
+   "https://benchmarkingwasm.github.io/BenchmarkingWebAssembly/",
+   "https://www.nutrient.io/blog/a-real-world-webassembly-benchmark/",
+   "https://medium.com/@torch2424/webassembly-is-fast-a-real-world-benchmark-of-webassembly-vs-es6-d85a23f8e193",
+   "https://www.reddit.com/r/WebAssembly/comments/103g31v/performance_of_webassembly_runtimes_in_2023/",
+   "https://ar5iv.labs.arxiv.org/html/1901.09056",
+   "https://news.ycombinator.com/item?id=30156437",
+   "https://wasmruntime.com/en/benchmarks",
+   "https://www.usenix.org/conference/atc19/presentation/jangda",
+   "https://github.com/bytecodealliance/wasm-score",
+   "https://00f.net/2026/06/23/webassembly-runtimes-2026/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 30,
+  "category": "diversity",
+  "q": "pgvector vs pinecone comparison",
+  "targets": [
+   "github.com",
+   "pinecone.io",
+   "supabase.com",
+   "learn.microsoft.com"
+  ],
+  "min_targets": 3,
+  "rep": 1,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.8656586219999554,
+  "bytes": 6463,
+  "urls": [
+   "https://www.reddit.com/r/vectordatabase/comments/1lewdgx/why_would_anybody_use_pinecone_instead_of_pgvector/",
+   "https://supabase.com/blog/pgvector-vs-pinecone",
+   "https://www.tigerdata.com/blog/pgvector-vs-pinecone",
+   "https://www.confident-ai.com/blog/why-we-replaced-pinecone-with-pgvector",
+   "https://www.pinecone.io/blog/pinecone-vs-pgvector/",
+   "https://encore.dev/articles/pgvector-vs-pinecone",
+   "https://www.instaclustr.com/education/vector-database/pgvector-vs-pinecone-8-key-differences-and-how-to-choose/",
+   "https://www.openhelm.ai/blog/pinecone-vs-weaviate-vs-qdrant-vs-pgvector",
+   "https://medium.com/@coders.stop/pgvector-vs-pinecone-vs-weaviate-in-2026-i-actually-ran-them-all-at-scale-here-are-the-numbers-c27d6dba91fb",
+   "https://dev.to/polliog/postgresql-as-a-vector-database-when-to-use-pgvector-vs-pinecone-vs-weaviate-4kfi"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 1,
+  "category": "docs",
+  "q": "how to stream server-sent events in FastAPI responses",
+  "targets": [
+   "fastapi.tiangolo.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.4403190600000926,
+  "bytes": 4794,
+  "urls": [
+   "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+   "https://medium.com/@nandagopal05/server-sent-events-with-python-fastapi-f1960e0c8e4b",
+   "https://fastapi.tiangolo.com/reference/sse/",
+   "https://stackoverflow.com/questions/58895486/how-to-send-server-side-events-from-python-fastapi-upon-calls-to-a-function-th",
+   "https://pypi.org/project/fastapi-sse/",
+   "https://github.com/AndreyKlychnikov/fastapi-sse",
+   "https://www.youtube.com/watch?v=hOAAg1WaZh8",
+   "https://towardsdatascience.com/introducing-server-sent-events-in-python/",
+   "https://www.linkedin.com/pulse/server-sent-events-sse-fastapi-manikandan-parasuraman-q07ff",
+   "https://stackoverflow.com/questions/79418087/how-to-trigger-a-sse-with-fastapi"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 2,
+  "category": "docs",
+  "q": "postgres row-level security policy syntax",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9408105420000084,
+  "bytes": 4449,
+  "urls": [
+   "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+   "https://dev.to/brianmmdev/an-introduction-to-postgres-row-level-security-rls-306k",
+   "https://www.postgresql.org/docs/current/sql-createpolicy.html",
+   "https://supabase.com/docs/guides/database/postgres/row-level-security",
+   "https://www.crunchydata.com/blog/row-level-security-for-tenants-in-postgres",
+   "https://www.youtube.com/watch?v=nRVqir9eaUs",
+   "https://atlasgo.io/guides/rls-policy",
+   "https://www.bytebase.com/blog/postgres-row-level-security-footguns/",
+   "https://medium.com/@anand_thakkar/row-level-security-rls-in-postgresql-for-multi-tenant-saas-apps-ef8c324031d0",
+   "https://www.reddit.com/r/SQL/comments/1merufb/postgresql_rowlevel_security_a_beginnerfriendly/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 3,
+  "category": "docs",
+  "q": "github actions matrix strategy fail-fast",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.4693647870001314,
+  "bytes": 5157,
+  "urls": [
+   "https://docs.github.com/actions/writing-workflows/choosing-what-your-workflow-does/running-variations-of-jobs-in-a-workflow",
+   "https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions",
+   "https://www.edwardthomson.com/blog/github_actions_6_fail_fast_matrix_workflows.html",
+   "https://stackoverflow.com/questions/78293605/disabling-fail-fast-on-workflow-call",
+   "https://runs-on.com/github-actions/the-matrix-strategy/",
+   "https://medium.com/credera-engineering/matrix-strategies-in-github-actions-56dd6defeb04",
+   "https://octopus.com/devops/github-actions/github-actions-matrix/",
+   "https://github.com/orgs/community/discussions/176052",
+   "https://dev.to/tejastn10/mastering-github-actions-strategy-matrix-deploy-smarter-not-harder-28po",
+   "https://www.reddit.com/r/learnprogramming/comments/1oufk17/anyone_here_using_github_actions_matrix_strategy/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 4,
+  "category": "docs",
+  "q": "react useEffect cleanup function",
+  "targets": [
+   "react.dev"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.268903532999957,
+  "bytes": 5388,
+  "urls": [
+   "https://react.dev/reference/react/useEffect",
+   "https://blog.logrocket.com/understanding-react-useeffect-cleanup-function/",
+   "https://www.reddit.com/r/reactjs/comments/prvg2k/whats_the_purpose_of_cleanup_function_in_useeffect/",
+   "https://dev.to/werliton/useeffect-with-cleanup-function-in-react-what-it-is-when-to-use-it-and-why-k18",
+   "https://stackoverflow.com/questions/57023074/why-is-the-cleanup-function-from-useeffect-called-on-every-render",
+   "https://refine.dev/blog/useeffect-cleanup/",
+   "https://reacttraining.com/blog/useEffect-cleanup",
+   "https://medium.com/@vishalkalia.er/what-is-the-useeffect-cleanup-function-and-how-it-works-83d8c67a1a10",
+   "https://www.youtube.com/watch?v=50EJWAnVQtM",
+   "https://www.geeksforgeeks.org/reactjs/reactjs-useeffect-hook/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 5,
+  "category": "docs",
+  "q": "kubernetes liveness readiness startup probes",
+  "targets": [
+   "kubernetes.io"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 2.8496900089999144,
+  "bytes": 4423,
+  "urls": [
+   "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+   "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+   "https://medium.com/@muppedaanvesh/a-hands-on-guide-to-kubernetes-probes-liveness-readiness-and-startup-probes-ee047ebab504",
+   "https://kodekloud.com/blog/liveness-vs-readiness-vs-startup-probes/",
+   "https://www.cloudoptimo.com/blog/liveness-readiness-startup-probes-kubernetes/",
+   "https://www.youtube.com/watch?v=6_zxiCqCOPM",
+   "https://builder.aws.com/content/3Icavi35221rjYo5FMCdS2K9iR1/kubernetes-health-checks-liveness-readiness-and-startup-probes",
+   "https://kevinwelter.com/en/blog/kubernetes-probes",
+   "https://www.plural.sh/blog/kubernetes-probes-types/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 6,
+  "category": "pricing",
+  "q": "openai api pricing per million tokens",
+  "targets": [
+   "openai.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.075294225000107,
+  "bytes": 4227,
+  "urls": [
+   "https://developers.openai.com/api/docs/pricing",
+   "https://benchlm.ai/openai/api-pricing",
+   "https://www.cloudzero.com/blog/openai-pricing/",
+   "https://azure.microsoft.com/en-us/pricing/details/azure-openai/",
+   "https://www.silicondata.com/use-cases/openai-api-pricing-per-1m-tokens",
+   "https://pricepertoken.com/pricing-page/provider/openai",
+   "https://proxidize.com/blog/openai-api-pricing/",
+   "https://justinmckelvey.com/blog/openai-api-pricing",
+   "https://chatgpt.com/pricing/",
+   "https://bearly.ai/guides/openai-api-pricing"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 7,
+  "category": "pricing",
+  "q": "aws s3 standard storage pricing",
+  "targets": [
+   "aws.amazon.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9618638819999887,
+  "bytes": 4177,
+  "urls": [
+   "https://aws.amazon.com/s3/pricing/",
+   "https://www.reddit.com/r/aws/comments/awemzh/cost_of_storing_18tb_in_s3/",
+   "https://www.cloudzero.com/blog/s3-pricing/",
+   "https://cloudburn.io/blog/amazon-s3-pricing",
+   "https://upstash.com/blog/aws-s3-pricing-explained-2026",
+   "https://cloudian.com/blog/5-components-of-aws-s3-storage-pricing/",
+   "https://aws.amazon.com/s3/storage-classes/",
+   "https://www.geeksforgeeks.org/cloud-computing/aws-s3-pricing/",
+   "https://www.s3compare.io/",
+   "https://www.cloudforecast.io/blog/amazon-s3-pricing-and-optimization-guide/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 8,
+  "category": "pricing",
+  "q": "stripe fees for online payments",
+  "targets": [
+   "stripe.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.222680784999966,
+  "bytes": 4407,
+  "urls": [
+   "https://stripe.com/pricing",
+   "https://stripe.com/connect/pricing",
+   "https://wise.com/us/blog/stripe-fees",
+   "https://stripe.com/payments",
+   "https://www.reddit.com/r/stripe/comments/1bc6hwl/how_does_stripes_payment_processing_fee_work/",
+   "https://www.replo.app/tools/stripe-fee-calculator",
+   "https://stripe.com/pricing/local-payment-methods",
+   "https://www.youtube.com/watch?v=ke1E7kNUy1c",
+   "https://www.nerdwallet.com/business/software/learn/stripe-fees",
+   "https://support.moriapp.com/hc/en-us/articles/360047163734-Stripe-Processing-fees-what-they-are-and-who-pays-them"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 9,
+  "category": "pricing",
+  "q": "supabase pricing pro plan",
+  "targets": [
+   "supabase.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.3357750139998643,
+  "bytes": 4047,
+  "urls": [
+   "https://supabase.com/pricing",
+   "https://supabase.com/docs/guides/platform/billing-on-supabase",
+   "https://www.reddit.com/r/Supabase/comments/1l9kvd0/is_supabase_costly/",
+   "https://www.activepieces.com/blog/supabase-pricing-free-tier-limits-pro-costs-egress",
+   "https://www.jetadmin.io/blog/supabase-pricing-2026-guide-to-plans-limits-and-real-world-costs/",
+   "https://makerkit.dev/pricing-calculator/supabase",
+   "https://schematichq.com/blog/supabase-pricing",
+   "https://catdoes.com/blog/supabase-pricing"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 10,
+  "category": "pricing",
+  "q": "vercel pro plan pricing",
+  "targets": [
+   "vercel.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.3179506610001681,
+  "bytes": 3893,
+  "urls": [
+   "https://vercel.com/pricing",
+   "https://vercel.com/docs/plans/pro-plan",
+   "https://www.reddit.com/r/nextjs/comments/14r4f78/im_perplexed_about_vercels_pricing_per_user/",
+   "https://schematichq.com/blog/vercel-pricing",
+   "https://vercel.com/docs/plans",
+   "https://focusreactive.com/vercel-cost-optimization/",
+   "https://vercel.com/docs/plans/hobby"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 11,
+  "category": "facts",
+  "q": "company behind the terraform infrastructure tool",
+  "targets": [
+   "hashicorp.com",
+   "terraform.io"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.7055192410000473,
+  "bytes": 5156,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Terraform_(software)",
+   "https://developer.hashicorp.com/terraform",
+   "https://www.quora.com/Is-Terraform-from-Hashicorp-used-by-tech-companies",
+   "https://www.g2.com/discussions/what-kind-of-tool-is-terraform",
+   "https://www.ibm.com/think/topics/terraform",
+   "https://www.youtube.com/watch?v=ZFLWA1kQ3ls",
+   "https://www.pluralsight.com/resources/blog/cloud/what-is-terraform-infrastructure-as-code-iac",
+   "https://www.varonis.com/blog/what-is-terraform",
+   "https://www.hashicorp.com/en/products/terraform",
+   "https://medium.com/@akhilesh-mishra/do-you-know-why-terraform-became-the-go-to-tool-for-infrastructure-as-code-a52d20b83672"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 12,
+  "category": "facts",
+  "q": "who maintains the curl tool",
+  "targets": [
+   "curl.se"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.1173450609999236,
+  "bytes": 4386,
+  "urls": [
+   "https://en.wikipedia.org/wiki/CURL",
+   "https://www.reddit.com/r/programming/comments/1nesqco/the_challenge_of_maintaining_curl/",
+   "https://developer.ibm.com/articles/what-is-curl-command/",
+   "https://www.youtube.com/watch?v=V5vZWHP-RqU",
+   "https://curl.se/",
+   "https://se.linkedin.com/in/danielstenberg",
+   "https://hackerstations.com/setups/daniel_stenberg/",
+   "https://redmonk.com/videos/daniel-stenberg-ai-onslop/",
+   "https://everything.curl.dev/project/users.html",
+   "https://medium.com/h7w/47-billion-devices-run-his-code-3e3ba7d28c49"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 13,
+  "category": "facts",
+  "q": "gitlab company headquarters",
+  "targets": [
+   "about.gitlab.com",
+   "gitlab.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.3834178439999505,
+  "bytes": 4376,
+  "urls": [
+   "https://about.gitlab.com/company/visiting/",
+   "https://www.linkedin.com/company/gitlab-com",
+   "https://en.wikipedia.org/wiki/GitLab_Inc.",
+   "https://about.gitlab.com/company/",
+   "https://about.gitlab.com/company/contact/",
+   "https://about.gitlab.com/",
+   "https://www.cbinsights.com/company/gitlab",
+   "https://www.dnb.com/business-directory/company-profiles/gitlab_inc.f93ed43edfd2bbff205766abbabc154a",
+   "https://builtin.com/company/gitlab",
+   "https://www.builtinsf.com/company/gitlab/offices"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 14,
+  "category": "facts",
+  "q": "official website of the duckdb database",
+  "targets": [
+   "duckdb.org"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.4929874729998573,
+  "bytes": 3732,
+  "urls": [
+   "https://duckdb.org/",
+   "https://duckdb.org/docs/2.0/",
+   "https://github.com/duckdb/duckdb",
+   "https://duckdb.org/docs/2.0/installation",
+   "https://motherduck.com/",
+   "https://en.wikipedia.org/wiki/DuckDB",
+   "https://duckdb.org/why_duckdb.html",
+   "https://docs.datadoghq.com/integrations/duckdb/",
+   "https://www.metabase.com/data-sources/duckdb",
+   "https://duckdb.org/news/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 15,
+  "category": "facts",
+  "q": "company that develops playwright",
+  "targets": [
+   "playwright.dev",
+   "microsoft.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.6781778039999153,
+  "bytes": 4328,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Playwright_(software)",
+   "https://www.linkedin.com/company/playwrightweb",
+   "https://www.playpenn.org/pep",
+   "https://www.goodriverreview.com/post/a-new-model-for-developing-and-producing-plays",
+   "https://playwright.dev/",
+   "https://www.berklee.edu/careers/roles/playwright",
+   "https://www.youtube.com/watch?v=TQBeleKqIL0",
+   "https://www.themotorcompanynyc.com/writers-lab",
+   "https://companyone.org/new-work/",
+   "https://www.playwrightshorizons.org/about/artistic-programs/new-works-lab"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 16,
+  "category": "errors",
+  "q": "http 429 retry-after header meaning",
+  "targets": [
+   "developer.mozilla.org"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 2.068453180000006,
+  "bytes": 5317,
+  "urls": [
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After",
+   "https://stackoverflow.com/questions/53457432/what-is-the-correct-client-reaction-to-a-http-429-when-the-client-is-multi-threa",
+   "https://community.tyk.io/t/how-to-send-back-a-retry-after-response-header-with-429/7472",
+   "https://stackoverflow.com/questions/3764075/retry-after-http-response-header-does-it-affect-anything",
+   "https://http.dev/retry-after",
+   "https://github.com/git-lfs/git-lfs/issues/6007",
+   "https://www.olostep.com/glossary/web-scraping-apis/what-is-429-error-web-scraping",
+   "https://medium.com/@vipulm124/mastering-the-retry-after-http-header-095becd33177",
+   "https://www.facebook.com/fb-answers/rfc-6585-429-too-many-requests-retry-after-header-may-include/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 17,
+  "category": "errors",
+  "q": "github api secondary rate limit errors",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.4257760810000946,
+  "bytes": 6777,
+  "urls": [
+   "https://docs.github.com/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+   "https://github.com/orgs/community/discussions/182610",
+   "https://stackoverflow.com/questions/70030298/continuously-hitting-the-github-secondary-rate-limit-even-after-following-the-be",
+   "https://learn.microsoft.com/en-us/microsoft-cloud/dev/dev-proxy/concepts/github-api-rate-limit-exceeded",
+   "https://www.reddit.com/r/github/comments/1gbeuyw/searching_secondary_rate_limit_issue/",
+   "https://github.com/changesets/action/issues/192",
+   "https://github.com/orgs/community/discussions/189255",
+   "https://devactivity.com/insights/navigating-github-s-secondary-rate-limits-a-community-call-for-clarity-on-git-productivity-tools/",
+   "https://github.com/JuliaWeb/GitHub.jl/issues/231",
+   "https://github.com/hub4j/github-api/issues/1805"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 18,
+  "category": "errors",
+  "q": "postgres error code 42P01",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.3394255639998391,
+  "bytes": 6018,
+  "urls": [
+   "https://stackoverflow.com/questions/26631205/postgresql-error-42p01-relation-table-does-not-exist",
+   "https://builder.ai2sql.io/blog/postgresql-error-42p01-relation-does-not-exist",
+   "https://dba.stackexchange.com/questions/101570/error-42p01-relation-does-not-exist",
+   "https://bobcares.com/blog/postgresql-error-42p01/",
+   "https://www.postgresql.org/docs/current/errcodes-appendix.html",
+   "https://learn.microsoft.com/en-us/answers/questions/566888/type-npgsql-postgresexception-message-42p01-relati",
+   "https://www.reddit.com/r/PostgreSQL/comments/xudpw9/sql_state_42p01_error_using_left_joins/",
+   "https://forums.visual-paradigm.com/t/error-42p01-relation-x-does-not-exist/9272",
+   "https://www.bytebase.com/reference/postgres/error/42p01-undefined-table-postgres/",
+   "https://github.com/redwoodjs/graphql/issues/1782"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 19,
+  "category": "errors",
+  "q": "stripe api error card_declined",
+  "targets": [
+   "docs.stripe.com",
+   "stripe.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.219502655000042,
+  "bytes": 3561,
+  "urls": [
+   "https://docs.stripe.com/error-codes",
+   "https://docs.stripe.com/declines/codes",
+   "https://docs.stripe.com/error-handling",
+   "https://docs.stripe.com/declines/card",
+   "https://docs.stripe.com/api/errors",
+   "https://github.com/stripe/stripe-terminal-react-native/issues/1045",
+   "https://www.rapidevelopers.com/stripe-guide/how-to-fix-stripe-payment-failed-issue",
+   "https://stackoverflow.com/questions/41789157/how-can-i-invoke-an-error-in-my-stripe-card-createtoken-function",
+   "https://getrackz.com/stripe-errors"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 20,
+  "category": "errors",
+  "q": "slack api rate limiting tiers",
+  "targets": [
+   "api.slack.com",
+   "docs.slack.dev",
+   "slack.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.3757564549998733,
+  "bytes": 5625,
+  "urls": [
+   "https://docs.slack.dev/apis/web-api/rate-limits",
+   "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+   "https://www.reddit.com/r/Slack/comments/zx22lz/api_rate_limit_is_there_api_to_send_a_single/",
+   "https://code.dblock.org/2026/03/12/ai-slop-a-slack-api-rate-limiting-disaster.html",
+   "https://docs.slack.dev/reference/scim-api/rate-limits",
+   "https://medium.com/slack-developer-blog/handling-rate-limits-with-slacks-apis-f6f8a63bdbdc",
+   "https://slack.com/pricing",
+   "https://www.sapotacorp.vn/blog/slack-rate-limits-backoff",
+   "https://www.linkedin.com/posts/grinich_the-new-slack-api-rate-limits-are-absolutely-activity-7352209522511265792-RlY4",
+   "https://stackoverflow.com/questions/71393951/what-is-the-slack-api-workspace-rate-limit-for-chat-postmessage"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 21,
+  "category": "niche",
+  "q": "open source alternative to calendly",
+  "targets": [
+   "cal.com"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.1264551450001363,
+  "bytes": 4633,
+  "urls": [
+   "https://www.reddit.com/r/selfhosted/comments/1oquahp/calendly_alternative/",
+   "https://github.com/lunchpaillola/calendso",
+   "https://selfhostedworld.com/alternative/calendly",
+   "https://use-apify.com/blog/calendly-alternatives-2026",
+   "https://tidycal.com/compare/calendly-alternatives",
+   "https://cloud68.co/blog/open-source-calendly-alternative-for-appointment-scheduling",
+   "https://contabo.com/blog/calcom-vs-calendly/",
+   "https://www.youtube.com/watch?v=SfdGwj4ZHLQ",
+   "https://www.opensourcealternatives.to/item/cal",
+   "https://pinggy.io/blog/self_hosted_calendly_alternatives/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 22,
+  "category": "niche",
+  "q": "open source notion alternative",
+  "targets": [
+   "appflowy.io",
+   "affine.pro"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.992658854999945,
+  "bytes": 6289,
+  "urls": [
+   "https://itsfoss.com/notion-alternatives/",
+   "https://www.reddit.com/r/Notion/comments/16zon95/are_there_any_offlineopensource_alternatives_to/",
+   "https://www.opensourcealternatives.to/alternative-to/notion",
+   "https://www.xda-developers.com/forget-notion-open-source-alternatives-are-better/",
+   "https://github.com/topics/notion-alternative",
+   "https://appflowy.com/compare/notion-vs-appflowy",
+   "https://medium.com/@danielasgharian/the-best-notion-alternatives-right-now-a999584d0ef5",
+   "https://www.youtube.com/watch?v=xMuZENfEYEc",
+   "https://www.ssdnodes.com/learn/self-hosted-notion-alternatives",
+   "https://zapier.com/blog/best-notion-alternatives/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 23,
+  "category": "niche",
+  "q": "open source postgres gui client for mac",
+  "targets": [
+   "beekeeperstudio.io"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.2480208689999017,
+  "bytes": 4521,
+  "urls": [
+   "https://www.pgadmin.org/",
+   "https://www.reddit.com/r/SQL/comments/nwa9gm/postgresql_gui_for_mac/",
+   "https://wiki.postgresql.org/wiki/PostgreSQL_Clients",
+   "https://postgresapp.com/documentation/gui-tools.html",
+   "https://www.beekeeperstudio.io/blog/free-postgresql-guis",
+   "https://github.com/paxa/postbird",
+   "https://queryglow.com/blog/best-postgresql-client",
+   "https://postgresgui.com/",
+   "https://www.bytebase.com/blog/top-postgres-gui-client/",
+   "https://www.devart.com/dbforge/best-postgresql-gui-tools-for-mac.html"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 24,
+  "category": "niche",
+  "q": "open source api client alternative to postman",
+  "targets": [
+   "hoppscotch.io"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 2.627505390000124,
+  "bytes": 6349,
+  "urls": [
+   "https://apisyouwonthate.com/blog/http-clients-alternatives-to-postman/",
+   "https://github.com/stepci/awesome-api-clients",
+   "https://www.reddit.com/r/opensource/comments/1odvbyf/any_good_opensource_offline_postman_alternatives/",
+   "https://www.youtube.com/watch?v=4FOZ9V35KTw",
+   "https://yaak.app/postman-alternatives",
+   "https://stackoverflow.com/beta/discussions/78677824/is-there-a-free-alternative-to-postman",
+   "https://blog.openreplay.com/postman-alternatives-api-testing/",
+   "https://www.testingmind.com/postman-alternatives/",
+   "https://devm.io/api/postman-alternative-api-development-offline-secure",
+   "https://dev.to/stephen_proy_96618ed29a/8-offline-postman-alternatives-that-make-api-testing-fast-private-and-dare-i-say-fun-4g44"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 25,
+  "category": "niche",
+  "q": "self-hosted password manager open source",
+  "targets": [
+   "bitwarden.com",
+   "vaultwarden"
+  ],
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.1570920409999417,
+  "bytes": 4561,
+  "urls": [
+   "https://psono.com/",
+   "https://www.reddit.com/r/selfhosted/comments/1csowx5/password_manager/",
+   "https://www.reddit.com/r/selfhosted/comments/1pwwjm4/selfhostable_opensource_password_managers_2025/",
+   "https://forum.level1techs.com/t/best-free-open-source-password-manager-that-is-secure/246763",
+   "https://community.spiceworks.com/t/opensource-self-hosted-web-password-managers/1163763",
+   "https://kubedo.com/blog-best-self-hosted-password-managers-2025/",
+   "https://bitwarden.com/open-source/",
+   "https://www.opensourcealternatives.to/blog/self-hosted-password-manager",
+   "https://www.passbolt.com/",
+   "https://bitwarden.com/self-hosted-password-manager-on-premises/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 26,
+  "category": "diversity",
+  "q": "rest api versioning best practices",
+  "targets": [
+   "martinfowler.com",
+   "restfulapi.net",
+   "swagger.io",
+   "learn.microsoft.com",
+   "aws.amazon.com"
+  ],
+  "min_targets": 4,
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.2928937819999646,
+  "bytes": 4514,
+  "urls": [
+   "https://www.speakeasy.com/api-design/versioning",
+   "https://www.postman.com/api-platform/api-versioning/",
+   "https://stackoverflow.com/questions/389169/best-practices-for-api-versioning",
+   "https://www.xmatters.com/blog/api-versioning-strategies",
+   "https://redocly.com/blog/api-versioning-best-practices",
+   "https://www.geeksforgeeks.org/advance-java/rest-api-versioning-in-java-microservices/",
+   "https://blog.frankel.ch/api-versioning/",
+   "https://www.youtube.com/watch?v=qjo2tYf01xo",
+   "https://restfulapi.net/versioning/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 27,
+  "category": "diversity",
+  "q": "kafka vs rabbitmq for event streaming",
+  "targets": [
+   "confluent.io",
+   "rabbitmq.com",
+   "cloudamqp.com",
+   "stackoverflow.com",
+   "reddit.com"
+  ],
+  "min_targets": 4,
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.6698703070001102,
+  "bytes": 4484,
+  "urls": [
+   "https://aws.amazon.com/compare/the-difference-between-rabbitmq-and-kafka/",
+   "https://www.rabbitmq.com/docs/compare/kafka",
+   "https://blogs.vmware.com/tanzu/rabbitmq-event-streaming-broker/",
+   "https://medium.com/@taycode/rabbitmq-vs-kafka-a-practical-guide-61b82c096cf7",
+   "https://www.reddit.com/r/SpringBoot/comments/1rrw460/can_someone_explain_difference_between_kafka_and/",
+   "https://www.reddit.com/r/apachekafka/comments/193eq2z/apache_kafka_or_rabbitmq_for_my_case/",
+   "https://stackoverflow.com/questions/42151544/when-to-use-rabbitmq-over-kafka",
+   "https://www.youtube.com/watch?v=1HOVtQ-_fcE",
+   "https://kestra.io/resources/data/rabbitmq-vs-kafka",
+   "https://www.datacamp.com/blog/kafka-vs-rabbitmq"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 28,
+  "category": "diversity",
+  "q": "monorepo build tooling comparison",
+  "targets": [
+   "turbo.build",
+   "nx.dev",
+   "bazel.build",
+   "github.com"
+  ],
+  "min_targets": 3,
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.0170693420000134,
+  "bytes": 5939,
+  "urls": [
+   "https://monorepo.tools/compare",
+   "https://www.reddit.com/r/devops/comments/1ey1c1w/monorepo_users_what_tools_do_you_use/",
+   "https://sourcegraph.com/blog/monorepo-build-tools",
+   "https://monorepo.tools/",
+   "https://www.reddit.com/r/devops/comments/1fokv44/so_which_monorepo_tool_do_you_suggest/",
+   "https://stackoverflow.com/questions/76259669/choosing-the-right-build-system-for-a-multi-tech-stack-monorepo-project",
+   "https://mill-build.org/blog/2-monorepo-build-tool.html",
+   "https://itnext.io/the-3-best-monorepo-tools-for-2023-290bd4be8f0b",
+   "https://www.aviator.co/blog/monorepo-tools/",
+   "https://news.ycombinator.com/item?id=41120662"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 29,
+  "category": "diversity",
+  "q": "webassembly performance benchmarks",
+  "targets": [
+   "webassembly.org",
+   "github.com",
+   "wasmer.io",
+   "bytecodealliance.org"
+  ],
+  "min_targets": 3,
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 3.8844793180001034,
+  "bytes": 4453,
+  "urls": [
+   "https://reintech.io/blog/webassembly-vs-native-code-when-wasm-makes-sense",
+   "https://news.ycombinator.com/item?id=23777599",
+   "https://github.com/WebAssembly/benchmarks/blob/main/Resources.md",
+   "https://www.reddit.com/r/browsers/comments/1hmkupu/any_good_current_js_and_wasm_benchmarks/",
+   "https://reintech.io/blog/webassembly-vs-javascript-performance-comparison-2026",
+   "https://egghead.io/lessons/javascript-a-first-comparison-of-the-performance-between-js-and-webassembly",
+   "https://moalyousef.github.io/blog/WasmCompute.html",
+   "https://dev.to/jairussw/so-you-can-benchmark-in-assemblyscript-3d2",
+   "https://github.com/ifyouseewendy/wasm-runtime-benchmark"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 30,
+  "category": "diversity",
+  "q": "pgvector vs pinecone comparison",
+  "targets": [
+   "github.com",
+   "pinecone.io",
+   "supabase.com",
+   "learn.microsoft.com"
+  ],
+  "min_targets": 3,
+  "rep": 2,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.0126138350001384,
+  "bytes": 6465,
+  "urls": [
+   "https://www.reddit.com/r/vectordatabase/comments/1lewdgx/why_would_anybody_use_pinecone_instead_of_pgvector/",
+   "https://supabase.com/blog/pgvector-vs-pinecone",
+   "https://www.tigerdata.com/blog/pgvector-vs-pinecone",
+   "https://www.confident-ai.com/blog/why-we-replaced-pinecone-with-pgvector",
+   "https://www.pinecone.io/blog/pinecone-vs-pgvector/",
+   "https://encore.dev/articles/pgvector-vs-pinecone",
+   "https://www.instaclustr.com/education/vector-database/pgvector-vs-pinecone-8-key-differences-and-how-to-choose/",
+   "https://www.openhelm.ai/blog/pinecone-vs-weaviate-vs-qdrant-vs-pgvector",
+   "https://medium.com/@coders.stop/pgvector-vs-pinecone-vs-weaviate-in-2026-i-actually-ran-them-all-at-scale-here-are-the-numbers-c27d6dba91fb",
+   "https://dev.to/polliog/postgresql-as-a-vector-database-when-to-use-pgvector-vs-pinecone-vs-weaviate-4kfi"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 1,
+  "category": "docs",
+  "q": "how to stream server-sent events in FastAPI responses",
+  "targets": [
+   "fastapi.tiangolo.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.8261104450000403,
+  "bytes": 5127,
+  "urls": [
+   "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+   "https://medium.com/@nandagopal05/server-sent-events-with-python-fastapi-f1960e0c8e4b",
+   "https://fastapi.tiangolo.com/tr/reference/sse/",
+   "https://www.youtube.com/watch?v=hOAAg1WaZh8",
+   "https://stackoverflow.com/questions/58895486/how-to-send-server-side-events-from-python-fastapi-upon-calls-to-a-function-th",
+   "https://pypi.org/project/fastapi-sse/",
+   "https://www.speakeasy.com/openapi/content/server-sent-events",
+   "https://hassanahmed.net/blog/2026-06-30-fastapi-sse-streaming-llm/",
+   "https://www.youtube.com/watch?v=D5l_A_kqUhI",
+   "https://github.com/AndreyKlychnikov/fastapi-sse"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 2,
+  "category": "docs",
+  "q": "postgres row-level security policy syntax",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.109325975000047,
+  "bytes": 4483,
+  "urls": [
+   "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+   "https://dev.to/brianmmdev/an-introduction-to-postgres-row-level-security-rls-306k",
+   "https://supabase.com/docs/guides/database/postgres/row-level-security",
+   "https://www.postgresql.org/docs/current/sql-createpolicy.html",
+   "https://www.crunchydata.com/blog/row-level-security-for-tenants-in-postgres",
+   "https://www.youtube.com/watch?v=vZT1Qx2xUCo",
+   "https://www.bytebase.com/blog/postgres-row-level-security-footguns/",
+   "https://medium.com/@anand_thakkar/row-level-security-rls-in-postgresql-for-multi-tenant-saas-apps-ef8c324031d0",
+   "https://www.reddit.com/r/SQL/comments/1merufb/postgresql_rowlevel_security_a_beginnerfriendly/",
+   "https://www.reddit.com/r/PostgreSQL/comments/1j3eooy/row_level_security_implementation/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 3,
+  "category": "docs",
+  "q": "github actions matrix strategy fail-fast",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9713570210001308,
+  "bytes": 5017,
+  "urls": [
+   "https://docs.github.com/actions/writing-workflows/choosing-what-your-workflow-does/running-variations-of-jobs-in-a-workflow",
+   "https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions",
+   "https://stackoverflow.com/questions/78293605/disabling-fail-fast-on-workflow-call",
+   "https://www.edwardthomson.com/blog/github_actions_6_fail_fast_matrix_workflows.html",
+   "https://runs-on.com/github-actions/the-matrix-strategy/",
+   "https://medium.com/credera-engineering/matrix-strategies-in-github-actions-56dd6defeb04",
+   "https://octopus.com/devops/github-actions/github-actions-matrix/",
+   "https://github.com/orgs/community/discussions/176052",
+   "https://www.reddit.com/r/learnprogramming/comments/1oufk17/anyone_here_using_github_actions_matrix_strategy/",
+   "https://stackoverflow.com/questions/75318609/matrix-strategy-over-entire-workflow-in-github-actions"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 4,
+  "category": "docs",
+  "q": "react useEffect cleanup function",
+  "targets": [
+   "react.dev"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.8052543679998507,
+  "bytes": 5351,
+  "urls": [
+   "https://react.dev/reference/react/useEffect",
+   "https://blog.logrocket.com/understanding-react-useeffect-cleanup-function/",
+   "https://www.reddit.com/r/reactjs/comments/prvg2k/whats_the_purpose_of_cleanup_function_in_useeffect/",
+   "https://dev.to/werliton/useeffect-with-cleanup-function-in-react-what-it-is-when-to-use-it-and-why-k18",
+   "https://stackoverflow.com/questions/57023074/why-is-the-cleanup-function-from-useeffect-called-on-every-render",
+   "https://refine.dev/blog/useeffect-cleanup/",
+   "https://reacttraining.com/blog/useEffect-cleanup",
+   "https://medium.com/@vishalkalia.er/what-is-the-useeffect-cleanup-function-and-how-it-works-83d8c67a1a10",
+   "https://www.youtube.com/watch?v=50EJWAnVQtM",
+   "https://www.geeksforgeeks.org/reactjs/reactjs-useeffect-hook/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 5,
+  "category": "docs",
+  "q": "kubernetes liveness readiness startup probes",
+  "targets": [
+   "kubernetes.io"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.0271545499999775,
+  "bytes": 4332,
+  "urls": [
+   "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+   "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+   "https://medium.com/@muppedaanvesh/a-hands-on-guide-to-kubernetes-probes-liveness-readiness-and-startup-probes-ee047ebab504",
+   "https://www.cloudoptimo.com/blog/liveness-readiness-startup-probes-kubernetes/",
+   "https://kodekloud.com/blog/liveness-vs-readiness-vs-startup-probes/",
+   "https://www.youtube.com/watch?v=6_zxiCqCOPM",
+   "https://spacelift.io/blog/kubernetes-liveness-probe",
+   "https://builder.aws.com/content/3Icavi35221rjYo5FMCdS2K9iR1/kubernetes-health-checks-liveness-readiness-and-startup-probes",
+   "https://kevinwelter.com/en/blog/kubernetes-probes"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 6,
+  "category": "pricing",
+  "q": "openai api pricing per million tokens",
+  "targets": [
+   "openai.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.031410206999908,
+  "bytes": 4345,
+  "urls": [
+   "https://developers.openai.com/api/docs/pricing",
+   "https://benchlm.ai/openai/api-pricing",
+   "https://azure.microsoft.com/en-us/pricing/details/azure-openai/",
+   "https://www.cloudzero.com/blog/openai-pricing/",
+   "https://www.silicondata.com/use-cases/openai-api-pricing-per-1m-tokens",
+   "https://pricepertoken.com/pricing-page/provider/openai",
+   "https://proxidize.com/blog/openai-api-pricing/",
+   "https://justinmckelvey.com/blog/openai-api-pricing",
+   "https://bearly.ai/guides/openai-api-pricing",
+   "https://mem0.ai/library/llms-and-models/openai-api-pricing"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 7,
+  "category": "pricing",
+  "q": "aws s3 standard storage pricing",
+  "targets": [
+   "aws.amazon.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.004107256999987,
+  "bytes": 4452,
+  "urls": [
+   "https://aws.amazon.com/s3/pricing/",
+   "https://www.reddit.com/r/aws/comments/awemzh/cost_of_storing_18tb_in_s3/",
+   "https://aws.amazon.com/s3/storage-classes/",
+   "https://www.cloudzero.com/blog/s3-pricing/",
+   "https://cloudburn.io/blog/amazon-s3-pricing",
+   "https://north.cloud/blog/aws-s3-storage-cost",
+   "https://www.cloudforecast.io/blog/amazon-s3-pricing-and-optimization-guide/",
+   "https://upstash.com/blog/aws-s3-pricing-explained-2026",
+   "https://cloudian.com/blog/5-components-of-aws-s3-storage-pricing/",
+   "https://www.devzero.io/blog/aws-s3-pricing"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 8,
+  "category": "pricing",
+  "q": "stripe fees for online payments",
+  "targets": [
+   "stripe.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.7705934040000102,
+  "bytes": 4269,
+  "urls": [
+   "https://stripe.com/pricing",
+   "https://wise.com/us/blog/stripe-fees",
+   "https://stripe.com/resources/more/payment-gateway-fees",
+   "https://www.nerdwallet.com/business/software/learn/stripe-fees",
+   "http://help.invoicesimple.com/en/articles/12758900-what-are-the-stripe-processing-fees",
+   "https://freemius.com/blog/stripe-transaction-fees-real-cost/",
+   "https://paymentforstripe.com/pricing",
+   "https://stripe.com/resources/more/credit-card-processing-fees-explained",
+   "https://www.replo.app/tools/stripe-fee-calculator"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 9,
+  "category": "pricing",
+  "q": "supabase pricing pro plan",
+  "targets": [
+   "supabase.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.8359982829999808,
+  "bytes": 4618,
+  "urls": [
+   "https://supabase.com/pricing",
+   "https://supabase.com/docs/guides/platform/billing-on-supabase",
+   "https://www.reddit.com/r/Supabase/comments/1l9kvd0/is_supabase_costly/",
+   "https://www.activepieces.com/blog/supabase-pricing-free-tier-limits-pro-costs-egress",
+   "https://www.jetadmin.io/blog/supabase-pricing-2026-guide-to-plans-limits-and-real-world-costs/",
+   "https://schematichq.com/blog/supabase-pricing",
+   "https://makerkit.dev/pricing-calculator/supabase",
+   "https://catdoes.com/blog/supabase-pricing",
+   "https://www.cloudzero.com/blog/supabase-pricing/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 10,
+  "category": "pricing",
+  "q": "vercel pro plan pricing",
+  "targets": [
+   "vercel.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.2622398020000674,
+  "bytes": 3916,
+  "urls": [
+   "https://vercel.com/pricing",
+   "https://vercel.com/docs/plans/pro-plan",
+   "https://www.reddit.com/r/nextjs/comments/14r4f78/im_perplexed_about_vercels_pricing_per_user/",
+   "https://schematichq.com/blog/vercel-pricing",
+   "https://vercel.com/docs/plans",
+   "https://focusreactive.com/vercel-cost-optimization/",
+   "https://vercel.com/docs/plans/hobby"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 11,
+  "category": "facts",
+  "q": "company behind the terraform infrastructure tool",
+  "targets": [
+   "hashicorp.com",
+   "terraform.io"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.003929049999897,
+  "bytes": 4590,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Terraform_(software)",
+   "https://developer.hashicorp.com/terraform",
+   "https://www.ibm.com/think/topics/terraform",
+   "https://www.youtube.com/watch?v=RNHQ91afYkE",
+   "https://www.hashicorp.com/en/products/terraform",
+   "https://www.varonis.com/blog/what-is-terraform",
+   "https://octopus.com/blog/infrastructure-as-code-with-terraform-for-developers",
+   "https://www.scalecomputing.com/resources/what-is-terraform",
+   "https://www.ventureradar.com/keywords/terraform",
+   "https://devops.com/hashicorp-updates-terraform-wider-cloud-infrastructure-developer-toolsets"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 12,
+  "category": "facts",
+  "q": "who maintains the curl tool",
+  "targets": [
+   "curl.se"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9753837440000552,
+  "bytes": 4460,
+  "urls": [
+   "https://en.wikipedia.org/wiki/CURL",
+   "https://www.reddit.com/r/programming/comments/1nesqco/the_challenge_of_maintaining_curl/",
+   "https://curl.se/",
+   "https://www.youtube.com/watch?v=V5vZWHP-RqU",
+   "https://se.linkedin.com/in/danielstenberg",
+   "https://hackerstations.com/setups/daniel_stenberg/",
+   "https://everything.curl.dev/project/users.html",
+   "https://medium.com/h7w/47-billion-devices-run-his-code-3e3ba7d28c49",
+   "https://redmonk.com/videos/daniel-stenberg-ai-onslop/",
+   "https://dev.to/thegatewayguy/ai-security-tools-are-drowning-open-source-maintainers-curl-is-the-canary-3mp7"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 13,
+  "category": "facts",
+  "q": "gitlab company headquarters",
+  "targets": [
+   "about.gitlab.com",
+   "gitlab.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.5476643099998455,
+  "bytes": 3964,
+  "urls": [
+   "https://about.gitlab.com/company/visiting/",
+   "https://www.linkedin.com/company/gitlab-com",
+   "https://en.wikipedia.org/wiki/GitLab_Inc.",
+   "https://about.gitlab.com/company/",
+   "https://about.gitlab.com/company/contact/",
+   "https://about.gitlab.com/",
+   "https://www.dnb.com/business-directory/company-profiles/gitlab_inc.f93ed43edfd2bbff205766abbabc154a",
+   "https://www.zoominfo.com/hq/gitlab-office-address/372685017",
+   "https://builtin.com/company/gitlab",
+   "https://www.crunchbase.com/organization/gitlab-com"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 14,
+  "category": "facts",
+  "q": "official website of the duckdb database",
+  "targets": [
+   "duckdb.org"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.8700464290000127,
+  "bytes": 3732,
+  "urls": [
+   "https://duckdb.org/",
+   "https://duckdb.org/docs/2.0/",
+   "https://github.com/duckdb/duckdb",
+   "https://duckdb.org/docs/2.0/installation",
+   "https://motherduck.com/",
+   "https://en.wikipedia.org/wiki/DuckDB",
+   "https://duckdb.org/why_duckdb.html",
+   "https://docs.datadoghq.com/integrations/duckdb/",
+   "https://www.metabase.com/data-sources/duckdb",
+   "https://duckdb.org/news/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 15,
+  "category": "facts",
+  "q": "company that develops playwright",
+  "targets": [
+   "playwright.dev",
+   "microsoft.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9849867589998667,
+  "bytes": 4812,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Playwright_(software)",
+   "https://azure.microsoft.com/en-us/products/playwright-testing",
+   "https://www.linkedin.com/company/playwrightweb",
+   "https://playwright.dev/",
+   "https://github.com/microsoft/playwright",
+   "https://medium.com/@testerstalk/what-is-playwright-what-are-advantages-18a53b1b974e",
+   "https://azure.microsoft.com/en-us/blog/announcing-microsoft-playwright-testing-scalable-end-to-end-testing-for-modern-web-apps/",
+   "https://www.concettolabs.com/playwright-automation-testing-services",
+   "https://testdino.com/blog/playwright-market-share",
+   "https://www.reddit.com/r/QualityAssurance/comments/14o78kv/which_companies_are_using_playwrighttest/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 16,
+  "category": "errors",
+  "q": "http 429 retry-after header meaning",
+  "targets": [
+   "developer.mozilla.org"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.207824526999957,
+  "bytes": 5337,
+  "urls": [
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After",
+   "https://stackoverflow.com/questions/53457432/what-is-the-correct-client-reaction-to-a-http-429-when-the-client-is-multi-threa",
+   "https://http.dev/retry-after",
+   "https://github.com/git-lfs/git-lfs/issues/6007",
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+   "https://community.tyk.io/t/how-to-send-back-a-retry-after-response-header-with-429/7472",
+   "https://www.olostep.com/glossary/web-scraping-apis/what-is-429-error-web-scraping",
+   "https://forums.servicestack.net/t/headers-from-poststringtourl-when-429-response/11866",
+   "https://community.atlassian.com/forums/discussion/1656672/im-not-able-to-get-retry-after-header-on-getting-429",
+   "https://medium.com/@vipulm124/mastering-the-retry-after-http-header-095becd33177"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 17,
+  "category": "errors",
+  "q": "github api secondary rate limit errors",
+  "targets": [
+   "docs.github.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.4611498950000623,
+  "bytes": 6496,
+  "urls": [
+   "https://docs.github.com/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+   "https://github.com/orgs/community/discussions/182610",
+   "https://stackoverflow.com/questions/70030298/continuously-hitting-the-github-secondary-rate-limit-even-after-following-the-be",
+   "https://learn.microsoft.com/en-us/microsoft-cloud/dev/dev-proxy/concepts/github-api-rate-limit-exceeded",
+   "https://www.reddit.com/r/github/comments/1gbeuyw/searching_secondary_rate_limit_issue/",
+   "https://github.com/changesets/action/issues/192",
+   "https://github.com/orgs/community/discussions/189255",
+   "https://devactivity.com/insights/navigating-github-s-secondary-rate-limits-a-community-call-for-clarity-on-git-productivity-tools/",
+   "https://github.com/orgs/community/discussions/163553",
+   "https://github.com/JuliaWeb/GitHub.jl/issues/231"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 18,
+  "category": "errors",
+  "q": "postgres error code 42P01",
+  "targets": [
+   "postgresql.org"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.7328881900000397,
+  "bytes": 6187,
+  "urls": [
+   "https://stackoverflow.com/questions/26631205/postgresql-error-42p01-relation-table-does-not-exist",
+   "https://builder.ai2sql.io/blog/postgresql-error-42p01-relation-does-not-exist",
+   "https://www.postgresql.org/docs/current/errcodes-appendix.html",
+   "https://dba.stackexchange.com/questions/101570/error-42p01-relation-does-not-exist",
+   "https://bobcares.com/blog/postgresql-error-42p01/",
+   "https://learn.microsoft.com/en-us/answers/questions/566888/type-npgsql-postgresexception-message-42p01-relati",
+   "https://www.bytebase.com/reference/postgres/error/42p01-undefined-table-postgres/",
+   "https://www.reddit.com/r/SQL/comments/10edh7i/error_42p01_postgresql/",
+   "https://forums.visual-paradigm.com/t/error-42p01-relation-x-does-not-exist/9272",
+   "https://github.com/npgsql/npgsql/issues/2891"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 19,
+  "category": "errors",
+  "q": "stripe api error card_declined",
+  "targets": [
+   "docs.stripe.com",
+   "stripe.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.906154454999978,
+  "bytes": 4336,
+  "urls": [
+   "https://docs.stripe.com/error-codes",
+   "https://docs.stripe.com/declines/codes",
+   "https://docs.stripe.com/error-handling",
+   "https://docs.stripe.com/declines/card",
+   "https://docs.stripe.com/api/errors",
+   "https://github.com/stripe/stripe-terminal-react-native/issues/1045",
+   "https://www.rapidevelopers.com/stripe-guide/how-to-fix-stripe-payment-failed-issue",
+   "https://stackoverflow.com/questions/41789157/how-can-i-invoke-an-error-in-my-stripe-card-createtoken-function",
+   "https://getrackz.com/stripe-errors",
+   "https://community.openai.com/t/credit-card-declined-stripe-402-error/974890"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 20,
+  "category": "errors",
+  "q": "slack api rate limiting tiers",
+  "targets": [
+   "api.slack.com",
+   "docs.slack.dev",
+   "slack.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9869052980000106,
+  "bytes": 5578,
+  "urls": [
+   "https://docs.slack.dev/apis/web-api/rate-limits",
+   "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+   "https://medium.com/slack-developer-blog/handling-rate-limits-with-slacks-apis-f6f8a63bdbdc",
+   "https://www.reddit.com/r/Slack/comments/zx22lz/api_rate_limit_is_there_api_to_send_a_single/",
+   "https://docs.slack.dev/reference/scim-api/rate-limits",
+   "https://code.dblock.org/2026/03/12/ai-slop-a-slack-api-rate-limiting-disaster.html",
+   "https://www.sapotacorp.vn/blog/slack-rate-limits-backoff",
+   "https://slack.com/pricing",
+   "https://www.linkedin.com/posts/grinich_the-new-slack-api-rate-limits-are-absolutely-activity-7352209522511265792-RlY4",
+   "https://stackoverflow.com/questions/71393951/what-is-the-slack-api-workspace-rate-limit-for-chat-postmessage"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 21,
+  "category": "niche",
+  "q": "open source alternative to calendly",
+  "targets": [
+   "cal.com"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.8678957600000103,
+  "bytes": 4766,
+  "urls": [
+   "https://www.reddit.com/r/selfhosted/comments/1oquahp/calendly_alternative/",
+   "https://github.com/lunchpaillola/calendso",
+   "https://selfhostedworld.com/alternative/calendly",
+   "https://www.reddit.com/r/selfhosted/comments/1vi5qsi/alternative_to_calendly/",
+   "https://github.com/coollabsio/coolify/discussions/12068",
+   "https://use-apify.com/blog/calendly-alternatives-2026",
+   "https://cloud68.co/blog/open-source-calendly-alternative-for-appointment-scheduling",
+   "https://tidycal.com/compare/calendly-alternatives",
+   "https://pinggy.io/blog/self_hosted_calendly_alternatives/",
+   "https://opensourcealternative.to/project/cal.com"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 22,
+  "category": "niche",
+  "q": "open source notion alternative",
+  "targets": [
+   "appflowy.io",
+   "affine.pro"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.791500206000137,
+  "bytes": 6483,
+  "urls": [
+   "https://itsfoss.com/notion-alternatives/",
+   "https://www.opensourcealternatives.to/alternative-to/notion",
+   "https://www.reddit.com/r/Notion/comments/16zon95/are_there_any_offlineopensource_alternatives_to/",
+   "https://appflowy.com/compare/notion-vs-appflowy",
+   "https://www.xda-developers.com/forget-notion-open-source-alternatives-are-better/",
+   "https://github.com/topics/notion-alternative",
+   "https://medium.com/@danielasgharian/the-best-notion-alternatives-right-now-a999584d0ef5",
+   "https://www.youtube.com/watch?v=xMuZENfEYEc",
+   "https://www.bakedwith.com/en/blog/best-open-source-notion-alternatives",
+   "https://www.xda-developers.com/ditched-notion-obsidian-trello-open-source-tool-handles-professional-life/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 23,
+  "category": "niche",
+  "q": "open source postgres gui client for mac",
+  "targets": [
+   "beekeeperstudio.io"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.425399225999854,
+  "bytes": 5027,
+  "urls": [
+   "https://postgresapp.com/documentation/gui-tools.html",
+   "https://www.reddit.com/r/SQL/comments/nwa9gm/postgresql_gui_for_mac/",
+   "https://wiki.postgresql.org/wiki/PostgreSQL_Clients",
+   "https://macpostgresclient.com/best-postgresql-gui-mac.php",
+   "https://www.devart.com/dbforge/best-postgresql-gui-tools-for-mac.html",
+   "https://www.pgadmin.org/",
+   "https://www.beekeeperstudio.io/blog/free-postgresql-guis",
+   "https://stackoverflow.com/questions/76000473/how-to-install-the-postgresql-gui-using-homebrew",
+   "https://www.dbpro.app/blog/best-postgresql-gui",
+   "https://www.bytebase.com/blog/top-postgres-gui-client/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 24,
+  "category": "niche",
+  "q": "open source api client alternative to postman",
+  "targets": [
+   "hoppscotch.io"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.5889205629998742,
+  "bytes": 6164,
+  "urls": [
+   "https://apisyouwonthate.com/blog/http-clients-alternatives-to-postman/",
+   "https://www.reddit.com/r/selfhosted/comments/152ew7v/good_alternative_to_postman/",
+   "https://github.com/stepci/awesome-api-clients",
+   "https://betterstack.com/community/comparisons/postman-alternative/",
+   "https://www.youtube.com/watch?v=4FOZ9V35KTw",
+   "https://stackoverflow.com/beta/discussions/78677824/is-there-a-free-alternative-to-postman",
+   "https://learn.g2.com/postman-alternatives",
+   "https://requestly.com/alternatives/postman-alternative/",
+   "https://devm.io/api/postman-alternative-api-development-offline-secure",
+   "https://openapi.com/blog/10-best-tools-api-testing"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 25,
+  "category": "niche",
+  "q": "self-hosted password manager open source",
+  "targets": [
+   "bitwarden.com",
+   "vaultwarden"
+  ],
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 2.7577057240000613,
+  "bytes": 3778,
+  "urls": [
+   "https://www.omnidefend.com/open-source-online-password-managers/",
+   "https://www.reddit.com/r/opensource/comments/feb297/the_5_best_opensource_password_managers/",
+   "https://www.facebook.com/groups/2600net/posts/3245410275682075/",
+   "https://dev.to/spd_web/i-built-a-zero-knowledge-password-manager-self-hosted-fully-open-source-looking-for-5652",
+   "https://github.com/SoulNaturalist/zero_password_manager",
+   "https://www.techrepublic.com/article/open-source-password-manager/",
+   "https://softwarerecs.stackexchange.com/questions/87348/real-self-hosted-password-manager"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 26,
+  "category": "diversity",
+  "q": "rest api versioning best practices",
+  "targets": [
+   "martinfowler.com",
+   "restfulapi.net",
+   "swagger.io",
+   "learn.microsoft.com",
+   "aws.amazon.com"
+  ],
+  "min_targets": 4,
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.8517358349999995,
+  "bytes": 4661,
+  "urls": [
+   "https://www.speakeasy.com/api-design/versioning",
+   "https://www.postman.com/api-platform/api-versioning/",
+   "https://www.geeksforgeeks.org/advance-java/rest-api-versioning-in-java-microservices/",
+   "https://stackoverflow.com/questions/389169/best-practices-for-api-versioning",
+   "https://www.xmatters.com/blog/api-versioning-strategies",
+   "https://redocly.com/blog/api-versioning-best-practices",
+   "https://www.youtube.com/watch?v=qjo2tYf01xo",
+   "https://blog.frankel.ch/api-versioning/",
+   "https://dev.to/jobayer6735/rest-api-versioning-best-practices-complete-guide-with-examples-4h3"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 27,
+  "category": "diversity",
+  "q": "kafka vs rabbitmq for event streaming",
+  "targets": [
+   "confluent.io",
+   "rabbitmq.com",
+   "cloudamqp.com",
+   "stackoverflow.com",
+   "reddit.com"
+  ],
+  "min_targets": 4,
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 1.7539564539999901,
+  "bytes": 5194,
+  "urls": [
+   "https://aws.amazon.com/compare/the-difference-between-rabbitmq-and-kafka/",
+   "https://www.rabbitmq.com/docs/compare/kafka",
+   "https://medium.com/@taycode/rabbitmq-vs-kafka-a-practical-guide-61b82c096cf7",
+   "https://www.youtube.com/watch?v=1HOVtQ-_fcE",
+   "https://blogs.vmware.com/tanzu/rabbitmq-event-streaming-broker/",
+   "https://kestra.io/resources/data/rabbitmq-vs-kafka",
+   "https://lavinmq.com/resources/lavinmq-streams-vs-kafka-vs-rabbitmq-streams",
+   "https://stackoverflow.com/questions/42151544/when-to-use-rabbitmq-over-kafka",
+   "https://www.datacamp.com/blog/kafka-vs-rabbitmq",
+   "https://www.confluent.io/compare/rabbitmq-vs-apache-kafka/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 28,
+  "category": "diversity",
+  "q": "monorepo build tooling comparison",
+  "targets": [
+   "turbo.build",
+   "nx.dev",
+   "bazel.build",
+   "github.com"
+  ],
+  "min_targets": 3,
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 2.5822759840000344,
+  "bytes": 5836,
+  "urls": [
+   "https://monorepo.tools/compare",
+   "https://sourcegraph.com/blog/monorepo-build-tools",
+   "https://github.com/nrwl/monorepo.tools",
+   "https://www.reddit.com/r/devops/comments/1ey1c1w/monorepo_users_what_tools_do_you_use/",
+   "https://monorepo.tools/",
+   "https://mill-build.org/blog/2-monorepo-build-tool.html",
+   "https://circleci.com/blog/monorepo-dev-practices/",
+   "https://graphite.com/guides/monorepo-tools-a-comprehensive-comparison",
+   "https://fossa.com/blog/top-build-systems-monorepos/",
+   "https://www.rocketpoweredjetpants.com/2017/11/tooling-for-monorepos/"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 29,
+  "category": "diversity",
+  "q": "webassembly performance benchmarks",
+  "targets": [
+   "webassembly.org",
+   "github.com",
+   "wasmer.io",
+   "bytecodealliance.org"
+  ],
+  "min_targets": 3,
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.7523027399997773,
+  "bytes": 6440,
+  "urls": [
+   "https://benchmarkingwasm.github.io/BenchmarkingWebAssembly/",
+   "https://www.reddit.com/r/WebAssembly/comments/103g31v/performance_of_webassembly_runtimes_in_2023/",
+   "https://medium.com/@torch2424/webassembly-is-fast-a-real-world-benchmark-of-webassembly-vs-es6-d85a23f8e193",
+   "https://ar5iv.labs.arxiv.org/html/1901.09056",
+   "https://news.ycombinator.com/item?id=30156437",
+   "https://www.nutrient.io/webassembly-benchmark/",
+   "https://www.usenix.org/conference/atc19/presentation/jangda",
+   "https://javascript.plainenglish.io/i-benchmarked-webassembly-vs-node-js-a0ebdcfabead",
+   "https://dev.bitolog.com/go-webassembly-performance-benchmark/",
+   "https://wasmruntime.com/en/benchmarks"
+  ],
+  "credits": 1
+ },
+ {
+  "id": 30,
+  "category": "diversity",
+  "q": "pgvector vs pinecone comparison",
+  "targets": [
+   "github.com",
+   "pinecone.io",
+   "supabase.com",
+   "learn.microsoft.com"
+  ],
+  "min_targets": 3,
+  "rep": 3,
+  "provider": "serper",
+  "status": 200,
+  "latency_s": 0.9173890160000155,
+  "bytes": 6463,
+  "urls": [
+   "https://www.reddit.com/r/vectordatabase/comments/1lewdgx/why_would_anybody_use_pinecone_instead_of_pgvector/",
+   "https://supabase.com/blog/pgvector-vs-pinecone",
+   "https://www.tigerdata.com/blog/pgvector-vs-pinecone",
+   "https://www.confident-ai.com/blog/why-we-replaced-pinecone-with-pgvector",
+   "https://www.pinecone.io/blog/pinecone-vs-pgvector/",
+   "https://encore.dev/articles/pgvector-vs-pinecone",
+   "https://www.instaclustr.com/education/vector-database/pgvector-vs-pinecone-8-key-differences-and-how-to-choose/",
+   "https://www.openhelm.ai/blog/pinecone-vs-weaviate-vs-qdrant-vs-pgvector",
+   "https://medium.com/@coders.stop/pgvector-vs-pinecone-vs-weaviate-in-2026-i-actually-ran-them-all-at-scale-here-are-the-numbers-c27d6dba91fb",
+   "https://dev.to/polliog/postgresql-as-a-vector-database-when-to-use-pgvector-vs-pinecone-vs-weaviate-4kfi"
+  ],
+  "credits": 1
+ }
+]

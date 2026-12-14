@@ -1,0 +1,299 @@
+{
+ "benchmark_date": "2026-12-14",
+ "protocol": {
+  "queries": 30,
+  "repetitions": 3,
+  "results_per_call": 10,
+  "providers": [
+   "exa",
+   "serper",
+   "parallel",
+   "tavily"
+  ],
+  "notes": "Serper rep1/2/3 variance retained; all other providers identical across reps for Hit@10 on non-diversity tasks."
+ },
+ "summary": {
+  "exa": {
+   "n": 90,
+   "successes": 90,
+   "hit@1": 0.68,
+   "hit@5": 0.8,
+   "hit@10": 0.84,
+   "diversity_hit@10": 0,
+   "MRR": 0.7055555555555556,
+   "official_source_rate": 0.84,
+   "mean_domain_diversity": 0.7411111111111112,
+   "mean_duplicate_urls": 0,
+   "mean_urls": 10,
+   "p50_latency_s": 0.6266038475000641,
+   "p95_latency_s": 1.7520147509500696,
+   "mean_latency_s": 0.8584033173444621,
+   "mean_bytes": 26144.844444444443,
+   "estimated_tokens_mean": 6536.211111111111,
+   "unstable_queries": [],
+   "by_category": {
+    "diversity": {
+     "hit@1": 0.4,
+     "hit@5": 0.8,
+     "hit@10": 0.8,
+     "diversity_hit@10": 0,
+     "MRR": 0.5222222222222223,
+     "p50_latency_s": 0.6514388779999081
+    },
+    "docs": {
+     "hit@1": 1,
+     "hit@5": 1,
+     "hit@10": 1,
+     "diversity_hit@10": 1,
+     "MRR": 1.0,
+     "p50_latency_s": 0.6201270509998267
+    },
+    "errors": {
+     "hit@1": 0.8,
+     "hit@5": 1,
+     "hit@10": 1,
+     "diversity_hit@10": 1,
+     "MRR": 0.8888888888888888,
+     "p50_latency_s": 0.6942354949999299
+    },
+    "facts": {
+     "hit@1": 0.6,
+     "hit@5": 0.8,
+     "hit@10": 0.8,
+     "diversity_hit@10": 0.8,
+     "MRR": 0.7,
+     "p50_latency_s": 0.6427927810000256
+    },
+    "niche": {
+     "hit@1": 0,
+     "hit@5": 0.2,
+     "hit@10": 0.4,
+     "diversity_hit@10": 0.4,
+     "MRR": 0.12222222222222222,
+     "p50_latency_s": 0.5353284320001421
+    },
+    "pricing": {
+     "hit@1": 1,
+     "hit@5": 1,
+     "hit@10": 1,
+     "diversity_hit@10": 1,
+     "MRR": 1.0,
+     "p50_latency_s": 0.6104168070000924
+    }
+   }
+  },
+  "tavily": {
+   "n": 90,
+   "successes": 90,
+   "hit@1": 0.12,
+   "hit@5": 0.32,
+   "hit@10": 0.44,
+   "diversity_hit@10": 0,
+   "MRR": 0.19243386243386243,
+   "official_source_rate": 0.44,
+   "mean_domain_diversity": 0.8966666666666667,
+   "mean_duplicate_urls": 0,
+   "mean_urls": 10,
+   "p50_latency_s": 0.363247928000078,
+   "p95_latency_s": 1.9054565087499895,
+   "mean_latency_s": 0.7122121589555541,
+   "mean_bytes": 13206.166666666666,
+   "estimated_tokens_mean": 3301.5416666666665,
+   "unstable_queries": [],
+   "by_category": {
+    "diversity": {
+     "hit@1": 0,
+     "hit@5": 0.4,
+     "hit@10": 0.6,
+     "diversity_hit@10": 0,
+     "MRR": 0.1622222222222222,
+     "p50_latency_s": 0.37245454699996117
+    },
+    "docs": {
+     "hit@1": 0.4,
+     "hit@5": 0.8,
+     "hit@10": 1,
+     "diversity_hit@10": 1,
+     "MRR": 0.5352380952380953,
+     "p50_latency_s": 0.36076391999995394
+    },
+    "errors": {
+     "hit@1": 0,
+     "hit@5": 0.2,
+     "hit@10": 0.6,
+     "diversity_hit@10": 0.6,
+     "MRR": 0.1238095238095238,
+     "p50_latency_s": 0.36389246499993533
+    },
+    "facts": {
+     "hit@1": 0.2,
+     "hit@5": 0.4,
+     "hit@10": 0.4,
+     "diversity_hit@10": 0.4,
+     "MRR": 0.26666666666666666,
+     "p50_latency_s": 0.3639475479999419
+    },
+    "niche": {
+     "hit@1": 0,
+     "hit@5": 0,
+     "hit@10": 0,
+     "diversity_hit@10": 0,
+     "MRR": 0,
+     "p50_latency_s": 0.3394623260001026
+    },
+    "pricing": {
+     "hit@1": 0,
+     "hit@5": 0.2,
+     "hit@10": 0.2,
+     "diversity_hit@10": 0.2,
+     "MRR": 0.06666666666666667,
+     "p50_latency_s": 0.35165520800001104
+    }
+   }
+  },
+  "parallel": {
+   "n": 90,
+   "successes": 90,
+   "hit@1": 0.64,
+   "hit@5": 0.8,
+   "hit@10": 0.8,
+   "diversity_hit@10": 0,
+   "MRR": 0.6571296296296296,
+   "official_source_rate": 0.8,
+   "mean_domain_diversity": 0.6845987654320987,
+   "mean_duplicate_urls": 0,
+   "mean_urls": 9.88888888888889,
+   "p50_latency_s": 1.043620444499993,
+   "p95_latency_s": 2.2684789289499916,
+   "mean_latency_s": 1.3019275715111234,
+   "mean_bytes": 17045.61111111111,
+   "estimated_tokens_mean": 4261.402777777777,
+   "unstable_queries": [],
+   "by_category": {
+    "diversity": {
+     "hit@1": 0.4,
+     "hit@5": 0.4,
+     "hit@10": 0.6,
+     "diversity_hit@10": 0,
+     "MRR": 0.425,
+     "p50_latency_s": 0.9620621700000811
+    },
+    "docs": {
+     "hit@1": 1,
+     "hit@5": 1,
+     "hit@10": 1,
+     "diversity_hit@10": 1,
+     "MRR": 1.0,
+     "p50_latency_s": 1.0215967180001826
+    },
+    "errors": {
+     "hit@1": 1,
+     "hit@5": 1,
+     "hit@10": 1,
+     "diversity_hit@10": 1,
+     "MRR": 1.0,
+     "p50_latency_s": 1.1824437409998154
+    },
+    "facts": {
+     "hit@1": 0.4,
+     "hit@5": 1,
+     "hit@10": 1,
+     "diversity_hit@10": 1,
+     "MRR": 0.64,
+     "p50_latency_s": 1.2863560490000054
+    },
+    "niche": {
+     "hit@1": 0.2,
+     "hit@5": 0.4,
+     "hit@10": 0.4,
+     "diversity_hit@10": 0.4,
+     "MRR": 0.2777777777777778,
+     "p50_latency_s": 0.9820981129998927
+    },
+    "pricing": {
+     "hit@1": 0.6,
+     "hit@5": 0.6,
+     "hit@10": 0.6,
+     "diversity_hit@10": 0.6,
+     "MRR": 0.6,
+     "p50_latency_s": 1.0914385070000208
+    }
+   }
+  },
+  "serper": {
+   "n": 90,
+   "successes": 90,
+   "hit@1": 0.6133333333333333,
+   "hit@5": 0.8266666666666667,
+   "hit@10": 0.8533333333333334,
+   "diversity_hit@10": 0.06666666666666667,
+   "MRR": 0.6192548500881834,
+   "official_source_rate": 0.8533333333333334,
+   "mean_domain_diversity": 0.8682980599647266,
+   "mean_duplicate_urls": 0,
+   "mean_urls": 9.655555555555555,
+   "p50_latency_s": 1.2136635909999995,
+   "p95_latency_s": 2.8082970807499805,
+   "mean_latency_s": 1.379023539733324,
+   "mean_bytes": 4899.733333333334,
+   "estimated_tokens_mean": 1224.9333333333334,
+   "unstable_queries": [
+    2,
+    25,
+    26,
+    28,
+    29
+   ],
+   "by_category": {
+    "diversity": {
+     "hit@1": 0,
+     "hit@5": 0.5333333333333333,
+     "hit@10": 0.8,
+     "diversity_hit@10": 0.06666666666666667,
+     "MRR": 0.26314814814814813,
+     "p50_latency_s": 1.2345559899999898
+    },
+    "docs": {
+     "hit@1": 0.9333333333333333,
+     "hit@5": 0.9333333333333333,
+     "hit@10": 0.9333333333333333,
+     "diversity_hit@10": 0.9333333333333333,
+     "MRR": 0.9333333333333333,
+     "p50_latency_s": 1.109325975000047
+    },
+    "errors": {
+     "hit@1": 0.7333333333333333,
+     "hit@5": 1,
+     "hit@10": 1,
+     "diversity_hit@10": 1,
+     "MRR": 0.8188888888888889,
+     "p50_latency_s": 1.3757564549998733
+    },
+    "facts": {
+     "hit@1": 0.4,
+     "hit@5": 1,
+     "hit@10": 1,
+     "diversity_hit@10": 1,
+     "MRR": 0.6377777777777778,
+     "p50_latency_s": 1.1173450609999236
+    },
+    "niche": {
+     "hit@1": 0,
+     "hit@5": 0.2,
+     "hit@10": 0.3333333333333333,
+     "diversity_hit@10": 0.3333333333333333,
+     "MRR": 0.062380952380952384,
+     "p50_latency_s": 1.2480208689999017
+    },
+    "pricing": {
+     "hit@1": 1,
+     "hit@5": 1,
+     "hit@10": 1,
+     "diversity_hit@10": 1,
+     "MRR": 1.0,
+     "p50_latency_s": 1.1435620219999691
+    }
+   }
+  }
+ }
+}

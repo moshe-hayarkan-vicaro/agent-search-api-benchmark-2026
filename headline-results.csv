@@ -1,0 +1,6 @@
+provider,mode,calls,official_source_tasks,rank1_count,rank1_pct,top5_count,top5_pct,top10_count,top10_pct,mrr,p50_latency_s,p95_latency_s,mean_response_bytes,mean_unique_hosts
+Exa,Auto,90,75,51,68.0,60,80.0,63,84.0,0.7422,0.627,1.832,26145,7.41
+Serper,Google web,90,75,46,61.3,62,82.7,64,85.3,0.6905,1.214,2.850,4900,8.42
+Parallel,default advanced,90,75,48,64.0,60,80.0,60,80.0,0.7036,1.044,2.309,17046,6.79
+Tavily,basic,90,75,9,12.0,24,32.0,33,44.0,0.1985,0.341,0.369,13206,8.97
+Tavily,advanced,90,75,0,0.0,21,28.0,36,48.0,0.1315,0.341,0.364,19643,8.97
